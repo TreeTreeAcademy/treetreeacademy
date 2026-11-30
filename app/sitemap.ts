@@ -37,6 +37,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${SITE_URL}/en/contact`, lastModified: now, changeFrequency: "yearly", priority: 0.5,
       alternates: { languages: { "zh-CN": `${SITE_URL}/contact`, en: `${SITE_URL}/en/contact` } },
     },
+    { url: `${SITE_URL}/xiyu`, lastModified: now, changeFrequency: "weekly", priority: 0.6 },
+    { url: `${SITE_URL}/xiyu/los-pollitos-dicen`, lastModified: now, changeFrequency: "monthly", priority: 0.6 },
   ];
   // /xiaoqun、/hanzi、/reader 需要登录，不进 sitemap
   return fixed;

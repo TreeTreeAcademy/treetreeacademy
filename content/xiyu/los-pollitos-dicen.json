@@ -1,0 +1,103 @@
+{
+  "slug": "los-pollitos-dicen",
+  "title": "Los pollitos dicen",
+  "titleZh": "小鸡们叽叽叫",
+  "level": "零基础 · 第 1 课",
+  "source": {
+    "youtubeId": "nc51UwuL8pE",
+    "videoTitle": "Los Pollitos Dicen Pío Pío Pío | Canciones Infantiles",
+    "channel": "Super Simple Español"
+  },
+  "about": "拉丁美洲和西班牙几乎人人会唱的传统儿歌（一般认为源自 19 世纪末、20 世纪初的智利，流传已久，属于公共领域）。下面是最通行的传统歌词；视频里会重复唱几遍，个别字词可能略有不同。",
+  "lines": [
+    { "es": "Los pollitos dicen pío, pío, pío,", "zh": "小鸡们叽叽叽地叫，" },
+    { "es": "cuando tienen hambre, cuando tienen frío.", "zh": "饿了的时候叫，冷了的时候也叫。" },
+    { "es": "La gallina busca el maíz y el trigo,", "zh": "鸡妈妈去找玉米和麦子，" },
+    { "es": "les da la comida y les presta abrigo.", "zh": "喂它们吃东西，还给它们温暖和庇护。" },
+    { "es": "Bajo sus dos alas, acurrucaditos,", "zh": "在妈妈的两只翅膀下面，小鸡们缩成一团，" },
+    { "es": "hasta el otro día duermen los pollitos.", "zh": "一直睡到第二天。" }
+  ],
+  "words": {
+    "los": { "ipa": "los", "say": "罗丝（los），o 短而清楚", "zh": "（这些）——阳性复数的“the”", "pos": "定冠词 · 阳性 · 复数", "use": "放在阳性复数名词前：los pollitos 小鸡们。四个形式：el（阳单）la（阴单）los（阳复）las（阴复）。", "cmp": "中文说“小鸡”就够了，不需要冠词；西语名词前几乎总要有冠词，而且要跟名词的阴阳性、单复数一致。可以把冠词当成“必须跟着名词走的小尾巴”。" },
+    "pollitos": { "ipa": "po.ˈʝi.tos", "say": "po-YEE-tos，重音在 li；ll 在拉美多数地方读成 y 的音", "zh": "小鸡们（亲昵的说法）", "pos": "名词 · 阳性 · 复数", "use": "pollo（鸡、小鸡；也指鸡肉）+ -ito（小称）+ -s（复数）= pollitos。", "cmp": "中文用“小”字或叠词显得可爱（小鸡、鸡宝宝）；西语把“小、可爱”做成词尾 -ito / -ita，直接长在单词上。" },
+    "dicen": { "ipa": "ˈdi.sen", "say": "DEE-sen，重音在 di；拉美 c 读 s，西班牙读成咬舌的 th", "zh": "说；（小鸡）叫", "pos": "动词 decir（说）· 现在时 · 他们", "use": "decir 是不规则动词：digo 我说、dices 你说、dice 他说、decimos 我们说、dicen 他们说。歌里小鸡“说” pío，就是“叫”。", "cmp": "中文“说”永远不变，靠前面的“我/你/他们”分辨是谁；西语动词词尾本身就告诉你是谁在说：-en = 他们，所以主语常常可以省掉。" },
+    "pío": { "ipa": "ˈpi.o", "say": "PEE-o，两个音节，重音在 í（有重音符号）", "zh": "叽叽（小鸡叫声）", "pos": "拟声词", "use": "pío, pío, pío 就是“叽叽叽”。", "cmp": "中文“叽叽”，英文 cheep，西语 pío——拟声词各语言不同，整块记住就行。" },
+    "cuando": { "ipa": "ˈkwan.do", "say": "KWAN-do，重音在 cuan", "zh": "当……的时候", "pos": "连词（引出时间）", "use": "cuando + 句子：cuando tienen hambre 当它们饿的时候。带重音符号的 ¿cuándo? 是疑问词“什么时候？”。", "cmp": "中文“……的时候”放在后面（饿的时候）；西语 cuando 放在最前面（cuando tienen hambre），顺序正好相反。" },
+    "tienen": { "ipa": "ˈtje.nen", "say": "TYEH-nen，ti 和 e 连成一拍", "zh": "有（他们有）", "pos": "动词 tener（有）· 现在时 · 他们", "use": "tengo 我有、tienes 你有、tiene 他有、tenemos 我们有、tienen 他们有。tener + 名词表示身体感觉：tener hambre 饿、tener frío 冷、tener sed 渴、tener sueño 困。", "cmp": "中文说“饿了、冷了”，用的是形容词；西语说“有饥饿、有寒冷”（tener + 名词），所以要整组记 tener hambre，不能照中文直译成“是饿的”。" },
+    "hambre": { "ipa": "ˈam.bre", "say": "AHM-breh，h 永远不发音", "zh": "饥饿", "pos": "名词 · 阴性", "use": "tener hambre 饿了；tengo mucha hambre 我很饿（用 mucha 阴性，因为 hambre 是阴性）。", "cmp": "中文“饿”是形容词/动词；西语 hambre 是名词，配 tener 用。另外字母 h 在西语里是哑的：hambre 听起来像 ambre。" },
+    "frío": { "ipa": "ˈfri.o", "say": "FREE-o，两个音节；r 是舌尖轻轻弹一下", "zh": "冷；寒冷", "pos": "名词 / 形容词 · 阳性", "use": "tener frío 人觉得冷；hace frío 天气冷；el agua está fría 水是凉的。", "cmp": "中文这三种都说“冷”；西语分得很清：人感觉冷用 tener，天气冷用 hacer，东西本身凉用 estar。" },
+    "la": { "ipa": "la", "say": "la，像“拉”但短一点", "zh": "（这个）——阴性单数的“the”", "pos": "定冠词 · 阴性 · 单数", "use": "la gallina 母鸡、la comida 食物。", "cmp": "中文用量词区分事物（一只鸡、一顿饭）；西语用冠词，而且分阴阳：la 配阴性，el 配阳性。" },
+    "gallina": { "ipa": "ɡa.ˈʝi.na", "say": "ga-YEE-na，重音在 lli；ll 读 y", "zh": "母鸡（歌里就是鸡妈妈）", "pos": "名词 · 阴性 · 单数", "use": "gallo 公鸡、gallina 母鸡、pollo / pollito 小鸡。", "cmp": "中文在前面加“公/母”；西语常靠词尾 -o / -a 区分雄雌：gallo → gallina。" },
+    "busca": { "ipa": "ˈbus.ka", "say": "BOOS-ka，重音在 bus", "zh": "找、寻找（她找）", "pos": "动词 buscar · 现在时 · 他/她", "use": "busco 我找、buscas 你找、busca 她找。直接接要找的东西：busca el maíz 找玉米。", "cmp": "和中文一样“动词 + 东西”：找玉米 = busca el maíz，语序相同；只是动词词尾 -a 表示“她”。" },
+    "el": { "ipa": "el", "say": "el，像英语 L 的读音", "zh": "（这个）——阳性单数的“the”", "pos": "定冠词 · 阳性 · 单数", "use": "el maíz 玉米、el trigo 小麦、el día 天。注意带重音的 él 是“他”。", "cmp": "中文没有“这个/那个”之外的冠词；西语每个名词都自带阴阳性，记单词时要连冠词一起记：el maíz，而不是只记 maíz。" },
+    "maíz": { "ipa": "ma.ˈis", "say": "ma-EES，三个音节不是两个，重音在 í", "zh": "玉米", "pos": "名词 · 阳性", "use": "el maíz；复数 los maíces（z 变 c）。", "cmp": "重音符号 í 告诉你要把 a 和 i 分开读：ma-íz，而不是“麦斯”。中文靠声调，西语靠重音位置，读错重音会像读错声调。" },
+    "y": { "ipa": "i", "say": "ee，像“衣”", "zh": "和；而且", "pos": "连词", "use": "el maíz y el trigo 玉米和麦子。后面的词以 i- / hi- 开头时变成 e：padre e hijo。", "cmp": "中文“和”主要连名词，“吃饭和睡觉”就有点别扭；西语 y 连名词、动词、整句都很自然：les da la comida y les presta abrigo。" },
+    "trigo": { "ipa": "ˈtri.ɣo", "say": "TREE-go；tr 舌尖弹一下；g 在两个元音间很轻", "zh": "小麦、麦子", "pos": "名词 · 阳性", "use": "el trigo；pan de trigo 小麦面包。", "cmp": "注意 tr 不是中文“吹”或英语 tree 的卷舌，而是 t 后面舌尖快速轻弹一下。" },
+    "les": { "ipa": "les", "say": "les，像“累斯”很短", "zh": "给他们、对它们", "pos": "间接宾语代词 · 复数", "use": "les da = 给它们；les presta = 借给它们。放在变好位的动词前面。", "cmp": "中文“给它们”是“给 + 它们”，西语把“它们”缩成一个小词 les 直接贴在动词前：les da la comida = 给它们食物。" },
+    "da": { "ipa": "da", "say": "da，像“打”但不送气", "zh": "给（她给）", "pos": "动词 dar（给）· 现在时 · 他/她", "use": "doy 我给、das 你给、da 她给、damos 我们给、dan 他们给。", "cmp": "西语的 d 比汉语拼音 d 更软、不送气；词尾 -a 就是“她/他”，主语可以省略。" },
+    "comida": { "ipa": "ko.ˈmi.ða", "say": "ko-MEE-tha，两个元音中间的 d 很轻，像英语 this 的 th", "zh": "食物、饭", "pos": "名词 · 阴性", "use": "la comida；来自动词 comer（吃）。", "cmp": "中文“吃 → 吃的”；西语 comer → comida，动词换个词尾就变名词。" },
+    "presta": { "ipa": "ˈpres.ta", "say": "PREHS-ta，重音在 pres", "zh": "借给；（这里）给予、提供", "pos": "动词 prestar · 现在时 · 他/她", "use": "presto 我借给、prestas 你借给、presta 她借给。prestar abrigo 提供庇护；prestar atención 注意；prestar ayuda 帮忙。", "cmp": "中文“借”是要还的；西语 prestar 除了“借给”，还常表示“给予、提供”，比如 prestar atención 字面是“借出注意力”= 注意听。" },
+    "abrigo": { "ipa": "a.ˈβri.ɣo", "say": "a-BREE-go，b 在元音中间嘴唇轻轻碰一下", "zh": "外套；（这里）温暖、庇护", "pos": "名词 · 阳性", "use": "el abrigo 外套、大衣；dar / prestar abrigo 给予庇护、给人遮风挡雨。", "cmp": "中文“外套”和“庇护”是两个词；西语一个 abrigo 两用：外套本来就是“护着你、给你温暖的东西”。" },
+    "bajo": { "ipa": "ˈba.xo", "say": "BAH-ho，j 是喉咙里的 h 音，比拼音 h 摩擦更重", "zh": "在……下面", "pos": "介词（也可作形容词“矮的、低的”）", "use": "bajo sus alas 在它的翅膀下面；bajo la mesa 在桌子下面。", "cmp": "中文要说“在……下面”，把东西夹在中间；西语只用一个词 bajo 放在前面：bajo sus alas。" },
+    "sus": { "ipa": "sus", "say": "soos，像“苏斯”很短", "zh": "她的 / 他的 / 它们的（后面是复数东西）", "pos": "物主形容词 · 复数", "use": "su ala 她的一只翅膀 → sus alas 她的翅膀们。su / sus 跟着“被拥有的东西”的单复数变，不跟主人变。", "cmp": "中文“她的”永远不变；西语 sus 的 -s 是因为 alas 是复数，而不是因为“她”。这点中文和英语的人都容易错。" },
+    "dos": { "ipa": "dos", "say": "dos，像“多斯”", "zh": "二、两（个）", "pos": "数词", "use": "uno 一、dos 二、tres 三。dos alas 两只翅膀。", "cmp": "中文“两只翅膀”中间要量词“只”；西语数字直接加名词：dos alas，没有量词。" },
+    "alas": { "ipa": "ˈa.las", "say": "AH-las，重音在 a", "zh": "翅膀（复数）", "pos": "名词 · 阴性 · 复数（单数 ala）", "use": "单数说 el ala（不是 la ala），复数说 las alas。", "cmp": "ala 是阴性，但单数前用 el：以重读 a 开头的阴性词（el ala、el agua、el hambre）用 el，避免 la-a 两个 a 撞在一起。到了复数又回到 las alas。" },
+    "acurrucaditos": { "ipa": "a.ku.ru.ka.ˈði.tos", "say": "a-koo-rroo-ka-DEE-tos；rr 要舌尖连续颤动（大舌音）", "zh": "蜷缩成一团的（小小的）", "pos": "形容词 · 阳性 · 复数", "use": "acurrucado（蜷缩着的）+ -ito 小称 = acurrucadito；这里 -os 是因为形容的是 los pollitos（阳性复数）。", "cmp": "西语连形容词都能加 -ito 表示可爱、亲昵；中文要用“小小的、缩成一团”来表达这种感觉。形容词还要跟名词的阴阳性和单复数保持一致。" },
+    "hasta": { "ipa": "ˈas.ta", "say": "AHS-ta，h 不发音", "zh": "直到；一直到", "pos": "介词", "use": "hasta el otro día 一直到第二天；hasta mañana 明天见；hasta luego 回头见。", "cmp": "中文要说“一直睡到第二天”，“一直……到”分开放；西语一个 hasta 放在时间前面就够了。" },
+    "otro": { "ipa": "ˈo.tro", "say": "OH-tro，重音在 o", "zh": "另一个", "pos": "形容词 / 限定词", "use": "歌里 hasta el otro día = 一直到第二天；现代口语里 el otro día 多指“前几天”。说“另一个”时直接 otro día，不说 un otro día。", "cmp": "中文“另一个”里有“一”；西语 otro 本身就包含“一个”的意思，前面不再加 un。" },
+    "día": { "ipa": "ˈdi.a", "say": "DEE-a，两个音节，重音在 í", "zh": "天、日子", "pos": "名词 · 阳性（虽然以 -a 结尾）", "use": "el día；buenos días 早上好。", "cmp": "“-o 阳性、-a 阴性”只是大多数情况，día 就是例外：el día。所以记单词一定连冠词一起记。" },
+    "duermen": { "ipa": "ˈdwer.men", "say": "DWEHR-men，ue 连成一拍", "zh": "睡觉（他们睡）", "pos": "动词 dormir（睡）· 现在时 · 他们", "use": "dormir 是 o→ue 的变化动词：duermo 我睡、duermes 你睡、duerme 他睡、dormimos 我们睡、duermen 他们睡。", "cmp": "中文“睡”永远一个样；西语动词词尾要变，有些连中间的元音也变（o → ue），先整组背熟最常用的几个。" }
+  },
+  "vocab": [
+    { "title": "感觉", "note": "tener + 名词是固定搭配，要整组记", "items": [
+      { "es": "tener hambre", "zh": "饿了" },
+      { "es": "tener frío", "zh": "冷了" },
+      { "es": "tener sed", "zh": "渴了", "extra": true },
+      { "es": "tener sueño", "zh": "困了", "extra": true }
+    ]},
+    { "title": "鸡一家", "items": [
+      { "es": "el pollito", "zh": "小鸡" },
+      { "es": "la gallina", "zh": "母鸡、鸡妈妈" },
+      { "es": "el gallo", "zh": "公鸡", "extra": true },
+      { "es": "el pollo", "zh": "鸡；鸡肉", "extra": true }
+    ]},
+    { "title": "吃的", "items": [
+      { "es": "la comida", "zh": "食物、饭" },
+      { "es": "el maíz", "zh": "玉米" },
+      { "es": "el trigo", "zh": "小麦" }
+    ]},
+    { "title": "身体和位置", "items": [
+      { "es": "el ala", "zh": "翅膀（复数 las alas）" },
+      { "es": "bajo", "zh": "在……下面" },
+      { "es": "dos", "zh": "二" }
+    ]},
+    { "title": "动作", "note": "歌里都是“她”或“他们”的形式", "items": [
+      { "es": "dicen", "zh": "（他们）说、叫 ← decir" },
+      { "es": "tienen", "zh": "（他们）有 ← tener" },
+      { "es": "busca", "zh": "（她）找 ← buscar" },
+      { "es": "da", "zh": "（她）给 ← dar" },
+      { "es": "presta", "zh": "（她）借给、提供 ← prestar" },
+      { "es": "duermen", "zh": "（他们）睡 ← dormir" }
+    ]},
+    { "title": "其他", "items": [
+      { "es": "pío", "zh": "叽叽（小鸡叫声）" },
+      { "es": "cuando", "zh": "当……的时候" },
+      { "es": "hasta", "zh": "直到" },
+      { "es": "y", "zh": "和" },
+      { "es": "el otro día", "zh": "（歌里）第二天" },
+      { "es": "acurrucadito", "zh": "蜷缩着的" },
+      { "es": "el abrigo", "zh": "外套；温暖、庇护" }
+    ]}
+  ],
+  "tips": [
+    { "title": "-ito 是小称后缀", "body": "pollo 加上 -ito 就变成 pollito“小鸡”，带亲昵的意思；歌里连形容词都加了：acurrucado → acurrucadito。", "cmp": "中文靠“小”字和叠词（小鸡、宝宝）；西语把“小、可爱”直接做进词尾。阴性用 -ita：casa → casita 小房子。", "ex": ["pollitos", "acurrucaditos"] },
+    { "title": "abrigo：外套 → 温暖、庇护", "body": "abrigo 本来是“外套”，歌里 les presta abrigo 是“给它们温暖、庇护”的意思。", "cmp": "中文是两个词，西语一个词兼两义：外套本来就是“给你挡风、保暖的东西”。", "ex": ["el abrigo", "abrigo"] },
+    { "title": "每个名词都分阴阳，冠词跟着变", "body": "el / los 配阳性，la / las 配阴性：el maíz、la gallina、los pollitos。-o 结尾多是阳性，-a 结尾多是阴性，但有例外：el día（阳性）。", "cmp": "中文名词没有性别，用量词（一只、一顿）；西语用冠词，还得和名词的阴阳、单复数配套。记单词时连冠词一起记：el día，不要只记 día。", "ex": ["el maíz", "la gallina", "los", "el otro día"] },
+    { "title": "el ala：阴性词也会用 el", "body": "ala 是阴性，但单数说 el ala；规则是：重读的 a 开头的阴性单数名词前用 el（el ala、el agua、el hambre），复数仍是 las alas。", "cmp": "这是为了避免 la-a 两个 a 连在一起不好读。中文没有这种现象，当成“读音润滑剂”记住就好。", "ex": ["el ala", "alas"] },
+    { "title": "动词词尾告诉你“谁”", "body": "dicen、tienen、duermen 的 -en = 他们；busca、da、presta 的 -a = 她（鸡妈妈）。所以西语常常不说主语。", "cmp": "中文“说、有、睡”永远不变，全靠“我/你/他们”；西语主语藏在动词词尾里。dormir 还会变元音：dormir → duermen。", "ex": ["dicen", "tienen", "duermen", "busca"] },
+    { "title": "sus 跟着“东西”变，不跟着“主人”变", "body": "sus alas = 她的（两只）翅膀。用 sus 而不是 su，是因为 alas 是复数。", "cmp": "中文“她的”永远不变；西语物主词要和后面的名词单复数一致。", "ex": ["sus"] },
+    { "title": "小代词放在动词前面", "body": "les da la comida = 给它们食物；les presta abrigo = 给它们庇护。les（给它们）贴在动词前。", "cmp": "中文说“给它们……”，西语把“它们”缩成 les，放在动词前面，顺序是：les + 动词 + 东西。", "ex": ["les", "da"] },
+    { "title": "时间、位置词放在前面", "body": "cuando tienen hambre（当……饿的时候）、bajo sus alas（在……翅膀下面）、hasta el otro día（直到第二天）。", "cmp": "中文是“饿的时候”“翅膀下面”，关键词在后面；西语的 cuando / bajo / hasta 一律放在最前面，一个词就够，不用“在……下面”这样前后夹。", "ex": ["cuando", "bajo", "hasta"] },
+    { "title": "四个最先要会的发音", "body": "h 不发音（hambre = ambre、hasta = asta）；ll 读 y（pollito、gallina）；j 是喉咙里的 h（bajo）；r 轻弹、rr 大舌颤（frío、acurrucadito）。带 ´ 的字母就是重音所在：pío、maíz、día。", "cmp": "中文靠声调分意思，西语靠重音位置；元音 a e i o u 永远只有一种读法，比英语简单，看到就能读。", "ex": ["hambre", "pollitos", "bajo", "acurrucaditos"] }
+  ]
+}
