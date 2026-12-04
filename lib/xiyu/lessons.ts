@@ -4,7 +4,8 @@ export type XyWord = { ipa: string; say: string; zh: string; pos: string; use: s
 export type XyLesson = {
   slug: string; title: string; titleZh: string; level: string; about: string;
   source: { youtubeId: string; videoTitle: string; channel: string };
-  lines: { es: string; zh: string }[];
+  sungNote?: string;
+  lines: { es: string; zh: string; sung?: { start: number; end: number }[] }[];
   words: Record<string, XyWord>;
   vocab: { title: string; note?: string; items: { es: string; zh: string; extra?: boolean }[] }[];
   tips: { title: string; body: string; cmp: string; ex?: string[] }[];

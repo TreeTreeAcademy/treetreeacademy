@@ -1358,3 +1358,13 @@ a.site-nav__lang:hover { background: var(--color-forest-deep, #026b33); color: #
 .xy-mean { font-size: 1.08rem !important; font-weight: 600; }
 .xy-pos { display: inline-block; margin-left: 0.5rem; font-size: 0.75rem; font-weight: 500; color: var(--color-accent); background: var(--color-surface-soft);
   border-radius: 999px; padding: 0.05rem 0.5rem; vertical-align: middle; }
+
+.xy-video__host, .xy-video__host iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.xy-lyrics li.is-singing { border-color: #e0b000; background: #fff8d6; }
+.xy-sung { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.45rem; }
+.xy-sung__btn { font: inherit; font-size: 0.88rem; font-weight: 600; min-height: 2.4rem; padding: 0.35rem 0.8rem;
+  border-radius: 999px; border: 1.5px solid var(--color-border); background: #fff; color: var(--color-text);
+  cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.xy-sung__btn:disabled { opacity: 0.55; }
+.xy-sung__btn.is-on { background: #fff3c4; border-color: #e0b000; color: #7a5d00; }
+.xy-sung__btn--rep { font-weight: 500; }
