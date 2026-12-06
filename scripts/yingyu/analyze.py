@@ -177,7 +177,7 @@ def gemini(audio_path, mime, payload, model):
     body = {"contents": [{"parts": [{"text": PROMPT + json.dumps(payload, ensure_ascii=False)},
                                     {"inline_data": {"mime_type": mime, "data": base64.b64encode(open(audio_path, "rb").read()).decode()}}]}],
             "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json", "responseSchema": SCHEMA, "maxOutputTokens": 32000}}
-    models = [model] + [m for m in ["gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.1-flash-lite"] if m != model]
+    models = [model] + [m for m in ["gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-3.6-flash", "gemini-3.1-flash-lite"] if m != model]
     last = None
     for m in models:
         for attempt in range(4):
@@ -201,7 +201,7 @@ def gemini(audio_path, mime, payload, model):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--audio", required=True); ap.add_argument("--script", required=True)
-    ap.add_argument("--work", required=True); ap.add_argument("--gemini-model", default=os.environ.get("YINGYU_GEMINI_MODEL", "gemini-3.5-flash"))
+    ap.add_argument("--work", required=True); ap.add_argument("--gemini-model", default=os.environ.get("YINGYU_GEMINI_MODEL", "gemini-3.5-flash-lite"))
     ap.add_argument("--whisper", default="large-v3"); ap.add_argument("--whisper2", default="small")
     a = ap.parse_args(); W = a.work; os.makedirs(W, exist_ok=True); t0 = time.time()
     wav = os.path.join(W, "rec.wav")

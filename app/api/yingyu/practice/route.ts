@@ -92,12 +92,3 @@ Write still_off, tip and praise in Simplified Chinese (English words and IPA may
   }
 }
 
-// Deploy check (Bearer READER_IMPORT_TOKEN): can THIS route's bundle read/decrypt the lesson files? Counts only.
-export async function GET(req: Request) {
-  const { importAuthorized, importDenied } = await import("@/lib/reader/importauth");
-  if (!importAuthorized(req)) return importDenied();
-  const { readAnalysis, readManifest } = await import("@/lib/yingyu/crypto");
-  const man = await readManifest();
-  const a = man[0] ? await readAnalysis(man[0].id) : null;
-  return Response.json({ lessons: man.length, sentences: a ? Object.keys(a.sentences).length : 0, issues: a?.issues.length ?? 0 }, { headers: { "Cache-Control": "no-store" } });
-}
