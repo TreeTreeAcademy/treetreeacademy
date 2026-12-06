@@ -1,7 +1,7 @@
 // Box-side health check for 口语助教 (Bearer READER_IMPORT_TOKEN): can the server decrypt the private lessons?
 // Returns only counts — never content.
 import { importAuthorized, importDenied } from "@/lib/reader/importauth";
-import { readAnalysis, readPrivate } from "@/lib/yingyu/crypto";
+import { readAnalysis, readManifest, readPrivate } from "@/lib/yingyu/crypto";
 import { YY_LESSONS } from "@/lib/yingyu/lessons";
 import { blobConfigured } from "@/lib/reader/blob";
 import { aiConfigured, currentModel } from "@/lib/reader/ai";
@@ -10,7 +10,9 @@ export const runtime = "nodejs";
 export async function GET(req: Request) {
   if (!importAuthorized(req)) return importDenied();
   const out = [];
-  for (const l of YY_LESSONS) {
+  const man = await readManifest();
+  const only = new URL(req.url).searchParams.get("lesson");
+  for (const l of (man.length ? man : YY_LESSONS).filter((x) => !only || x.id === only)) {
     const canary = (await readPrivate(l.id, "canary"))?.toString() === "tta-yingyu-ok";
     const a = canary ? await readAnalysis(l.id) : null;
     let clipOk = 0;

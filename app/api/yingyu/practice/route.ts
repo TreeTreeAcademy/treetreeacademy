@@ -2,7 +2,8 @@
 // device) for one word or sentence; Gemini compares it with the target and the original issue note and answers in
 // Chinese. Nothing is stored: no Blob, no KV — the audio lives only in this request.
 import { requireUser, unauthorized } from "@/lib/reader/session";
-import { readAnalysis } from "@/lib/yingyu/crypto";
+import { canAccessLesson, readAnalysis } from "@/lib/yingyu/crypto";
+import { isAdmin } from "@/lib/reader/users";
 import { aiConfigured, aiErrorResponse, generateJSON, type Part } from "@/lib/reader/ai";
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
@@ -50,7 +51,7 @@ export async function POST(req: Request) {
   const ti = Number(form.get("ti"));
   const attempt = form.get("audio") as File | null;
   const orig = form.get("orig") as File | null;
-  const a = lesson ? await readAnalysis(lesson) : null;
+  const a = lesson && (await canAccessLesson(user, lesson, isAdmin(user))) ? await readAnalysis(lesson) : null;
   const s = a?.sentences[sid];
   if (!a || !s || s.lang !== "en") return err(404, "not_found", "找不到这一句。");
   const tok = kind === "word" ? s.tokens[ti] : null;
@@ -89,4 +90,14 @@ Write still_off, tip and praise in Simplified Chinese (English words and IPA may
   } catch (e) {
     return aiErrorResponse(e);
   }
+}
+
+// Deploy check (Bearer READER_IMPORT_TOKEN): can THIS route's bundle read/decrypt the lesson files? Counts only.
+export async function GET(req: Request) {
+  const { importAuthorized, importDenied } = await import("@/lib/reader/importauth");
+  if (!importAuthorized(req)) return importDenied();
+  const { readAnalysis, readManifest } = await import("@/lib/yingyu/crypto");
+  const man = await readManifest();
+  const a = man[0] ? await readAnalysis(man[0].id) : null;
+  return Response.json({ lessons: man.length, sentences: a ? Object.keys(a.sentences).length : 0, issues: a?.issues.length ?? 0 }, { headers: { "Cache-Control": "no-store" } });
 }

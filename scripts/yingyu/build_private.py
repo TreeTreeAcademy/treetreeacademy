@@ -50,8 +50,13 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--work", required=True); ap.add_argument("--lesson", required=True)
     ap.add_argument("--repo", default=os.path.join(os.path.dirname(__file__), "..", ".."))
     ap.add_argument("--title", default="口语助教 · 第 1 篇"); ap.add_argument("--audio", default="rec1.m4a")
+    ap.add_argument("--owner", default="sasha"); ap.add_argument("--date", default=""); ap.add_argument("--script-label", default="Sasha 提供的脚本（2026-12-06）")
     a = ap.parse_args(); W = a.work; key = key_from_env()
-    spec = importlib.util.spec_from_file_location("curated", os.path.join(W, "curated.py")); cur = importlib.util.module_from_spec(spec); spec.loader.exec_module(cur)
+    if os.path.exists(os.path.join(W, "curated.json")):
+        import types
+        cur = types.SimpleNamespace(**json.load(open(os.path.join(W, "curated.json"))))
+    else:
+        spec = importlib.util.spec_from_file_location("curated", os.path.join(W, "curated.py")); cur = importlib.util.module_from_spec(spec); spec.loader.exec_module(cur)
     st = json.load(open(os.path.join(W, "stage2.json"))); S = st["S"]
     fa = {int(k): v for k, v in json.load(open(os.path.join(W, "fa.json"))).items()}
     extra = json.load(open(os.path.join(W, "extra.json"))) if os.path.exists(os.path.join(W, "extra.json")) else {}
@@ -127,11 +132,19 @@ def main():
     missing = sorted(c for c in need if c not in clips)
     if missing: sys.exit(f"missing clips: {missing[:10]}")
     analysis = {"lesson": a.lesson, "title": a.title, "voice": "Kokoro af_heart（美式英语女声）",
-                "script": "Sasha 提供的脚本（2026-12-06）", "paragraphs": paragraphs, "sentences": sentences,
+                "script": a.script_label, "owner": a.owner, "paragraphs": paragraphs, "sentences": sentences,
                 "issues": issues, "summary": cur.SUMMARY, "method": getattr(cur, "METHOD", {}), "clips": clips,
                 "duration": extra.get("duration")}
     open(os.path.join(outdir, "analysis.bin"), "wb").write(enc(key, json.dumps(analysis, ensure_ascii=False).encode()))
     open(os.path.join(outdir, "canary.bin"), "wb").write(enc(key, b"tta-yingyu-ok"))
+    # encrypted manifest of all lessons (id, title, date, owner) — the page lists lessons from it, not from KV
+    mpath = os.path.join(a.repo, "private", "yingyu", "manifest.bin")
+    man = []
+    if os.path.exists(mpath):
+        from cryptography.hazmat.primitives.ciphers.aead import AESGCM as _A
+        raw = open(mpath, "rb").read(); man = json.loads(_A(key).decrypt(raw[:12], raw[12:], None))
+    man = [m for m in man if m["id"] != a.lesson] + [{"id": a.lesson, "title": a.title, "date": a.date, "owner": a.owner}]
+    open(mpath, "wb").write(enc(key, json.dumps(man, ensure_ascii=False).encode()))
     print(f"{len(sentences)} sentences, {len(issues)} issues, {len(clips)} encrypted files -> {outdir}")
 
 if __name__ == "__main__":

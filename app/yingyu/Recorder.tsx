@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 // With Vercel Blob connected the audio goes to a PRIVATE blob + a small text record (/api/yingyu/submit).
 // Without it, the recording stays on this device (IndexedDB) — honest "待分析" state, nothing is lost.
 type Local = { id: string; at: string; script: string; mime: string; size: number; dur?: number; audio?: Blob };
-type Server = { id: string; at: string; script: string; size: number; status: string };
+type Server = { id: string; at: string; script: string; size: number; status: string; lesson?: string; error?: string; started?: string };
 
 const DB = "tt-yingyu", STORE = "subs";
 function db(): Promise<IDBDatabase> {
@@ -37,9 +37,16 @@ export default function Recorder({ blob }: { blob: boolean }) {
 
   const refresh = async () => {
     try { setLocal(((await idb<Local[]>("readonly", (s) => s.getAll())) || []).sort((x, y) => y.at.localeCompare(x.at))); } catch { /* private mode */ }
-    if (blob) try { const r = await fetch("/api/yingyu/submit"); if (r.ok) setServer((await r.json()).items || []); } catch { /* offline */ }
+    try { const r = await fetch("/api/yingyu/submit"); if (r.ok) setServer((await r.json()).items || []); } catch { /* offline */ }
   };
   useEffect(() => { refresh(); }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  // while something is waiting or being analyzed, re-check every 30 s (one tiny KV read per check)
+  const busyServer = server.some((x) => x.status === "pending" || x.status === "analyzing");
+  useEffect(() => {
+    if (!busyServer) return;
+    const t = window.setInterval(refresh, 30000);
+    return () => clearInterval(t);
+  }, [busyServer]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const take = (b: Blob) => { setAudio(b); if (audioUrl) URL.revokeObjectURL(audioUrl); setAudioUrl(URL.createObjectURL(b)); };
 
@@ -78,7 +85,7 @@ export default function Recorder({ blob }: { blob: boolean }) {
         const up = await upload(`reader-uploads/${user}/yingyu-${Date.now()}.${ext}`, audio, { access: "private", handleUploadUrl: "/api/reader/upload", contentType: audio.type || undefined } as never);
         const r = await fetch("/api/yingyu/submit", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ ...meta, url: up.url }) });
         if (!r.ok) throw new Error("submit");
-        setMsg("✓ 已提交到服务器私密存储，待分析。分析做好后会出现在本页上方。");
+        setMsg("✓ 已提交到服务器私密存储。系统会自动分析（通常 10–20 分钟），全部示范音准备好后状态会变成“已完成”。");
       } else {
         await idb("readwrite", (s) => s.put({ id: Date.now().toString(36), at: new Date().toISOString(), ...meta, audio }));
         setMsg("✓ 已保存在这台设备上，待分析。（服务器音频存储还没开通，录音不会离开你的手机。）");
@@ -115,10 +122,16 @@ export default function Recorder({ blob }: { blob: boolean }) {
         </div>
       )}
       {msg && <p className="yy-msg">{msg}</p>}
-      {!blob && <p className="yy-legend-mini">现在的状态：页面里可以录音和保存，但自动 AI 分析和服务器音频存储还没开通，提交后显示“待分析”，由管理员整理后放到本页。</p>}
+      {!blob && <p className="yy-legend-mini">现在的状态：服务器音频存储（Vercel Blob）还没开通，录音先保存在这台设备上，显示“待分析”。开通后，提交会自动上传并全自动分析。</p>}
       {(server.length > 0 || local.length > 0) && <p className="yy-sheet__h">我的提交</p>}
       {server.map((x) => (
-        <div key={x.id} className="yy-sub"><span>{fmt(x.at)}</span><span className="yy-sub__s">{x.script.slice(0, 40)}…</span><span className="yy-badge yy-badge--pause">{x.status === "done" ? "已分析" : "已提交，待分析"}</span></div>
+        <div key={x.id} className="yy-sub">
+          <span>{fmt(x.at)}</span><span className="yy-sub__s">{x.script.slice(0, 40)}…</span>
+          {x.status === "done" && x.lesson ? <a className="yy-badge yy-badge--ok" href={`/yingyu/${x.lesson}`}>已完成 · 打开 →</a>
+            : x.status === "analyzing" ? <span className="yy-badge yy-badge--pause">分析中…（通常 10–20 分钟）</span>
+            : x.status === "error" ? <span className="yy-badge yy-badge--pron">分析失败：{x.error || "请重新提交"}</span>
+            : <span className="yy-badge yy-badge--diff">已提交，排队等待分析</span>}
+        </div>
       ))}
       {local.map((x) => (
         <div key={x.id} className="yy-sub">

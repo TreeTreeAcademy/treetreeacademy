@@ -1471,3 +1471,7 @@ body.yy-open .en-header {
 .yy-fb--bad { background: #fff1f0; border-color: #f5b5b0; }
 .yy-hist { display: flex; flex-direction: column; gap: 0.3rem; }
 .yy-hist__i { font: inherit; font-size: 0.82rem; text-align: left; border-radius: 8px; padding: 0.35rem 0.55rem; border: 1px solid var(--color-border); cursor: pointer; }
+.yy-badge--ok { background: #eefae3; color: #2f6b0f; border-color: #9bd56a; text-decoration: none; }
+.yy-lessons { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; }
+.yy-lessons a { font-size: 13px; padding: 4px 10px; border-radius: 999px; border: 1px solid #ddd; text-decoration: none; color: inherit; }
+.yy-lessons a.is-on { background: #2f6b0f; color: #fff; border-color: #2f6b0f; }

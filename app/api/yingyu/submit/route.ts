@@ -1,26 +1,18 @@
 // 口语助教 new practice submissions. Audio goes to PRIVATE Vercel Blob (browser upload via /api/reader/upload,
-// path reader-uploads/<user>/yingyu-...); this route only keeps a small text list per user in KV (no audio in KV).
-// Without BLOB_READ_WRITE_TOKEN the page keeps recordings on the device instead and never calls POST.
+// path reader-uploads/<user>/yingyu-...); this route keeps only a small text record per user in KV (no audio in KV)
+// and raises one flag key for the box worker. Without BLOB_READ_WRITE_TOKEN the page keeps recordings on the device.
 import { requireUser, unauthorized } from "@/lib/reader/session";
 import { blobConfigured, blobPrefix } from "@/lib/reader/blob";
-import { kvGet, kvSet } from "@/lib/reader/store";
+import { listSubs, raiseFlag, saveSubs, type Sub } from "@/lib/yingyu/queue";
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
-
-type Sub = { id: string; at: string; script: string; url: string; mime: string; size: number; dur?: number; status: "pending" | "done"; lesson?: string };
-const key = (u: string) => `yingyu:subs:${u}`;
 const noStore = { "Cache-Control": "no-store" };
-
-async function list(user: string): Promise<Sub[]> {
-  try { return JSON.parse((await kvGet(key(user))) || "[]"); } catch { return []; }
-}
 
 export async function GET(req: Request) {
   const user = await requireUser(req);
   if (!user) return unauthorized();
-  if (!blobConfigured()) return Response.json({ blob: false, items: [] }, { headers: noStore });
-  const items = (await list(user)).map(({ url: _u, ...rest }) => rest);
-  return Response.json({ blob: true, items }, { headers: noStore });
+  const items = (await listSubs(user)).map(({ url: _u, ...rest }) => rest);
+  return Response.json({ blob: blobConfigured(), items }, { headers: noStore });
 }
 
 export async function POST(req: Request) {
@@ -33,11 +25,14 @@ export async function POST(req: Request) {
   let ok = false;
   try { const u = new URL(url); ok = u.protocol === "https:" && u.hostname.endsWith(".blob.vercel-storage.com") && decodeURIComponent(u.pathname).slice(1).startsWith(blobPrefix(user)); } catch { /* bad */ }
   if (!ok) return Response.json({ error: "bad_url" }, { status: 400, headers: noStore });
-  const items = await list(user);
+  const script = String(b.script || "").slice(0, 8000);
+  if (!/[A-Za-z]{2}/.test(script)) return Response.json({ error: "no_script", detail: "请先粘贴英文脚本。" }, { status: 400, headers: noStore });
+  const items = await listSubs(user);
   const sub: Sub = {
-    id: `${Date.now().toString(36)}`, at: new Date().toISOString(), script: String(b.script || "").slice(0, 8000), url,
+    id: Date.now().toString(36), at: new Date().toISOString(), script, url, source: "blob",
     mime: String(b.mime || "").slice(0, 60), size: Number(b.size) || 0, dur: Number(b.dur) || undefined, status: "pending",
   };
-  await kvSet(key(user), JSON.stringify([sub, ...items].slice(0, 30)));
+  await saveSubs(user, [sub, ...items]);
+  await raiseFlag();
   return Response.json({ ok: true, id: sub.id }, { headers: noStore });
 }
