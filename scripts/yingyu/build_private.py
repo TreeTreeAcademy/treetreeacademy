@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""英语地道化: assemble one analyzed lesson and write it ENCRYPTED into private/yingyu/<lesson>/.
+"""口语助教: assemble one analyzed lesson and write it ENCRYPTED into private/yingyu/<lesson>/.
 
 The repo is public, so the learner's recording, the script, the analysis and even the model clips (they speak
 the script) are stored only as AES-256-GCM ciphertext. Key = HKDF-SHA256(YINGYU_SECRET or READER_SESSION_SECRET,
@@ -49,7 +49,7 @@ def marked(model):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--work", required=True); ap.add_argument("--lesson", required=True)
     ap.add_argument("--repo", default=os.path.join(os.path.dirname(__file__), "..", ".."))
-    ap.add_argument("--title", default="英语地道化 · 第 1 篇"); ap.add_argument("--audio", default="rec1.m4a")
+    ap.add_argument("--title", default="口语助教 · 第 1 篇"); ap.add_argument("--audio", default="rec1.m4a")
     a = ap.parse_args(); W = a.work; key = key_from_env()
     spec = importlib.util.spec_from_file_location("curated", os.path.join(W, "curated.py")); cur = importlib.util.module_from_spec(spec); spec.loader.exec_module(cur)
     st = json.load(open(os.path.join(W, "stage2.json"))); S = st["S"]

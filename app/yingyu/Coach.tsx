@@ -1,6 +1,7 @@
 "use client";
 import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
+import Practice from "./Practice";
 import type { YyAnalysis, YyIssue, YySentence, YyChunkTok } from "@/lib/yingyu/crypto";
 
 const TYPE: Record<YyIssue["type"], { zh: string; cls: string }> = {
@@ -171,6 +172,9 @@ export default function Coach({ a }: { a: YyAnalysis }) {
           </div>
           {iss.length === 0 && <p className="yy-ok">✓ 这个词没有发现问题。</p>}
           {iss.map((x) => <IssueCard key={x.id} x={x} />)}
+          {t.w && <Practice key={`pw-${s.id}-${sheet.ti}`} lesson={a.lesson} sid={s.id} kind="word" ti={sheet.ti}
+            seg={iss[0] && iss[0].type !== "pause" && iss[0].type !== "diff" ? iss[0].seg : t.s != null ? [t.s - 0.1, t.e! + 0.12] : undefined}
+            recUrl={urls.current.rec} label={`单词 ${t.t}`} onModel={() => playModel(t.w!, `pm-${s.id}-${sheet.ti}`)} />}
           <p className="yy-sheet__h">这一句</p>
           <p className="yy-sheet__sent" lang="en">{s.text}</p>
           <SentenceTools s={s} />
@@ -186,7 +190,13 @@ export default function Coach({ a }: { a: YyAnalysis }) {
               <p className="yy-legend-mini">中文引语，不做英语发音评分。</p>
               {s.seg && <div className="yy-row"><Btn k={`my-${s.id}`} kind="mine" onClick={() => playMine(s.seg![0], s.seg![1], `my-${s.id}`)}>我的原声</Btn></div>}
             </>
-          ) : <SentenceTools s={s} />}
+          ) : (
+            <>
+              <SentenceTools s={s} />
+              <Practice key={`ps-${s.id}`} lesson={a.lesson} sid={s.id} kind="sent" seg={s.seg} recUrl={urls.current.rec}
+                label="整句" onModel={() => playModel(s.model!.m, `pms-${s.id}`)} />
+            </>
+          )}
           {iss.length > 0 && <p className="yy-sheet__h">这一句的标注（{iss.length}）</p>}
           {iss.map((x) => (
             <button key={x.id} type="button" className="yy-issue-link" onClick={() => openIssue(x)}>
@@ -203,7 +213,7 @@ export default function Coach({ a }: { a: YyAnalysis }) {
   return (
     <div className="yy">
       <section className="card yy-sum">
-        <p className="yy-sum__meta">{a.title} · 脚本：{a.script} · 示范音：{a.voice}</p>
+        <p className="yy-sum__meta">{a.title.replace("英语地道化", "口语助教")} · 脚本：{a.script} · 示范音：{a.voice}</p>
         <p className="yy-sum__head">{a.summary.headline}</p>
         <div className="yy-legend">
           {(Object.keys(TYPE) as YyIssue["type"][]).map((k) => (

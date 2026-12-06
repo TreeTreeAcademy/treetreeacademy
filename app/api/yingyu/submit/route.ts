@@ -1,4 +1,4 @@
-// 英语地道化 new practice submissions. Audio goes to PRIVATE Vercel Blob (browser upload via /api/reader/upload,
+// 口语助教 new practice submissions. Audio goes to PRIVATE Vercel Blob (browser upload via /api/reader/upload,
 // path reader-uploads/<user>/yingyu-...); this route only keeps a small text list per user in KV (no audio in KV).
 // Without BLOB_READ_WRITE_TOKEN the page keeps recordings on the device instead and never calls POST.
 import { requireUser, unauthorized } from "@/lib/reader/session";

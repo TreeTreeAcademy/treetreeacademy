@@ -93,7 +93,7 @@ export default function Recorder({ blob }: { blob: boolean }) {
   const download = (x: Local) => {
     if (!x.audio) return;
     const u = URL.createObjectURL(x.audio); const el = document.createElement("a");
-    el.href = u; el.download = `英语地道化-${x.at.slice(0, 10)}.${x.mime.includes("mp4") ? "m4a" : "webm"}`; el.click();
+    el.href = u; el.download = `口语助教-${x.at.slice(0, 10)}.${x.mime.includes("mp4") ? "m4a" : "webm"}`; el.click();
     setTimeout(() => URL.revokeObjectURL(u), 5000);
   };
   const remove = async (x: Local) => { await idb("readwrite", (s) => s.delete(x.id)); refresh(); };

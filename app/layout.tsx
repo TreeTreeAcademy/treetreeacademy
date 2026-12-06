@@ -55,7 +55,7 @@ export default function RootLayout({
                 <a href="/start">免费启动包</a>
                 <a href="/workshop">工作坊</a>
                 <a href="/xiyu">西语实验</a>
-                <a href="/yingyu" title="会员独享，需要登录">英语地道化<span className="nav-lock" aria-label="需要登录">🔒</span></a>
+                <a href="/yingyu" title="会员独享，需要登录">口语助教<span className="nav-lock" aria-label="需要登录">🔒</span></a>
                 <a href="/members" title="需要登录">会员独享<span className="nav-lock" aria-label="需要登录">🔒</span></a>
               </nav>
               <div className="site-header__actions">
@@ -89,7 +89,7 @@ export default function RootLayout({
               <p><a href="/xiaoqun">故事精听</a></p>
               <p><a href="/hanzi">汉字学习</a></p>
               <p><a href="/reader">中文共读AI陪读官</a></p>
-              <p><a href="/yingyu">英语地道化</a></p>
+              <p><a href="/yingyu">口语助教</a></p>
             </div>
             <div className="site-footer__fine">
               <p>© {new Date().getFullYear()} 树儿学院 Tree Tree Academy</p>

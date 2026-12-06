@@ -1369,7 +1369,7 @@ a.site-nav__lang:hover { background: var(--color-forest-deep, #026b33); color: #
 .xy-sung__btn.is-on { background: #fff3c4; border-color: #e0b000; color: #7a5d00; }
 .xy-sung__btn--rep { font-weight: 500; }
 
-/* ===== 英语地道化 (yingyu) ===== */
+/* ===== 口语助教 (yingyu) ===== */
 .yy-page { padding-bottom: 2rem; }
 .yy-h2 { font-size: 1.15rem; margin: 1.4rem 0 0.6rem; }
 .yy-h2 small { font-size: 0.8rem; font-weight: 400; color: var(--color-text-muted); margin-left: 0.4rem; }
@@ -1453,9 +1453,21 @@ body.yy-open .en-header {
 .yy-link { font: inherit; font-size: 0.82rem; background: none; border: 0; color: var(--color-link); text-decoration: underline; cursor: pointer; }
 .yy-lessons { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.6rem 0; }
 .yy-lessons a.is-on { font-weight: 700; }
-/* keep the 5 mobile nav links on one row on phone widths (added with 英语地道化) */
+/* keep the 5 mobile nav links on one row on phone widths (added with 口语助教) */
 @media (max-width: 480px) {
   .site-nav { gap: 2px; }
   .site-nav a { padding: 0.32rem 0.3rem; font-size: 0.86rem; }
   .site-nav .nav-lock { margin-left: 0.1em; }
 }
+/* 口语助教 跟读练习 */
+.yy-prac { border-top: 1px dashed var(--color-border); margin-top: 0.8rem; padding-top: 0.2rem; }
+.yy-play--rec { border-color: #e0574d; background: #fff1f0; }
+.yy-play:disabled { opacity: 0.6; }
+.yy-fb { border-radius: 10px; padding: 0.55rem 0.7rem; margin: 0.5rem 0; border: 1px solid var(--color-border); }
+.yy-fb p { margin: 0.25rem 0; line-height: 1.6; font-size: 0.93rem; }
+.yy-fb__v { font-weight: 700; font-size: 1.05rem !important; }
+.yy-fb--ok { background: #eefae3; border-color: #9bd56a; }
+.yy-fb--mid { background: #fff8e1; border-color: #f3d67e; }
+.yy-fb--bad { background: #fff1f0; border-color: #f5b5b0; }
+.yy-hist { display: flex; flex-direction: column; gap: 0.3rem; }
+.yy-hist__i { font: inherit; font-size: 0.82rem; text-align: left; border-radius: 8px; padding: 0.35rem 0.55rem; border: 1px solid var(--color-border); cursor: pointer; }

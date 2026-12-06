@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""英语地道化: pre-generate model (Kokoro, American English) clips for one lesson.
+"""口语助教: pre-generate model (Kokoro, American English) clips for one lesson.
 
 Usage (box):  /workspace/kokoro/v/bin/python scripts/yingyu/gen_model_audio.py <clips.json> <outdir>
 clips.json = {"<clip id>": {"text": "...", "speed": 0.95, "chunks": ["...", "..."]?}, ...}

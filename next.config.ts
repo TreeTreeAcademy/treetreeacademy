@@ -3,7 +3,7 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   // Static-friendly; content lives in content/ as JSON
   output: undefined,
-  // 英语地道化: encrypted lesson files are read at runtime by these routes; make sure they ship with the functions.
+  // 口语助教: encrypted lesson files are read at runtime by these routes; make sure they ship with the functions.
   outputFileTracingIncludes: {
     "/yingyu": ["./private/yingyu/**/*"],
     "/yingyu/[lesson]": ["./private/yingyu/**/*"],

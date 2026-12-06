@@ -1,4 +1,4 @@
-// 英语地道化 audio: learner recording + model clips, decrypted on the server, login required (also gated by middleware).
+// 口语助教 audio: learner recording + model clips, decrypted on the server, login required (also gated by middleware).
 import { requireUser, unauthorized } from "@/lib/reader/session";
 import { LESSON_RE, TOKEN_RE, readPrivate } from "@/lib/yingyu/crypto";
 export const dynamic = "force-dynamic";

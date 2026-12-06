@@ -1,4 +1,4 @@
-// 英语地道化 private content. The repo is public, so lesson files under private/yingyu/<lesson>/ are AES-256-GCM
+// 口语助教 private content. The repo is public, so lesson files under private/yingyu/<lesson>/ are AES-256-GCM
 // ciphertext ([12-byte IV][ciphertext+tag]). Key = HKDF-SHA256(YINGYU_SECRET || READER_SESSION_SECRET,
 // salt "tta-yingyu-v1", info "content") — same as scripts/yingyu/build_private.py. Server-only.
 import { createDecipheriv, hkdfSync } from "crypto";

@@ -15,8 +15,8 @@ export default async function LessonView({ lessonId, path }: { lessonId: string;
   const a = await readAnalysis(lessonId);
   return (
     <div className="yy-page">
-      <p className="xy-eyebrow">会员独享 🔒 · 英语地道化</p>
-      <h1 className="xy-title">英语地道化<small>朗读诊断：逐句标注 · 单词示范 · 停顿建议</small></h1>
+      <p className="xy-eyebrow">会员独享 🔒 · 口语助教</p>
+      <h1 className="xy-title">口语助教<small>朗读诊断：逐句标注 · 单词示范 · 停顿建议</small></h1>
       {YY_LESSONS.length > 1 && (
         <nav className="yy-lessons">
           {YY_LESSONS.map((l) => (
