@@ -15,7 +15,7 @@ export default function EnMembersPage() {
           <p className="lp-small"><a href="/members" lang="zh-CN">中文版 →</a></p>
           <p className="lp-eyebrow">Members only 🔒</p>
           <h1 className="lp-h1 lp-h1--md">The members&apos; practice room</h1>
-          <p className="lp-sub">The three tools below are for members. Click any of them — if you&apos;re not signed in yet, you&apos;ll be asked to log in first.</p>
+          <p className="lp-sub">The tools below are for members. Click any of them — if you&apos;re not signed in yet, you&apos;ll be asked to log in first.</p>
           <div className="vz-cards vz-cards--3 mb-grid">
             {MEMBERS_EN.map((x) => (
               <a key={x.href} href={x.href} className="vz-card mb-card">

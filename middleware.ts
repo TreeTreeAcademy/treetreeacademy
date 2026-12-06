@@ -1,7 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { READER_COOKIE, verifySession } from "@/lib/reader/session";
 
-// Everything under /reader (static app in public/reader), /xiaoqun, /hanzi and /api/reader/* requires
+// Everything under /reader (static app in public/reader), /xiaoqun, /hanzi, /yingyu (英语地道化), /api/yingyu/* and /api/reader/* requires
 // a reader login (same session cookie), except the login endpoint itself.
 export async function middleware(req: NextRequest) {
   const { pathname, search } = req.nextUrl;
@@ -18,5 +18,5 @@ export async function middleware(req: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/reader", "/reader/:path*", "/api/reader/:path*", "/xiaoqun", "/xiaoqun/:path*", "/hanzi", "/hanzi/:path*"],
+  matcher: ["/reader", "/reader/:path*", "/api/reader/:path*", "/xiaoqun", "/xiaoqun/:path*", "/hanzi", "/hanzi/:path*", "/yingyu", "/yingyu/:path*", "/api/yingyu/:path*"],
 };

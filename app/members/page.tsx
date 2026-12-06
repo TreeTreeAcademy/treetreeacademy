@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/members", languages: { "zh-CN": "/members", en: "/en/members" } },
 };
 
-// 会员入口页本身公开；三个栏目仍由 middleware 的读读乐登录保护（未登录会跳到 /login?next=…）。
+// 会员入口页本身公开；各栏目仍由 middleware 的读读乐登录保护（未登录会跳到 /login?next=…）。
 export default function MembersPage() {
   return (
     <div className="lp-page">
@@ -16,7 +16,7 @@ export default function MembersPage() {
           <p className="lp-small"><a href="/en/members" lang="en">English →</a></p>
           <p className="lp-eyebrow">会员独享 🔒</p>
           <h1 className="lp-h1 lp-h1--md">会员练习园地</h1>
-          <p className="lp-sub">下面三个栏目需要会员账号登录。点进去后，如果还没登录，会先请你登录。</p>
+          <p className="lp-sub">下面这些栏目需要会员账号登录。点进去后，如果还没登录，会先请你登录。</p>
           <div className="vz-cards vz-cards--3 mb-grid">
             {MEMBERS_ZH.map((x) => (
               <a key={x.href} href={x.href} className="vz-card mb-card">
