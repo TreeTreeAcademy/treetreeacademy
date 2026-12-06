@@ -85,7 +85,7 @@ export default function Recorder({ blob }: { blob: boolean }) {
         const up = await upload(`reader-uploads/${user}/yingyu-${Date.now()}.${ext}`, audio, { access: "private", handleUploadUrl: "/api/reader/upload", contentType: audio.type || undefined } as never);
         const r = await fetch("/api/yingyu/submit", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ ...meta, url: up.url }) });
         if (!r.ok) throw new Error("submit");
-        setMsg("✓ 已提交到服务器私密存储。系统会自动分析（通常 10–20 分钟），全部示范音准备好后状态会变成“已完成”。");
+        setMsg("✓ 已提交到服务器私密存储。系统会自动分析（通常几分钟），全部示范音准备好后状态会变成“已完成”。");
       } else {
         await idb("readwrite", (s) => s.put({ id: Date.now().toString(36), at: new Date().toISOString(), ...meta, audio }));
         setMsg("✓ 已保存在这台设备上，待分析。（服务器音频存储还没开通，录音不会离开你的手机。）");
@@ -128,7 +128,7 @@ export default function Recorder({ blob }: { blob: boolean }) {
         <div key={x.id} className="yy-sub">
           <span>{fmt(x.at)}</span><span className="yy-sub__s">{x.script.slice(0, 40)}…</span>
           {x.status === "done" && x.lesson ? <a className="yy-badge yy-badge--ok" href={`/yingyu/${x.lesson}`}>已完成 · 打开 →</a>
-            : x.status === "analyzing" ? <span className="yy-badge yy-badge--pause">分析中…（通常 10–20 分钟）</span>
+            : x.status === "analyzing" ? <span className="yy-badge yy-badge--pause">分析中…（通常几分钟）</span>
             : x.status === "error" ? <span className="yy-badge yy-badge--pron">分析失败：{x.error || "请重新提交"}</span>
             : <span className="yy-badge yy-badge--diff">已提交，排队等待分析</span>}
         </div>
