@@ -1,0 +1,362 @@
+{
+  "slug": "la-vaca-lola",
+  "title": "La vaca Lola",
+  "titleZh": "奶牛洛拉",
+  "level": "零基础 · 第 2 课",
+  "source": {
+    "youtubeId": "rPGCmuWNVIU",
+    "videoTitle": "LA VACA LOLA | Spanish Kids Songs | Clap clap kids",
+    "channel": "Clap clap kids - Nursery rhymes and stories"
+  },
+  "about": "西班牙和拉美广为传唱的传统儿歌（属于公共领域；有的地方会用《Arroz con leche》的调来唱）。这个视频是 Clap clap kids 的版本：先问「牛是怎么叫的？」，用 muu（哞）回答，再唱 La vaca Lola 的歌词，中间会重复好几遍，最后再一起学牛叫。下面按这首视频里唱到、说到的来。",
+  "lines": [
+    {
+      "es": "¿Y cómo hace la vaca?",
+      "zh": "那牛是怎么叫的呀？",
+      "sung": [
+        {
+          "start": 1.64,
+          "end": 2.9
+        },
+        {
+          "start": 68.36,
+          "end": 69.8
+        }
+      ]
+    },
+    {
+      "es": "Muu, muu, muu.",
+      "zh": "哞，哞，哞。",
+      "sung": [
+        {
+          "start": 3.4,
+          "end": 8.3
+        },
+        {
+          "start": 70.12,
+          "end": 83.1
+        },
+        {
+          "start": 100.48,
+          "end": 104.2
+        }
+      ]
+    },
+    {
+      "es": "La vaca Lola, la vaca Lola,",
+      "zh": "奶牛洛拉，奶牛洛拉，",
+      "sung": [
+        {
+          "start": 17.64,
+          "end": 22.22
+        },
+        {
+          "start": 25.84,
+          "end": 28.9
+        },
+        {
+          "start": 50.24,
+          "end": 53.34
+        },
+        {
+          "start": 56.98,
+          "end": 60.12
+        },
+        {
+          "start": 86.42,
+          "end": 89.3
+        },
+        {
+          "start": 93.08,
+          "end": 96.08
+        }
+      ]
+    },
+    {
+      "es": "Tiene cabeza y tiene cola.",
+      "zh": "有头，也有尾巴。",
+      "sung": [
+        {
+          "start": 22.22,
+          "end": 25.14
+        },
+        {
+          "start": 28.9,
+          "end": 31.9
+        },
+        {
+          "start": 53.34,
+          "end": 56.28
+        },
+        {
+          "start": 60.32,
+          "end": 63.06
+        },
+        {
+          "start": 89.38,
+          "end": 92.26
+        },
+        {
+          "start": 96.08,
+          "end": 99.04
+        }
+      ]
+    },
+    {
+      "es": "Y hace muu.",
+      "zh": "还会哞哞叫。",
+      "sung": [
+        {
+          "start": 32.5,
+          "end": 35.8
+        },
+        {
+          "start": 63.32,
+          "end": 67.02
+        },
+        {
+          "start": 83.24,
+          "end": 86.4
+        }
+      ]
+    }
+  ],
+  "words": {
+    "y": {
+      "ipa": "i",
+      "say": "i（像中文“衣”），是一个元音",
+      "zh": "和；在问句开头接近“那……呢”",
+      "pos": "连词",
+      "use": "平常就是“和”：cabeza y cola 头和尾巴。出现在句首的 ¿Y cómo…? 里，有点像把话接下去：那牛是怎么叫的呀？",
+      "cmp": "中文“和”放在两个东西中间；西语 y 也一样。但西语还常把 y 放在问句开头当“那么、那”，中文要用“那……呢”才能对上。"
+    },
+    "cómo": {
+      "ipa": "ˈko.mo",
+      "say": "KO-mo，重音在 co；要写重音符号 ´",
+      "zh": "怎么、怎样",
+      "pos": "疑问词",
+      "use": "¿cómo? 怎么？¿Cómo hace la vaca? 牛是怎么叫的？没有重音的 como 是另一个词，意思是“像、如同”。",
+      "cmp": "中文“怎么”和“像”是两个词；西语用不用重音符号来区分 cómo（怎么）和 como（像），读的时候重音位置也要读对，否则意思会变。"
+    },
+    "hace": {
+      "ipa": "ˈa.se",
+      "say": "AH-se，h 不发音；重音在 ha；拉美 c 读 s，西班牙读咬舌的 th",
+      "zh": "做；发出（某种声音）",
+      "pos": "动词 hacer（做）· 现在时 · 他/她/它",
+      "use": "hacer 是不规则动词：yo hago 我做、hace 他做。问动物叫声就说 ¿cómo hace…?；回答 hace muu 发出哞的声音。",
+      "cmp": "中文问“牛怎么叫”，动词用“叫”；西语这里不用 decir（说），而用 hacer（做、发出）。上一课小鸡是 dicen pío（说叽叽），牛是 hace muu（发出哞），动词不一样。"
+    },
+    "la": {
+      "ipa": "la",
+      "say": "啦（la），a 要清楚",
+      "zh": "（这个）——阴性单数的“the”",
+      "pos": "定冠词 · 阴性 · 单数",
+      "use": "放在阴性单数名词前：la vaca 这头奶牛、la cabeza 头、la cola 尾巴。四个形式：el（阳单）la（阴单）los（阳复）las（阴复）。",
+      "cmp": "中文说“奶牛”就够了，不需要冠词；西语名词前几乎总要有冠词，而且要跟名词的阴阳性、单复数一致。这首歌里的 vaca、cabeza、cola 都是阴性，所以一律用 la。"
+    },
+    "vaca": {
+      "ipa": "ˈba.ka",
+      "say": "BA-ka，重音在 va；西语的 v 跟 b 几乎一样，不要读成英语的 v",
+      "zh": "奶牛、母牛",
+      "pos": "名词 · 阴性 · 单数",
+      "use": "la vaca 奶牛。公牛是 el toro。la vaca Lola 就是“名叫洛拉的那头奶牛”。",
+      "cmp": "中文“牛”不先分公母也可以说；西语 vaca 默认是母的，冠词用 la。另外记住：看到 v 不要咬唇读英语的 v，直接发 b 的音，vaca ≈ “巴卡”。"
+    },
+    "lola": {
+      "ipa": "ˈlo.la",
+      "say": "LO-la，重音在第一个 lo，两个 l 都是普通的 l，不要读成中文的“儿化”",
+      "zh": "洛拉（这头奶牛的名字）",
+      "pos": "专有名词 · 阴性",
+      "use": "人名首字母大写：Lola。名字前面不加冠词，不说 la Lola；la 是给 vaca 的，所以是 la vaca Lola。",
+      "cmp": "中文常说“洛拉奶牛”，名字在前；西语是 la vaca Lola，种类在前、名字在后，像“奶牛洛拉”。名字本身不加“the”。"
+    },
+    "tiene": {
+      "ipa": "ˈtje.ne",
+      "say": "TYE-ne，重音在 tie；ie 读成“耶”的感觉，不是“踢诶”",
+      "zh": "有；（她/它）有",
+      "pos": "动词 tener（有）· 现在时 · 他/她/它",
+      "use": "tener 是不规则动词：tengo 我有、tienes 你有、tiene 他有。说身体部位就用 tener：tiene cabeza 有头、tiene cola 有尾巴。歌里唱了两遍 tiene，是为了节奏。",
+      "cmp": "中文“有头有尾巴”可以共用一个“有”；西语这首儿歌每个部位前都唱 tiene，听着整齐，平常说话也可以说 tiene cabeza y cola。上一课的 tener hambre 是“饿了”，这里的 tener 是实实在在的“长着、有”。"
+    },
+    "cabeza": {
+      "ipa": "ka.ˈβe.sa",
+      "say": "ka-BE-sa，重音在 be；拉美 c 读 s（“塞”），不要读成 k",
+      "zh": "头",
+      "pos": "名词 · 阴性 · 单数",
+      "use": "la cabeza 头。复数 las cabezas。tiene cabeza 有头。",
+      "cmp": "中文“头/脑袋”不用分阴阳；西语 cabeza 是阴性，要说 la cabeza，不要说 el cabeza。ce/ci 在拉美读 s，在西班牙读咬舌的 th。"
+    },
+    "cola": {
+      "ipa": "ˈko.la",
+      "say": "KO-la，重音在 co，两个音节都是开音节，很好读",
+      "zh": "尾巴",
+      "pos": "名词 · 阴性 · 单数",
+      "use": "la cola 尾巴。跟 Lola 押韵，这就是这首儿歌好记的原因：Lola / cola。",
+      "cmp": "中文“尾巴”和名字“洛拉”不押韵；西语故意用 Lola 和 cola 押韵，唱起来顺口。cola 也是阴性，跟 vaca、cabeza 一样用 la。"
+    },
+    "muu": {
+      "ipa": "mu",
+      "say": "muu，把 u 拉长，就像牛叫；不必读成英语的 moo 里那个 oo 那么靠后",
+      "zh": "哞（牛叫声）",
+      "pos": "拟声词",
+      "use": "牛叫的声音。歌里常拉得很长：muu。也可以写成 mu 或 muuu，读法一样。hace muu 就是“哞哞叫”。",
+      "cmp": "中文写“哞”，西语写 muu，都是在模仿声音。上一课小鸡是 pío（叽叽），这首是 muu（哞），都是直接当单词用的拟声词。"
+    }
+  },
+  "vocab": [
+    {
+      "title": "问句和叫声",
+      "note": "视频开头就是这样问、这样答的",
+      "items": [
+        {
+          "es": "cómo",
+          "zh": "怎么"
+        },
+        {
+          "es": "hace",
+          "zh": "（它）发出、做 ← hacer"
+        },
+        {
+          "es": "muu",
+          "zh": "哞（牛叫声）"
+        },
+        {
+          "es": "hace muu",
+          "zh": "发出哞的声音、哞哞叫"
+        }
+      ]
+    },
+    {
+      "title": "动物和名字",
+      "items": [
+        {
+          "es": "la vaca",
+          "zh": "奶牛、母牛"
+        },
+        {
+          "es": "Lola",
+          "zh": "洛拉（这头牛的名字）"
+        }
+      ]
+    },
+    {
+      "title": "身体部位",
+      "note": "tener + 身体部位，要整组记：tiene cabeza 有头、tiene cola 有尾巴",
+      "items": [
+        {
+          "es": "la cabeza",
+          "zh": "头"
+        },
+        {
+          "es": "la cola",
+          "zh": "尾巴"
+        },
+        {
+          "es": "tiene",
+          "zh": "（它）有 ← tener"
+        }
+      ]
+    },
+    {
+      "title": "其他",
+      "items": [
+        {
+          "es": "la",
+          "zh": "阴性单数的“the”"
+        },
+        {
+          "es": "y",
+          "zh": "和；问句里接近“那……呢”"
+        },
+        {
+          "es": "el toro",
+          "zh": "公牛",
+          "extra": true
+        }
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "title": "问句前后都有问号，怎么还要加重音",
+      "body": "西语问句开头有一个倒过来的 ¿，结尾才是 ?，像夹子一样把整句问话夹住：¿Y cómo hace la vaca? 疑问词 cómo 必须写重音；去掉重音的 como 是“像”，意思完全不同。",
+      "cmp": "中文只在句末用“？”，疑问词“怎么”本身不用另加记号。西语既要首尾两个问号，还要在 cómo 上写 ´，一看就知道这是在问“怎么”。",
+      "ex": [
+        "cómo",
+        "hace",
+        "la vaca"
+      ]
+    },
+    {
+      "title": "动物叫声：小鸡用 decir，牛用 hacer",
+      "body": "问“它怎么叫”可以说 ¿Cómo hace la vaca?，回答 hace muu。hacer 本来是“做”，这里是“发出某种声音”。",
+      "cmp": "中文一律说“叫”：小鸡叫、牛叫。西语上一课小鸡是 dicen pío（说叽叽），这一课牛是 hace muu（发出哞），动词不同，要整组记。",
+      "ex": [
+        "hace",
+        "muu",
+        "hace muu"
+      ]
+    },
+    {
+      "title": "tiene cabeza y tiene cola：身体部位用“有”",
+      "body": "说身体长什么样，西语用 tener（有）：tiene cabeza 有头、tiene cola 有尾巴。歌里 tiene 唱了两遍，是为了跟节奏对齐；平常也可以说 tiene cabeza y cola。",
+      "cmp": "中文“有头有尾巴”常常共用一个“有”。西语儿歌喜欢每个名词前都放一次动词，听着整齐。tener 上一课在 tener hambre（饿了）里是固定搭配，这里是本义“拥有、长着”。",
+      "ex": [
+        "tiene",
+        "la cabeza",
+        "la cola"
+      ]
+    },
+    {
+      "title": "la vaca、la cabeza、la cola：三个都是阴性",
+      "body": "以 -a 结尾的名词多数是阴性，冠词用 la：la vaca、la cabeza、la cola。记单词时把冠词一起记。",
+      "cmp": "中文名词没有阴阳性，前面也不必加“the”。西语要把“这个词是阴是阳”当成单词的一部分，开口就要选对 el 还是 la。",
+      "ex": [
+        "la",
+        "la vaca",
+        "la cabeza",
+        "la cola"
+      ]
+    },
+    {
+      "title": "名字不加冠词：是 la vaca Lola，不是 la Lola",
+      "body": "Lola 是名字，前面不加 la。la 是给 vaca 的，整组是 la vaca Lola“名叫洛拉的那头奶牛”。",
+      "cmp": "中文常说“洛拉奶牛”，名字在前；西语是“奶牛洛拉”，种类在前、名字在后。名字本身不加“这个/那个”。",
+      "ex": [
+        "Lola",
+        "la vaca"
+      ]
+    },
+    {
+      "title": "vaca 的 v 要读成 b",
+      "body": "西语里 v 和 b 的读音几乎一样，vaca 读成 BA-ka，不要读成英语 very 里的那个 v。",
+      "cmp": "中文没有 v 这个音，学英语时才分开 v 和 b；学西语反而要合回去，看到 vaca、vaca Lola，都按 b 来发。",
+      "ex": [
+        "vaca",
+        "la vaca"
+      ]
+    },
+    {
+      "title": "Lola 和 cola 押韵，所以最好记",
+      "body": "Lola（洛拉）和 cola（尾巴）只差一个辅音，儿歌就是靠这个押韵把句子钉住的：La vaca Lola… tiene cola。",
+      "cmp": "中文“洛拉 / 尾巴”并不押韵，要靠重复和节奏来记；西语儿歌经常用押韵把新词绑在一起，唱熟了，两个词就一起记住了。",
+      "ex": [
+        "Lola",
+        "cola",
+        "la cola"
+      ]
+    },
+    {
+      "title": "四个最先要会的发音",
+      "body": "h 不发音（hace = ace）；v 读成 b（vaca = baca）；c 在 e 前面拉美读 s（cabeza 的 be-sa）；带 ´ 的字母就是重音所在：cómo。以元音结尾的词，重音多在倒数第二拍：vaca、Lola、tiene、cabeza、cola。",
+      "cmp": "中文靠声调分意思，西语靠重音位置；元音 a e i o u 永远只有一种读法，比英语简单，看到就能读。",
+      "ex": [
+        "hace",
+        "vaca",
+        "cabeza",
+        "cómo"
+      ]
+    }
+  ],
+  "sungNote": "原唱按视频里的歌声对上，大约精确到 0.2 秒。开头的问句和 muu 会出现两次，歌词会重复多遍，「听原唱」播第一遍，也可点「第2遍」「第3遍」听后面几次。点按钮会带动上面的视频跳到这一句，唱完自动停。我们不会下载或另存原唱。"
+}

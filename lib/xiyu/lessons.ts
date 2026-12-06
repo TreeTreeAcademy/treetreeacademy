@@ -1,4 +1,5 @@
 import pollitos from "@/content/xiyu/los-pollitos-dicen.json";
+import vaca from "@/content/xiyu/la-vaca-lola.json";
 
 export type XyWord = { ipa: string; say: string; zh: string; pos: string; use: string; cmp: string };
 export type XyLesson = {
@@ -12,7 +13,7 @@ export type XyLesson = {
 };
 
 /** Add new songs / lessons here (content/xiyu/<slug>.json + `python scripts/xiyu/gen_audio.py content/xiyu/<slug>.json`). */
-export const LESSONS: XyLesson[] = [pollitos as XyLesson];
+export const LESSONS: XyLesson[] = [pollitos as XyLesson, vaca as XyLesson];
 
 export const getLesson = (slug: string) => LESSONS.find((l) => l.slug === slug);
 
