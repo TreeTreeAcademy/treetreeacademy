@@ -13,6 +13,7 @@
     "@breezystack/lamejs": "^1.2.7",
     "@vercel/blob": "^2.8.2",
     "cmu-pronouncing-dictionary": "^3.0.0",
+    "hanzi-writer": "^3.7.3",
     "next": "^15.5.27",
     "react": "^19.3.0",
     "react-dom": "^19.3.0"

@@ -1,0 +1,1 @@
+Stroke data from hanzi-writer-data (https://github.com/chanind/hanzi-writer-data), derived from Make Me a Hanzi; Arphic Public License.

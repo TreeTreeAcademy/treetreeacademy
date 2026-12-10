@@ -10,6 +10,12 @@ const nextConfig: NextConfig = {
     "/api/yingyu/a/[lesson]/[token]": ["./private/yingyu/**/*"],
     "/api/reader-import/yingyu-check": ["./private/yingyu/**/*"],
     "/api/yingyu/practice": ["./private/yingyu/**/*"],
+    // 汉字认读: encrypted book data + audio/picture packs
+    "/api/hanzi/data": ["./private/hanzi/**/*"],
+    "/api/hanzi/state": ["./private/hanzi/**/*"],
+    "/api/hanzi/a/[i]": ["./private/hanzi/**/*"],
+    "/api/reader-import/hanzi-plan": ["./private/hanzi/**/*"],
+    "/api/reader-import/hanzi-check": ["./private/hanzi/**/*"],
   },
   // 树儿学院学习中心: static app in public/reader (login-protected by middleware.ts)
   async redirects() {
