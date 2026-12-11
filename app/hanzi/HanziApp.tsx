@@ -351,8 +351,12 @@ function Pick({ ctx, c, words, onDone }: { ctx: Ctx; c: string; words: string[];
   const w = words[0];
   return (
     <div className="hz-card">
-      <h2>选一选：哪个是“{c}”？</h2>
-      {w && <p className="hz-sent hz-k">{[...w].map((x, i) => <span key={i}>{x === c ? (ok ? <b style={{ color: "#2f7d4f" }}>{c}</b> : "□") : x}</span>)} <Say k={wordKey(w)} /></p>}
+      <h2>听录音选合适的字</h2>
+      <div className="hz-blankline hz-k">
+        {w ? <span className="hz-blankword">{[...w].map((x, i) => x === c ? <span key={i} className={"hz-blankbox" + (ok ? " ok" : "")}>{ok ? c : ""}</span> : <span key={i}>{x}</span>)}</span>
+          : <span className={"hz-blankbox" + (ok ? " ok" : "")}>{ok ? c : ""}</span>}
+        <button className="hz-btn hz-blanksay" onClick={() => play(w ? wordKey(w) : charKey(c))} aria-label="播放">🔊</button>
+      </div>
       <div className="hz-quiz">{opts.map((x) => <button key={x} className={"hz-k " + (tried.includes(x) ? (x === c ? "ok" : "no") : "")} onClick={() => { setTried([...tried, x]); if (x === c) { play(charKey(c)); setTimeout(onDone, 1200); } }}>{x}</button>)}</div>
       {ok && <p>答对了！🎉</p>}
     </div>
@@ -515,7 +519,7 @@ function Board({ ctx }: { ctx: Ctx }) {
                 })}
               </div>
               <button className={"hz-station " + (n >= (r + 1) * 100 ? "on" : "off")} onClick={() => setOpen(r)}>
-                <img src={`/api/hanzi/a/m${r}`} alt={MASCOTS[r]} /><span>{(r + 1) * 100}字</span>
+                <img src={`/api/hanzi/a/m${r}?v=${encodeURIComponent(data.built || "1")}`} alt={MASCOTS[r]} /><span>{(r + 1) * 100}字</span>
               </button>
             </div>
           );
