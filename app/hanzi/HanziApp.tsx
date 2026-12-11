@@ -4,7 +4,7 @@ import type { HzState, Lib } from "@/lib/hanzi/types";
 import { CN_NUM, LIBS, type ClientData, type Op, type Plan, type Rec, backupToBlob, charKey, isHan, libOf, play, preload, recDel, recList, recPut, sentKey, learnSents, sentsFor, setClips, shuffle, wordKey, wordsFor } from "./hzlib";
 import "./hanzi.css";
 
-const MASCOTS = ["六角恐龙", "彩虹独角兽", "粉色小猪", "Jack Skellington", "白色小母鸡", "皮卡丘", "艾莎公主", "龙猫", "蜡笔小新", "粉色芭蕾舞者"];
+const MASCOTS = ["六角恐龙", "彩虹独角兽", "粉色小猪", "彩虹", "白色小母鸡", "皮卡丘", "艾莎公主", "龙猫", "蜡笔小新", "粉色芭蕾舞者"];
 const WD = ["日", "一", "二", "三", "四", "五", "六"];
 
 type Ctx = {
