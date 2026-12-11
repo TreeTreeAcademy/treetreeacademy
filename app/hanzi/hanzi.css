@@ -91,3 +91,10 @@
   .hz-board { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   body { background: #fff; }
 }
+
+.hz-sent--big { font-size: 2.3rem; line-height: 1.7; padding: 10px 12px; background: #fbf7f0; border-radius: 14px; margin: 12px 0; cursor: pointer; }
+.hz-sent .hz-ch.is-target { color: #d0021b; font-weight: 700; }
+.hz-suggest { border-left: 6px solid #2f7d4f; font-size: 1.15rem; }
+.hz-suggest--review { border-left-color: #2b5fb3; }
+.hz-suggest--both { border-left-color: #e7559a; }
+.hz-suggest--done { border-left-color: #e2b33c; }

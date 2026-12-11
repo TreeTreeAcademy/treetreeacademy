@@ -30,4 +30,5 @@ export type HzState = {
   extra: string[];                 // chars sent back to 新学 (front of the queue)
   notes: Record<string, string>;   // parent's own notes per char
   days: Record<string, DayRec>;
+  batch?: string[];                // current 新学 batch (only unlearned chars are shown; refilled from the queue)
 };

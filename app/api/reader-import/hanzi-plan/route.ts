@@ -20,7 +20,7 @@ export async function GET(req: Request) {
   const before = JSON.stringify(st);
   const plan = buildPlan(data, st, date);
   if (date === today && (fresh || JSON.stringify(st) !== before)) await saveState(user, st);
-  const newDone = plan.newChars.length > 0 && plan.newChars.every((x) => x.learned);
+  const newDone = plan.newDone;
   return Response.json({
     user, ...plan,
     status: { newDone, reviewDone: plan.review.done, quizDone: plan.quiz ? plan.quiz.done : null, star: plan.week.days.find((d) => d.d === date)?.star ?? false },

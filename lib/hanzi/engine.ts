@@ -200,3 +200,52 @@ export function stickersEarned(st: HzState): number {
   let n = 0; for (const m of mons) if (weekStars(st, m).sticker) n++;
   return n;
 }
+
+/**
+ * Current 新学 batch: up to 4 characters nobody has learned yet, kept stable while any of them is still unlearned,
+ * refilled from the queue (book order, 退回新学 first) once all of them are learned. Learned characters
+ * (复习库 / 重点复习库 / 成就仓) never appear. Not tied to the weekday plan, so more than 4 a day is fine.
+ * First run on an old state (no batch yet) starts from today's planned characters that are still unlearned.
+ * Mutates st.batch; returns true if it changed.
+ */
+export function currentBatch(data: HzData, st: HzState, date: string): boolean {
+  const before = JSON.stringify(st.batch ?? null);
+  const unlearned = (c: string) => !!data.chars[c] && !isLearned(st.ch[c]);
+  if (!st.batch) {
+    const left = newFor(st, date).chars.filter(unlearned);
+    st.batch = left.length ? left : queue(data, st).slice(0, NEW_PER_DAY);
+  }
+  const keep = st.batch.filter(unlearned);
+  st.batch = keep.length ? keep : queue(data, st).slice(0, NEW_PER_DAY);
+  return JSON.stringify(st.batch) !== before;
+}
+
+/** Characters first learned on a date (la). Books 1–2 were seeded with la = the day before the start. */
+export function learnedOn(st: HzState, date: string): string[] {
+  return Object.entries(st.ch).filter(([, s]) => s.L !== "n" && s.la === date).map(([c]) => c);
+}
+
+/** Did learning happen on this date? Planned characters all learned, or any character learned that day. */
+export function newDoneOn(st: HzState, date: string): boolean {
+  const planned = newFor(st, date).chars;
+  if (planned.length && planned.every((c) => isLearned(st.ch[c]))) return true;
+  return learnedOn(st, date).length > 0;
+}
+
+/** Home suggestion from the schedule (7:00 新学, 17:00 复习, 19:30 新学+复习, CT). Advice only, never blocks. */
+export function suggest(st: HzState, date: string, now = new Date()): { kind: "new" | "review" | "both" | "done"; text: string } {
+  const parts = new Intl.DateTimeFormat("en-US", { timeZone: "America/Chicago", hour: "numeric", minute: "numeric", hour12: false }).formatToParts(now);
+  const h = Number(parts.find((p) => p.type === "hour")?.value || 0) % 24, m = Number(parts.find((p) => p.type === "minute")?.value || 0);
+  const mins = h * 60 + m;
+  const nd = newDoneOn(st, date), rd = !!st.days[date]?.rv?.done;
+  if (nd && rd) return { kind: "done", text: "今天的新学和复习都完成了 ⭐ 想多学几个新字也可以" };
+  let want: "new" | "review" | "both" = mins < 17 * 60 ? "new" : mins < 19 * 60 + 30 ? "review" : "both";
+  if (!isWeekday(date) && want === "new") want = "both";
+  if (want === "both") {
+    if (!nd && !rd) return { kind: "both", text: "现在建议：学新字 + 复习" };
+    want = nd ? "review" : "new";
+  }
+  if (want === "new" && nd) want = "review";
+  if (want === "review" && rd) want = "new";
+  return want === "new" ? { kind: "new", text: "现在建议：学新字" } : { kind: "review", text: "现在建议：复习" };
+}

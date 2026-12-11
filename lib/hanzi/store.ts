@@ -2,7 +2,7 @@
 import { kvGet, kvSet } from "@/lib/reader/store";
 import { safeUser } from "@/lib/reader/blob";
 import type { HzData, HzState } from "./types";
-import { applyQuiz, applyReview, ctToday, focusList, initState, isWeekday, learned, learnedList, move, newFor, planDay, queue, quizFor, reviewFor, stickersEarned, weekStars, LIB_NAME } from "./engine";
+import { applyQuiz, applyReview, ctToday, focusList, initState, isWeekday, learned, learnedList, move, currentBatch, isLearned, learnedOn, newDoneOn, suggest, newFor, planDay, queue, quizFor, reviewFor, stickersEarned, weekStars, LIB_NAME } from "./engine";
 
 const kKey = (u: string) => `reader:hanzi:v1:${safeUser(u)}`;
 
@@ -20,8 +20,12 @@ export async function saveState(user: string, st: HzState) {
 
 /** Today's plan (also mutates st to fix today's choices; caller saves). */
 export function buildPlan(data: HzData, st: HzState, date = ctToday()) {
-  planDay(data, st, date);
-  const nw = newFor(st, date);
+  planDay(data, st, date);          // keeps day.n (the day's planned 4) for stars / history
+  currentBatch(data, st, date);
+  const batch = st.batch || [];
+  const plannedLeft = newFor(st, date).chars.filter((c) => !isLearned(st.ch[c]));
+  const catchup = !isWeekday(date) && plannedLeft.length > 0;
+  const planned = newFor(st, date).chars;
   const rv = reviewFor(data, st, date);
   const quiz = quizFor(data, st, date);
   const sent = (id: string) => data.sents.find((s) => s.id === id);
@@ -30,8 +34,12 @@ export function buildPlan(data: HzData, st: HzState, date = ctToday()) {
   for (const c of learnedAll) counts[st.ch[c].L]++;
   return {
     date, weekday: isWeekday(date),
-    newChars: nw.chars.map((c) => ({ c, py: data.chars[c]?.py || "", learned: st.ch[c]?.L !== undefined && st.ch[c].L !== "n" })),
-    catchup: nw.catchup,
+    newChars: batch.map((c) => ({ c, py: data.chars[c]?.py || "", learned: false })),
+    catchup,
+    plannedToday: planned.map((c) => ({ c, learned: isLearned(st.ch[c]) })),
+    learnedToday: learnedOn(st, date),
+    newDone: newDoneOn(st, date),
+    suggest: date === ctToday() ? suggest(st, date) : null,
     review: { sentences: rv.s.map((id) => ({ id, t: sent(id)?.t || "" })), done: !!rv.done, unknown: st.days[date]?.rv?.unknown || [] },
     focus: focusList(data, st),
     quiz: quiz ? { chars: quiz, done: !!st.days[date]?.q?.done } : null,

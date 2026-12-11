@@ -1,7 +1,7 @@
 "use client";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { HzState, Lib } from "@/lib/hanzi/types";
-import { CN_NUM, LIBS, type ClientData, type Op, type Plan, type Rec, backupToBlob, charKey, isHan, libOf, play, preload, recDel, recList, recPut, sentKey, sentsFor, setClips, shuffle, wordKey, wordsFor } from "./hzlib";
+import { CN_NUM, LIBS, type ClientData, type Op, type Plan, type Rec, backupToBlob, charKey, isHan, libOf, play, preload, recDel, recList, recPut, sentKey, learnSents, sentsFor, setClips, shuffle, wordKey, wordsFor } from "./hzlib";
 import "./hanzi.css";
 
 const MASCOTS = ["六角恐龙", "彩虹独角兽", "粉色小猪", "Jack Skellington", "白色小母鸡", "皮卡丘", "艾莎公主", "龙猫", "蜡笔小新", "粉色芭蕾舞者"];
@@ -162,28 +162,37 @@ function RecBox({ kind, k, label, user, blob }: { kind: "say" | "sent"; k: strin
 function Home({ ctx }: { ctx: Ctx }) {
   const { plan, go } = ctx;
   const d = new Date(plan.date + "T12:00:00");
-  const newLeft = plan.newChars.filter((x) => !x.learned).length;
+  const learnedToday = plan.learnedToday || [];
+  const sug = plan.suggest;
   return (
     <>
       <p className="hz-eyebrow">会员独享 🔒 · 汉字认读</p>
       <h1 className="hz-title">汉字认读<small>{d.getMonth() + 1}月{d.getDate()}日 星期{WD[d.getDay()]} · 已认识 {plan.learnedCount} 字 · 成就仓 {plan.masteredCount} 字</small></h1>
+      {sug && <div className={"hz-card hz-suggest hz-suggest--" + sug.kind}>
+        <b>{sug.text}</b>
+        <div className="hz-row" style={{ marginTop: 8 }}>
+          <button className={"hz-btn" + (sug.kind === "new" || sug.kind === "both" ? " hz-btn--main" : "")} onClick={() => go("new")}>✏️ 去学新字</button>
+          <button className={"hz-btn" + (sug.kind === "review" || sug.kind === "both" ? " hz-btn--main" : "")} onClick={() => go("review")}>🔁 去复习</button>
+        </div>
+        <p className="hz-muted" style={{ margin: "6px 0 0" }}>只是建议，学新字和复习随时都能进，顺序自己定。</p>
+      </div>}
       <div className="hz-card">
         <div className="hz-stars">本周：{plan.week.days.map((x) => <span key={x.d} title={x.d}>{x.star ? "⭐" : x.planned ? "☆" : "·"}</span>)}{plan.week.sticker && <span>🎖 本周贴纸到手！</span>}</div>
         <p className="hz-muted" style={{ margin: "4px 0 0" }}>每天学完新字 + 做完复习，点亮一颗星；周一到周五 5 颗星 = 一张贴纸（已得 {plan.stickers} 张）。</p>
       </div>
       <div className="hz-card">
-        <h2>✏️ 新学{plan.catchup ? "（周末补课）" : ""} <span className="hz-muted">约 10 分钟</span></h2>
+        <h2>✏️ 新学（学习区）{plan.catchup ? "（周末补课）" : ""} <span className="hz-muted">约 10 分钟</span></h2>
         {plan.newChars.length ? <>
-          <div className="hz-k" style={{ fontSize: "2.6rem", letterSpacing: ".3em" }}>{plan.newChars.map((x) => <span key={x.c} style={{ opacity: x.learned ? 0.35 : 1 }}>{x.c}</span>)}</div>
-          <p className="hz-muted">{newLeft ? `还有 ${newLeft} 个字没学会` : "今天的新字都学会了 ✓"}</p>
-          <button className="hz-btn hz-btn--main" onClick={() => go("new")}>开始新学 →</button>
-        </> : <p className="hz-muted">{plan.weekday ? "新学库已经学完了！" : "周末没有新课；本周的字都学完了，去复习或者看看登峰图吧。"}</p>}
+          <div className="hz-k" style={{ fontSize: "2.6rem", letterSpacing: ".3em" }}>{plan.newChars.map((x) => x.c).join("")}</div>
+          <p className="hz-muted">接下来要学的 {plan.newChars.length} 个新字（只显示还没学过的）{learnedToday.length ? " · 今天已学会 " + learnedToday.length + " 个：" + learnedToday.join(" ") : ""}</p>
+        </> : <p className="hz-muted">新学库已经学完了！</p>}
+        <button className="hz-btn hz-btn--main" onClick={() => go("new")}>开始新学 →</button>
       </div>
       <div className="hz-card">
-        <h2>🔁 复习 <span className="hz-muted">约 5 分钟</span></h2>
+        <h2>🔁 复习 <span className="hz-muted">约 5 分钟</span>{plan.review.done ? " ✓" : ""}</h2>
         <p className="hz-muted">先句子（传声筒），再把不会的字按“词语 → 单字”过一遍。</p>
         <div className="hz-row">
-          <button className="hz-btn hz-btn--main" onClick={() => go("review")}>📣 传声筒{plan.review.done ? " ✓" : `（${plan.review.sentences.length} 句）`}</button>
+          <button className="hz-btn hz-btn--main" onClick={() => go("review")}>📣 传声筒{plan.review.done ? " ✓" : "（" + plan.review.sentences.length + " 句）"}</button>
           <button className="hz-btn" onClick={() => go("focus")}>🎯 重点复习（{plan.focus.length}）</button>
         </div>
       </div>
@@ -194,7 +203,7 @@ function Home({ ctx }: { ctx: Ctx }) {
         <button className="hz-btn" onClick={() => go("libs")}>📚 字库</button>
         <button className="hz-btn" onClick={() => go("print")}>🖨 打印今天</button>
       </div>
-      <p className="hz-muted">字库：{Object.entries(plan.libs).map(([k, v]) => `${k} ${v}`).join(" · ")}。任何地方的字都能点开，单独学习或调整它在哪个库。</p>
+      <p className="hz-muted">字库：{Object.entries(plan.libs).map(([k, v]) => k + " " + v).join(" · ")}。任何地方的字都能点开，单独学习或调整它在哪个库。</p>
     </>
   );
 }
@@ -202,16 +211,16 @@ function Home({ ctx }: { ctx: Ctx }) {
 // ---------------- 新学：总览（白底） ----------------
 function Overview({ ctx }: { ctx: Ctx }) {
   const { plan, go } = ctx;
-  const allDone = plan.newChars.length > 0 && plan.newChars.every((x) => x.learned);
   return (
     <>
-      <h1 className="hz-title">今天的 {plan.newChars.length} 个新字<small>按顺序点进去学：看字 → 词语 → 选一选 → 说一句</small></h1>
-      <div className="hz-four">
+      <h1 className="hz-title">学习区 · {plan.newChars.length} 个新字<small>按顺序点进去学：看字 → 词语 → 选一选 → 说一句。学完这一组，这里会自动换成下一组没学过的字。</small></h1>
+      {plan.newChars.length ? <div className="hz-four">
         {plan.newChars.map((x, i) => (
-          <a key={x.c} className={"hz-tile hz-k" + (x.learned ? " is-done" : "")} href={"#learn/" + x.c}><span className="num">{CN_NUM[i]}</span>{x.learned && <span className="done">✓</span>}{x.c}</a>
+          <a key={x.c} className="hz-tile hz-k" href={"#learn/" + x.c}><span className="num">{CN_NUM[i]}</span>{x.c}</a>
         ))}
-      </div>
-      {allDone ? <p>都学会了！🎉 <a href="#review">去复习 →</a></p> : <button className="hz-btn hz-btn--pink" onClick={() => go("shuffle")}>都学完了 → 粉色找字游戏</button>}
+      </div> : <p className="hz-card">新学库已经学完了！🎉 <a href="#review">去复习 →</a></p>}
+      {plan.newChars.length > 0 && <button className="hz-btn hz-btn--pink" onClick={() => go("shuffle")}>都学完了 → 粉色找字游戏</button>}
+      <p className="hz-muted" style={{ marginTop: 10 }}><a href="#" onClick={(e) => { e.preventDefault(); go("review"); }}>🔁 直接去复习 →</a></p>
     </>
   );
 }
@@ -225,11 +234,11 @@ function CharPage({ ctx, c, flow }: { ctx: Ctx; c: string; flow?: boolean }) {
   useEffect(() => { setStep(0); setShowPy(false); }, [c]);
   if (!info) return <p className="hz-card">没有这个字。</p>;
   const words = wordsFor(data, st, c);
-  const sents = sentsFor(data, st, c);
+  const sents = flow ? learnSents(data, st, c, 2) : sentsFor(data, st, c);
   const today = plan.newChars.map((x) => x.c);
   const idx = today.indexOf(c);
   const steps = ["① 看字", "② 词语", "③ 选一选", "④ 说一句"];
-  const nextChar = flow && idx >= 0 ? today.slice(idx + 1).find((x) => !plan.newChars.find((y) => y.c === x)?.learned) : undefined;
+  const nextChar = !flow ? undefined : idx >= 0 ? today.slice(idx + 1)[0] : today[0];
   return (
     <>
       <div className="hz-row" style={{ justifyContent: "space-between" }}>
@@ -255,7 +264,7 @@ function CharPage({ ctx, c, flow }: { ctx: Ctx; c: string; flow?: boolean }) {
       {flow && step === 2 && <Pick ctx={ctx} c={c} words={words} onDone={() => setStep(3)} />}
       {(!flow || step === 3) && <div className="hz-card">
         <h2>句子</h2>
-        {sents.map((s) => <div key={s.id} className="hz-sent hz-k"><Text t={s.t} ctx={ctx} target={c} /> <Say k={sentKey(s.id)} /></div>)}
+        {sents.map((s) => <div key={s.id} className={"hz-sent hz-k" + (flow ? " hz-sent--big" : "")} onClick={() => play(sentKey(s.id))}><Text t={s.t} ctx={ctx} target={c} /> <Say k={sentKey(s.id)} /></div>)}
         {flow && <>
           <h2 style={{ marginTop: 14 }}>说一句 🎙</h2>
           <p className="hz-muted">请他用“{c}”或“{words[0] || c}”自己说一句话，录下来再听一听。</p>
@@ -381,7 +390,7 @@ function Shuffle({ ctx }: { ctx: Ctx }) {
           );
         })}
       </div>
-      {!left.length && <button className="hz-btn hz-btn--main" onClick={() => ctx.go("review")}>去复习 →</button>}
+      {!left.length && <div className="hz-row"><button className="hz-btn hz-btn--main" onClick={() => ctx.go("new")}>下一组新字 →</button><button className="hz-btn" onClick={() => ctx.go("review")}>去复习 →</button></div>}
     </div>
   );
 }

@@ -6,6 +6,8 @@ export type ClientData = Omit<HzData, "table" | "packs" | "mascots"> & { mascots
 export type Plan = {
   date: string; weekday: boolean;
   newChars: { c: string; py: string; learned: boolean }[]; catchup: boolean;
+  plannedToday?: { c: string; learned: boolean }[]; learnedToday?: string[]; newDone?: boolean;
+  suggest?: { kind: "new" | "review" | "both" | "done"; text: string } | null;
   review: { sentences: { id: string; t: string }[]; done: boolean; unknown: string[] };
   focus: string[]; quiz: { chars: string[]; done: boolean } | null;
   week: { days: { d: string; star: boolean; planned: boolean }[]; sticker: boolean }; stickers: number;
@@ -108,4 +110,13 @@ export function sentsFor(data: ClientData, st: HzState | null, c: string, max = 
   return data.sents.filter((s) => s.t.includes(c))
     .map((s) => ({ s, k: [...s.t].filter((x) => !known(x)).length * 5 + (s.g ? 2 : 0) + Math.abs([...s.t].length - 10) / 4 }))
     .sort((a, b) => a.k - b.k).slice(0, max).map((x) => x.s);
+}
+/** 新学 sentence step: the max shortest/simplest sentences with the character; book sentences before generated ones. */
+export function learnSents(data: ClientData, st: HzState | null, c: string, max = 2) {
+  const han = (t: string) => [...t].filter(isHan);
+  const unknown = (t: string) => han(t).filter((x) => x !== c && !(st?.ch[x] && st.ch[x].L !== "n")).length;
+  return data.sents.filter((s) => s.t.includes(c) && han(s.t).length >= 3)
+    .map((s) => ({ s, book: s.g ? 1 : 0, unk: unknown(s.t), len: han(s.t).length }))
+    .sort((a, b) => a.book - b.book || a.unk - b.unk || a.len - b.len)
+    .slice(0, max).map((x) => x.s);
 }
