@@ -515,7 +515,7 @@ function Board({ ctx }: { ctx: Ctx }) {
               <div className="hz-cells">
                 {Array.from({ length: 10 }, (_, j) => {
                   const lo = r * 100 + j * 10, fill = Math.max(0, Math.min(10, n - lo));
-                  return <div key={j} className={"hz-cell" + (fill >= 10 ? " on" : fill > 0 ? " part" : "") + (n > lo && n <= lo + 10 ? " me" : "")} style={{ ["--p" as string]: fill * 10 + "%" }}>{n > lo && n <= lo + 10 ? "🧒" : lo + 10}</div>;
+                  return <div key={j} className={"hz-cell" + (fill >= 10 ? " on" : fill > 0 ? " part" : "") + (n > lo && n <= lo + 10 ? " me" : "")} style={{ ["--p" as string]: fill * 10 + "%" }}>{n > lo && n <= lo + 10 ? "👧" : lo + 10}</div>;
                 })}
               </div>
               <button className={"hz-station " + (n >= (r + 1) * 100 ? "on" : "off")} onClick={() => setOpen(r)}>
