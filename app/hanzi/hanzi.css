@@ -100,8 +100,9 @@
 .hz-suggest--done { border-left-color: #e2b33c; }
 
 /* ③ 选一选: big fill-in-the-blank prompt matching the option buttons */
-.hz-blankline { display: flex; align-items: center; justify-content: center; gap: 14px; margin: 10px 0 16px; }
+.hz-blankline { display: flex; align-items: center; justify-content: center; gap: 16px; margin: 10px 0 16px; width: 100%; box-sizing: border-box; padding: 18px 14px; background: #fef3c7; border: 3px solid #f59e0b; border-radius: 20px; }
 .hz-blankword { font-size: 3.4rem; font-weight: 700; line-height: 1.1; display: inline-flex; align-items: center; gap: 4px; }
-.hz-blankbox { display: inline-flex; align-items: center; justify-content: center; width: 1.15em; height: 1.15em; font-size: 3.4rem; font-weight: 700; border: 4px dashed #d08a2a; border-radius: 14px; background: #fffaf0; color: #2f7d4f; box-sizing: border-box; }
+.hz-blankbox { display: inline-flex; align-items: center; justify-content: center; width: 1.15em; height: 1.15em; font-size: 3.4rem; font-weight: 700; border: 4px dashed #b45309; border-radius: 14px; background: #fff; color: #2f7d4f; box-sizing: border-box; }
 .hz-blankbox.ok { border-style: solid; border-color: #2f7d4f; background: #d8f5df; }
-.hz-blanksay { min-width: 64px; min-height: 64px; font-size: 2rem; justify-content: center; border-radius: 16px; }
+.hz-blanksay { min-width: 64px; min-height: 64px; font-size: 2rem; justify-content: center; border-radius: 16px; background: #fff; border: 2px solid #f59e0b; box-shadow: 0 2px 4px rgba(0,0,0,.08); }
+.hz-blankword { color: #1f2937; }
