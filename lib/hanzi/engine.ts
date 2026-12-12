@@ -190,7 +190,7 @@ export function star(st: HzState, d: string): boolean {
   const newOk = (!!day?.n?.length && day.n.every((c) => isLearned(st.ch[c]))) || learnedOn(st, d).length > 0;
   if (!newOk) return false;
   const sat = addDays(monday(d), 5), sun = addDays(monday(d), 6);
-  const revOk = !!day.rv?.done || !!st.days[sat]?.rv?.done || !!st.days[sun]?.rv?.done;
+  const revOk = !!day?.rv?.done || !!st.days[sat]?.rv?.done || !!st.days[sun]?.rv?.done;
   return newOk && revOk;
 }
 export function weekStars(st: HzState, date: string) {
