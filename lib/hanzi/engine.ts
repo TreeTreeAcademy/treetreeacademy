@@ -185,14 +185,16 @@ export function applyQuiz(st: HzState, date: string, known: string[], unknown: s
 /** A weekday earns its star when its new characters are all learned and a review was done that day (or that weekend). */
 export function star(st: HzState, d: string): boolean {
   const day = st.days[d];
-  if (!day?.n?.length) return false;
-  const newOk = day.n.every((c) => isLearned(st.ch[c]));
+  // Free-learn mode: the day's planned batch may be refilled with the next characters, so learning also counts
+  // when any character was first learned on that date (same rule as newDoneOn).
+  const newOk = (!!day?.n?.length && day.n.every((c) => isLearned(st.ch[c]))) || learnedOn(st, d).length > 0;
+  if (!newOk) return false;
   const sat = addDays(monday(d), 5), sun = addDays(monday(d), 6);
   const revOk = !!day.rv?.done || !!st.days[sat]?.rv?.done || !!st.days[sun]?.rv?.done;
   return newOk && revOk;
 }
 export function weekStars(st: HzState, date: string) {
-  const days = weekDays(date).map((d) => ({ d, star: star(st, d), planned: !!st.days[d]?.n?.length }));
+  const days = weekDays(date).map((d) => ({ d, star: star(st, d), planned: !!st.days[d]?.n?.length || learnedOn(st, d).length > 0 }));
   return { days, sticker: days.every((x) => x.star) };
 }
 export function stickersEarned(st: HzState): number {
