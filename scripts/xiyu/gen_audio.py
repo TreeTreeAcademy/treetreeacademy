@@ -11,7 +11,11 @@ import numpy as np
 KOKORO_DIR = os.environ.get("KOKORO_DIR", "/workspace/kokoro")
 VOICE = os.environ.get("XIYU_VOICE", "ef_dora")
 
+TILDE_PAIRS = {"qué", "tú"}  # would clash with que / tu once accents are stripped; keep in sync with lib/xiyu/lessons.ts
+
 def slug(s):
+    if s.lower() in TILDE_PAIRS:
+        return slug(unicodedata.normalize("NFD", s)) + "-tilde"
     s = unicodedata.normalize("NFD", s.lower())
     s = "".join(c for c in s if unicodedata.category(c) != "Mn")
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")

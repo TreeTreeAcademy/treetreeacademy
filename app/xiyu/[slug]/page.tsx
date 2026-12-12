@@ -10,7 +10,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const l = getLesson((await params).slug);
-  return l ? { title: `${l.titleZh} · ${l.title} · 西语实验`, description: `儿歌《${l.title}》中西对照歌词、点词发音、入门词汇和语法小总结。` } : {};
+  return l ? { title: `${l.titleZh} · ${l.title} · 西语实验`, description: `歌曲《${l.title}》中西对照歌词、点词发音、入门词汇和语法小总结。` } : {};
 }
 
 export default async function XiyuLesson({ params }: { params: Promise<{ slug: string }> }) {

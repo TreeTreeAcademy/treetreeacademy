@@ -1,0 +1,890 @@
+{
+  "slug": "cachito",
+  "title": "Cachito",
+  "titleZh": "小心肝",
+  "kind": "经典情歌",
+  "level": "入门 · 第 3 课",
+  "source": {
+    "youtubeId": "cBRdTgEOh0U",
+    "videoTitle": "Cachito",
+    "channel": "Lisa Ono（官方音频，Universal Music Group）"
+  },
+  "about": "这是一首情歌，不是儿歌：墨西哥作曲家 Consuelo Velázquez 写的《Cachito》，下面是小野丽莎（Lisa Ono）收在 2005 年专辑《Romance Latino Vol.3》里的版本。词很短、很好记，一遍遍重复；cachito（本意“一小块”）是最亲昵的叫法，用来叫爱人或孩子。视频是官方音频，画面不会动。歌词按这个版本里唱到的整理；中间桥段唱的是“你是爸爸妈妈的小心肝”，最后一句里 mamá 和 papá 的顺序较难听清，以公开歌词为准。",
+  "sungNote": "原唱按视频里的歌声对上，大约精确到 0.2 秒。这首歌会重复唱好几遍，「听原唱」播第一遍，也可点「第2遍」「第3遍」「第4遍」听后面几次。点按钮会带动上面的视频跳到这一句，唱完自动停。我们不会下载或另存原唱。",
+  "lines": [
+    {
+      "es": "Cachito, cachito, cachito mío,",
+      "zh": "小宝贝，小宝贝，我的小宝贝，",
+      "sung": [
+        {
+          "start": 8.08,
+          "end": 11.7
+        },
+        {
+          "start": 37.68,
+          "end": 41.65
+        },
+        {
+          "start": 68.05,
+          "end": 71.7
+        },
+        {
+          "start": 155.15,
+          "end": 158.95
+        }
+      ]
+    },
+    {
+      "es": "Pedazo de cielo que Dios me dio,",
+      "zh": "上帝赐给我的一片天空，",
+      "sung": [
+        {
+          "start": 11.76,
+          "end": 14.85
+        },
+        {
+          "start": 41.75,
+          "end": 44.9
+        },
+        {
+          "start": 71.75,
+          "end": 74.8
+        },
+        {
+          "start": 159.0,
+          "end": 162.2
+        }
+      ]
+    },
+    {
+      "es": "Te miro y te miro, y al fin bendigo,",
+      "zh": "我看了又看，终于我满心感恩，",
+      "sung": [
+        {
+          "start": 14.95,
+          "end": 19.15
+        },
+        {
+          "start": 44.95,
+          "end": 49.15
+        },
+        {
+          "start": 74.9,
+          "end": 79.05
+        },
+        {
+          "start": 162.25,
+          "end": 166.4
+        }
+      ]
+    },
+    {
+      "es": "Bendigo la suerte de ser tu amor.",
+      "zh": "感谢命运，让我能成为你的爱。",
+      "sung": [
+        {
+          "start": 19.25,
+          "end": 22.7
+        },
+        {
+          "start": 49.3,
+          "end": 53.15
+        },
+        {
+          "start": 79.15,
+          "end": 83
+        },
+        {
+          "start": 166.5,
+          "end": 170.1
+        }
+      ]
+    },
+    {
+      "es": "Me preguntan por qué eres mi cachito",
+      "zh": "人们问我，你为什么是我的小宝贝，",
+      "sung": [
+        {
+          "start": 22.82,
+          "end": 26.5
+        },
+        {
+          "start": 140.6,
+          "end": 144.1
+        }
+      ]
+    },
+    {
+      "es": "Y yo siento muy bonito al responder:",
+      "zh": "我回答的时候，心里觉得特别美好：",
+      "sung": [
+        {
+          "start": 26.55,
+          "end": 30.3
+        },
+        {
+          "start": 144.15,
+          "end": 147.9
+        }
+      ]
+    },
+    {
+      "es": "Porque eres de mi vida un pedacito",
+      "zh": "因为你是我生命里的一小块，",
+      "sung": [
+        {
+          "start": 30.8,
+          "end": 34.4
+        },
+        {
+          "start": 148.45,
+          "end": 151.9
+        }
+      ]
+    },
+    {
+      "es": "Que yo quiero como a nadie he de querer.",
+      "zh": "我对你的爱，是我不会再给任何别人的那样深。",
+      "sung": [
+        {
+          "start": 34.6,
+          "end": 37.6
+        },
+        {
+          "start": 152.05,
+          "end": 155.1
+        }
+      ]
+    },
+    {
+      "es": "Cachito, cachito mío,",
+      "zh": "小宝贝，我的小宝贝，",
+      "sung": [
+        {
+          "start": 84.4,
+          "end": 89.7
+        },
+        {
+          "start": 99.4,
+          "end": 104.7
+        }
+      ]
+    },
+    {
+      "es": "Tú eres el amorcito de mamá y de papá.",
+      "zh": "你是妈妈和爸爸的小心肝。",
+      "sung": [
+        {
+          "start": 90.3,
+          "end": 97.9
+        }
+      ]
+    },
+    {
+      "es": "Tú eres el amorcito de papá y de mamá.",
+      "zh": "你是爸爸和妈妈的小心肝。",
+      "sung": [
+        {
+          "start": 105.1,
+          "end": 112.6
+        }
+      ]
+    }
+  ],
+  "words": {
+    "cachito": {
+      "ipa": "kaˈtʃi.to",
+      "say": "ka-CHI-to，重音在 chi；ch 读成接近“气”的 ch",
+      "zh": "小宝贝、小心肝（昵称）；本意“一小块”",
+      "pos": "名词 · 阳性 · 单数（指小词）",
+      "use": "cacho 是“一块、一小截”，加上 -ito 成了亲昵的 cachito，用来叫最心爱的人：cachito mío 我的小心肝。整首歌反复唱的就是它。",
+      "cmp": "中文说“心肝、宝贝”，借用身体部位和珍宝来比喻；西语把对方叫成“我的一小块”（我生命里的一小块），意思同样是“最亲、最舍不得”。"
+    },
+    "mío": {
+      "ipa": "ˈmi.o",
+      "say": "MI-o，重音在 mi；两个元音分开读：“米-哦”",
+      "zh": "我的（放在名词后面）",
+      "pos": "物主形容词 · 阳性 · 单数",
+      "use": "cachito mío 我的小心肝。放在名词后面，带着呼唤、强调的感情；放在名词前面就用 mi：mi cachito。",
+      "cmp": "中文“我的”只有一种说法，位置固定在名词前；西语有 mi（前置）和 mío（后置）两种，后置的更像在呼唤对方，所以情歌和昵称里常用。"
+    },
+    "pedazo": {
+      "ipa": "peˈða.so",
+      "say": "pe-DA-so，重音在 da；d 很轻，舌尖轻碰上齿；拉美 z 读 s",
+      "zh": "一块、一片、一段",
+      "pos": "名词 · 阳性 · 单数",
+      "use": "un pedazo de 一块……：un pedazo de pan 一块面包，un pedazo de cielo 一片天空。pedacito 是它的指小词，更小、更亲昵。",
+      "cmp": "中文要根据东西选量词“块、片、张、条”；西语没有那么多量词，一个 pedazo de + 名词就够了，前面再加 un。"
+    },
+    "de": {
+      "ipa": "de",
+      "say": "dé，e 要读清楚；d 轻",
+      "zh": "的；……的（所属、来源）",
+      "pos": "介词",
+      "use": "表示所属或来源：pedazo de cielo 一片天空、de mi vida 我生命里的、el amorcito de mamá 妈妈的小心肝。是最常用的西语小词之一，歌里出现很多次。",
+      "cmp": "中文的“的”放在所有者后面：妈妈的小心肝；西语 de 放在被拥有的东西后面、所有者前面：el amorcito de mamá（小心肝 + de + 妈妈），顺序正好倒过来。"
+    },
+    "cielo": {
+      "ipa": "ˈsje.lo",
+      "say": "SYE-lo，重音在 cie；拉美 c 读 s，西班牙读咬舌的 th",
+      "zh": "天空；天堂",
+      "pos": "名词 · 阳性 · 单数",
+      "use": "el cielo 天空。pedazo de cielo 字面是“一片天”，用来夸一个人像天赐的礼物。cielo 也可以当昵称：mi cielo 我的宝贝。",
+      "cmp": "中文也用“天”夸好东西：天赐、天使；西语 cielo 同样把人比作天空，mi cielo 对孩子和爱人都能说。"
+    },
+    "que": {
+      "ipa": "ke",
+      "say": "ke（像轻读的“科”）；qu 里的 u 不发音，que 读 ke",
+      "zh": "（引出从句）……的；那个",
+      "pos": "关系代词 / 连词",
+      "use": "un pedazo de cielo que Dios me dio 上帝给我的一片天：que 把后面的整句话挂在“一片天”后面，说明是哪一片天。也可以连接两句话：dicen que… 他们说……。注意：没有重音符号的 que 不是问句里的“什么”。",
+      "cmp": "中文把修饰的话放在名词前，加“的”：上帝给我的那片天；西语是名词在前，que + 一整句在后：un pedazo de cielo que Dios me dio。读起来像把中文“的”前面那一长串搬到了后面。"
+    },
+    "dios": {
+      "ipa": "djos",
+      "say": "dyos，一个音节，d 发音，ios 连读快念",
+      "zh": "上帝、神",
+      "pos": "专有名词 · 阳性",
+      "use": "Dios 一律大写，前面不加冠词：Dios me dio 上帝给了我。常见说法：¡Dios mío! 我的天哪；gracias a Dios 感谢上帝。",
+      "cmp": "中文常说“天”“老天爷”；西语多直接说 Dios。¡Dios mío! 就像中文的“我的天！”。"
+    },
+    "me": {
+      "ipa": "me",
+      "say": "me（梅），轻读",
+      "zh": "我（作宾语：给我、问我）",
+      "pos": "人称代词 · 宾格 · 我",
+      "use": "放在动词前：me preguntan 他们问我，Dios me dio 上帝给了我。",
+      "cmp": "中文“我”放在动词后面（问我、给我）；西语 me 放在动词前面，和动词连着一口气读，像一个整体。"
+    },
+    "dio": {
+      "ipa": "djo",
+      "say": "dyo，一个音节，不要拆成“迪-哦”",
+      "zh": "给了（dar 的过去式，他/她/它）",
+      "pos": "动词 dar（给）· 简单过去 · 他/她/它",
+      "use": "dar 是不规则动词：doy 我给、das 你给、da 他给，过去时 dio 他给了。que Dios me dio 上帝给我的。上一课《Los pollitos dicen》里有 da：la gallina les da comida。",
+      "cmp": "中文用“了”表示过去，动词本身不变；西语要换一个形式：da（给）→ dio（给了）。"
+    },
+    "te": {
+      "ipa": "te",
+      "say": "te（特诶），轻读",
+      "zh": "你（作宾语：看你、爱你）",
+      "pos": "人称代词 · 宾格 · 你",
+      "use": "te miro 我看着你。放在动词前，和 me 一样。tú 是主语“你”，te 是宾语“你”。",
+      "cmp": "中文“你”做主语、做宾语都是同一个字；西语是两个词：tú（你，做主语）和 te（你，做宾语）。"
+    },
+    "miro": {
+      "ipa": "ˈmi.ɾo",
+      "say": "MI-ro，重音在 mi；r 在两个元音中间，舌尖轻弹一下",
+      "zh": "我看",
+      "pos": "动词 mirar（看）· 现在时 · 我",
+      "use": "mirar 是规则动词：miro 我看、miras 你看、mira 他看。te miro y te miro 我看了又看。mirar 是“有意地看、注视”，ver 是“看见”。",
+      "cmp": "中文也分“看着”和“看见”；西语对应 mirar 和 ver。重复两次 te miro y te miro 就像中文说“看啊看”“看了又看”。"
+    },
+    "y": {
+      "ipa": "i",
+      "say": "i（像中文“衣”），是一个元音",
+      "zh": "和；而且",
+      "pos": "连词",
+      "use": "连接两部分：te miro y te miro 我看了又看；mamá y papá 妈妈和爸爸。",
+      "cmp": "同中文“和”，但歌里的 te miro y te miro，y 更像“……又……”，表示同一个动作不断重复。"
+    },
+    "al": {
+      "ipa": "al",
+      "say": "al，a 要清楚，l 轻",
+      "zh": "a + el 的缩写；al fin 终于；al + 动词原形：……的时候",
+      "pos": "缩合词（a + el）",
+      "use": "al fin 终于；al + 动词原形表示“当……的时候”：al responder 回答的时候。",
+      "cmp": "中文用“……的时候”放在句子后面；西语把 al + 动词原形放在前面就能表示“当……时”，动词不用变位，很省事。"
+    },
+    "fin": {
+      "ipa": "fin",
+      "say": "fin，n 在词尾，嘴唇不要圆",
+      "zh": "结束、终点；al fin 终于",
+      "pos": "名词 · 阳性 · 单数",
+      "use": "el fin 结束。al fin 终于，por fin 也是终于；fin de semana 周末。",
+      "cmp": "中文“终于”是一个副词；西语用 al fin 这个短语，字面是“到了尽头”，表示等了很久，最后……。"
+    },
+    "bendigo": {
+      "ipa": "benˈdi.ɣo",
+      "say": "ben-DI-go，重音在 di；g 在 i 后面轻轻发，别读成 j",
+      "zh": "我感恩；我祝福",
+      "pos": "动词 bendecir（祝福）· 现在时 · 我",
+      "use": "bendecir 是“说好话、祝福、感恩”，是 decir（说）的亲戚，不规则：bendigo 我祝福。bendigo la suerte 我感谢（庆幸）这份运气，是书面、抒情的说法。歌里重复两次 bendigo，把感情拉长。",
+      "cmp": "中文“祝福”多是对别人说；西语也可以对运气、命运说：bendigo la suerte 字面是“我祝福这份运气”，中文更常说“感谢命运”“庆幸”。"
+    },
+    "la": {
+      "ipa": "la",
+      "say": "啦（la），a 要清楚",
+      "zh": "（这个）——阴性单数的“the”",
+      "pos": "定冠词 · 阴性 · 单数",
+      "use": "放在阴性单数名词前：la suerte 这份运气、la vida 生命。四个形式：el（阳单）la（阴单）los（阳复）las（阴复）。",
+      "cmp": "中文说“运气”“生命”就够了，不需要冠词；西语名词前几乎总要有冠词，并且要和名词的阴阳性一致。"
+    },
+    "suerte": {
+      "ipa": "ˈswer.te",
+      "say": "SWER-te，重音在 suer；ue 读“威”，r 轻弹",
+      "zh": "运气、幸运；命运",
+      "pos": "名词 · 阴性 · 单数",
+      "use": "la suerte 运气。¡Buena suerte! 祝你好运。tener suerte 走运。bendigo la suerte de ser tu amor 感谢命运让我能成为你的爱。",
+      "cmp": "中文的“好运”和“命运”是两个词；西语 suerte 两层意思都带一点，要看上下文。¡Suerte! 就是“加油、祝你好运”。"
+    },
+    "ser": {
+      "ipa": "seɾ",
+      "say": "ser，r 在词尾要轻轻弹一下",
+      "zh": "是；成为",
+      "pos": "动词 ser · 不定式（原形）",
+      "use": "ser 是“是”的原形：yo soy 我是、tú eres 你是、él es 他是。de ser tu amor 能成为你的爱人。",
+      "cmp": "中文“是”几乎一个字走天下；西语 ser 要变形：soy / eres / es。原形 ser 放在 de、para 这些小词后面，像中文说“成为……的福气”。"
+    },
+    "tu": {
+      "ipa": "tu",
+      "say": "tu（图），没有重音符号",
+      "zh": "你的",
+      "pos": "物主形容词 · 单数",
+      "use": "放在名词前：tu amor 你的爱。注意：tú（带 ´）是“你”，tu（不带）是“你的”，读音一样，意思不同。",
+      "cmp": "中文靠“的”区分“你”和“你的”；西语靠一个小小的重音符号：tú 你、tu 你的。"
+    },
+    "amor": {
+      "ipa": "aˈmoɾ",
+      "say": "a-MOR，重音在最后；r 在词尾轻弹",
+      "zh": "爱；爱人",
+      "pos": "名词 · 阳性 · 单数",
+      "use": "el amor 爱情；mi amor 我的爱人、宝贝。ser tu amor 成为你的爱人，也就是你心里的那个人。",
+      "cmp": "中文的“爱”既是动词也是名词；西语分开：querer 是动词“爱”，amor 是名词“爱”，也可当称呼“亲爱的”。"
+    },
+    "preguntan": {
+      "ipa": "pɾeˈɣun.tan",
+      "say": "pre-GUN-tan，重音在 gun；gu 在 u 前读 g；r 轻弹",
+      "zh": "他们问",
+      "pos": "动词 preguntar（问）· 现在时 · 他们",
+      "use": "preguntar 规则动词：pregunto 我问、preguntas 你问、pregunta 他问、preguntan 他们问。me preguntan 人们问我、有人问我。",
+      "cmp": "中文要说“有人问我”“大家问我”才有主语；西语用 preguntan 一个词就包含了“他们”，是很常见的省略主语的说法。"
+    },
+    "por": {
+      "ipa": "poɾ",
+      "say": "por，r 在词尾轻弹",
+      "zh": "因为；经过；为了",
+      "pos": "介词",
+      "use": "por qué 为什么（分成两个词，qué 带重音）；por favor 请；por fin 终于。",
+      "cmp": "中文“为什么”是一个词；西语是 por（因为）+ qué（什么）两个词，字面“因为什么”。"
+    },
+    "qué": {
+      "ipa": "ke",
+      "say": "ke，比 que 读得重一点，重音落在这个词上",
+      "zh": "什么；为什么（por qué）",
+      "pos": "疑问词",
+      "use": "疑问句里的“什么”要带 ´：¿Qué es? 这是什么？por qué 为什么。没有重音的 que 是引出从句的连词，不是问句。",
+      "cmp": "中文“什么”和“的”是两个完全不同的字；西语 qué（什么）和 que（的、那）读音几乎一样，只靠重音符号区别。"
+    },
+    "eres": {
+      "ipa": "ˈe.ɾes",
+      "say": "E-res，重音在 e；r 轻弹",
+      "zh": "你是",
+      "pos": "动词 ser（是）· 现在时 · 你",
+      "use": "tú eres 你是。eres mi cachito 你是我的小心肝。歌里常省略 tú，只说 eres。",
+      "cmp": "中文“你是”两个字；西语 eres 一个词就包含了“你”和“是”，所以主语 tú 常常省略。"
+    },
+    "mi": {
+      "ipa": "mi",
+      "say": "mi，不带重音符号，读得轻",
+      "zh": "我的",
+      "pos": "物主形容词 · 单数",
+      "use": "放在名词前：mi vida 我的生命、mi cachito 我的小心肝。",
+      "cmp": "中文“我的”和名词连着说；西语 mi 放前面不重读，放后面的 mío 才是强调、呼唤的说法。"
+    },
+    "yo": {
+      "ipa": "ʝo",
+      "say": "yo，拉美多读 y/j 之间的音，初学者读“有”略重也行",
+      "zh": "我",
+      "pos": "人称代词 · 主语",
+      "use": "yo siento 我感觉。西语里 yo 常常省略，这里特意说出来是强调“我呢”：而我……",
+      "cmp": "中文必须说“我”；西语因为动词变位已经告诉你是“我”，所以平常省略；加上 yo 就是“我这个人呢……”，像中文的“而我呢”。"
+    },
+    "siento": {
+      "ipa": "ˈsjen.to",
+      "say": "SYEN-to，重音在 sien；ie 读“耶”",
+      "zh": "我感觉；我觉得",
+      "pos": "动词 sentir（感觉）· 现在时 · 我",
+      "use": "sentir 不规则：siento 我感觉、sientes 你感觉、siente 他感觉（e 变 ie）。lo siento 对不起（字面“我感到遗憾”）。",
+      "cmp": "中文说“觉得”“感觉”；西语 sentir 同时是“感觉”和“感到遗憾”，所以 lo siento 就是“对不起”。"
+    },
+    "muy": {
+      "ipa": "mwi",
+      "say": "muy，一个音节，快读 mwi",
+      "zh": "很、非常",
+      "pos": "副词",
+      "use": "放在形容词或副词前：muy bonito 很美、muy bien 很好。后面不能直接接名词；说“很多……”要用 mucho/mucha。",
+      "cmp": "中文“很”接形容词（很美），“很多”接名词（很多人）；西语也分开：muy bonito 很美，mucha gente 很多人，不能说 muy gente。"
+    },
+    "bonito": {
+      "ipa": "boˈni.to",
+      "say": "bo-NI-to，重音在 ni",
+      "zh": "美好的、漂亮的",
+      "pos": "形容词 · 阳性 · 单数",
+      "use": "阳性 bonito，阴性 bonita：un día bonito 美好的一天，una casa bonita 漂亮的房子。歌里的 siento muy bonito 是口语，像说“我觉得特别美好”。",
+      "cmp": "中文“美好”“漂亮”可以修饰感觉也可以修饰东西；西语形容词要随名词变阴阳性，名词是阴性就用 bonita。"
+    },
+    "responder": {
+      "ipa": "res.pon.ˈdeɾ",
+      "say": "res-pon-DER，重音在最后 der；r 词尾轻弹",
+      "zh": "回答、回应",
+      "pos": "动词 · 不定式（原形）",
+      "use": "responder 回答。al responder 回答的时候；responder a una pregunta 回答一个问题。",
+      "cmp": "中文“回答问题”动词后面直接接问题；西语 responder 后面要加 a：responder a la pregunta。"
+    },
+    "porque": {
+      "ipa": "ˈpoɾ.ke",
+      "say": "POR-ke，一个词，重音在 por",
+      "zh": "因为",
+      "pos": "连词",
+      "use": "porque 回答 por qué：¿Por qué? — Porque… 为什么？——因为……。歌里 Porque eres de mi vida un pedacito 就是在回答上一句的问题。",
+      "cmp": "中文问“为什么”答“因为”；西语问 por qué（两个词、qué 带重音），答 porque（一个词、不带重音）。"
+    },
+    "vida": {
+      "ipa": "ˈbi.ða",
+      "say": "BI-da，v 读 b；d 轻",
+      "zh": "生命、生活、人生",
+      "pos": "名词 · 阴性 · 单数",
+      "use": "la vida 生命。mi vida 我的生命，也是对爱人的昵称“我的命”。de mi vida 我生命中的。",
+      "cmp": "中文情话里也说“你是我的命”“我的生命”；西语 mi vida 同样既是“我的生命”，又是对最重要的人的称呼。"
+    },
+    "un": {
+      "ipa": "un",
+      "say": "un，嗯，短而轻",
+      "zh": "一（个）；一个（不特指）",
+      "pos": "不定冠词 · 阳性 · 单数",
+      "use": "un pedacito 一小块。阴性是 una：una vaca。",
+      "cmp": "中文“一个”常可省略；西语单数可数名词前一般要有 un/una，并且和名词阴阳性一致：un pedazo（阳）、una vaca（阴）。"
+    },
+    "pedacito": {
+      "ipa": "pe.ða.ˈsi.to",
+      "say": "pe-da-SI-to，重音在 si；拉美 c 读 s",
+      "zh": "一小块、一小片",
+      "pos": "名词 · 阳性 · 单数（指小词）",
+      "use": "pedazo + -ito = pedacito，z 要改写成 c，因为 z 一般不放在 e/i 前。un pedacito de mi vida 我生命里的一小块，意思是“你是我生命里很重要的一部分”。",
+      "cmp": "中文说“一小块”，西语直接在词后加 -ito。拼写要注意：z 遇到 e/i 要改成 c（pedazo → pedacito）。"
+    },
+    "quiero": {
+      "ipa": "ˈkje.ɾo",
+      "say": "KYE-ro，重音在 kie；qu 读 k，r 轻弹",
+      "zh": "我爱；我想要",
+      "pos": "动词 querer（爱、想要）· 现在时 · 我",
+      "use": "querer 一个词有两层意思：想要（quiero agua 我要水）和爱（quiero a mi mamá 我爱妈妈）。歌里是“爱”。querer 不规则：quiero、quieres、quiere。",
+      "cmp": "中文“想要”和“爱”是两个词；西语 querer 一个词两用，对人说就是爱，比 amar 更日常、更温暖。"
+    },
+    "como": {
+      "ipa": "ˈko.mo",
+      "say": "KO-mo，没有重音符号，重音在 co",
+      "zh": "像、如同",
+      "pos": "副词 / 连词",
+      "use": "como a nadie 像（我爱你）那样不爱任何别人。没有重音的 como 是“像”；带重音的 cómo 是“怎么”（上一课《La vaca Lola》里的 ¿Cómo hace la vaca?）。",
+      "cmp": "中文“像”和“怎么”是两个字；西语靠重音符号区分：como 像，cómo 怎么。"
+    },
+    "a": {
+      "ipa": "a",
+      "say": "a（啊），嘴巴张开",
+      "zh": "（放在作宾语的人前面）；到、向",
+      "pos": "介词",
+      "use": "a 的用法很多：voy a 我要去。这里的 a nadie 是“个人 a”：宾语是人时，动词和人之间要放一个 a：quiero a mi mamá。",
+      "cmp": "中文宾语直接放在动词后面（爱妈妈）；西语如果宾语是具体的人，要多加一个 a：quiero a mamá。"
+    },
+    "nadie": {
+      "ipa": "ˈna.ðje",
+      "say": "NA-dye，重音在 na；d 轻",
+      "zh": "没有人、谁都不",
+      "pos": "不定代词 · 否定",
+      "use": "nadie 没有人。no veo a nadie 我谁也看不到。como a nadie 像（对你）那样，我不会再这样爱任何别人。",
+      "cmp": "中文说“没有人”“谁也不”；西语 nadie 如果放在动词后面，动词前面还要加 no：no hay nadie（字面“没有……没有人”）。这是西语的双重否定，意思仍是否定。"
+    },
+    "he": {
+      "ipa": "e",
+      "say": "e（诶）；h 不发音",
+      "zh": "（haber 的“我”形式）；he de + 原形：我将会、我终究会",
+      "pos": "动词 haber · 现在时 · 我（助动词）",
+      "use": "he de querer = 我将会爱 / 我这辈子会爱。he de + 动词原形是比较书面、诗意的说法，日常更常说 voy a querer。",
+      "cmp": "中文有“将会”“终将”表示将来；西语日常用 voy a + 原形，歌词里的 he de + 原形很书面，像古诗里的“终将”。"
+    },
+    "querer": {
+      "ipa": "keˈɾeɾ",
+      "say": "ke-RER，重音在 rer；两个 r 都轻弹，最后一个在词尾",
+      "zh": "爱；想要（原形）",
+      "pos": "动词 · 不定式（原形）",
+      "use": "querer 爱、想要。quiero 我爱、quieres 你爱。como a nadie he de querer = 我不会像爱你这样爱任何别人。",
+      "cmp": "同 quiero：中文“想要”“爱”是两个词，西语一个词两用。动词原形以 -er 结尾，像 responder、querer、ser 都是原形。"
+    },
+    "tú": {
+      "ipa": "tu",
+      "say": "tu，带 ´ 表示是“你（主语）”，读音和 tu 一样",
+      "zh": "你（主语）",
+      "pos": "人称代词 · 主语",
+      "use": "tú eres 你是。口语里主语常省略，歌里特意说出来，强调“你，就是爸爸妈妈的小心肝”。",
+      "cmp": "中文“你”“您”分敬称；西语对孩子、朋友、家人说 tú，对长辈或不熟的人说 usted（您）。这首歌是家人对孩子说，所以用 tú。"
+    },
+    "el": {
+      "ipa": "el",
+      "say": "el（诶尔），不是“饿”",
+      "zh": "（这个）——阳性单数的“the”",
+      "pos": "定冠词 · 阳性 · 单数",
+      "use": "放在阳性单数名词前：el amorcito、el cielo。上一课学的 la 是阴性。",
+      "cmp": "中文没有冠词；西语每个单数名词前都要有，且要和阴阳性一致：el cielo（阳）、la suerte（阴）。"
+    },
+    "amorcito": {
+      "ipa": "a.moɾ.ˈsi.to",
+      "say": "a-mor-SI-to，重音在 si；拉美 c 读 s",
+      "zh": "小宝贝、小心肝",
+      "pos": "名词 · 阳性 · 单数（指小词）",
+      "use": "amor + -cito = amorcito，“小小的爱”，亲昵地叫孩子或爱人。词尾是 -r 的词，加指小词常用 -cito：amor → amorcito，flor → florcita。",
+      "cmp": "中文说“小宝贝”“心肝儿”。西语指小词规则：词尾是 -o/-a 的去掉再加 -ito/-ita（pollo → pollito），词尾是 -r 的加 -cito。"
+    },
+    "mamá": {
+      "ipa": "maˈma",
+      "say": "ma-MA，重音在最后一个 ma，所以要写 ´",
+      "zh": "妈妈",
+      "pos": "名词 · 阴性 · 单数",
+      "use": "mamá 妈妈。重音在后一个音节，所以带 ´；写的时候别漏掉。拉美孩子也叫 mami、mamita。",
+      "cmp": "中文“妈妈”是叠字；西语 ma-má 也是叠音，但重音落在后一个音节，所以带 ´，和“爸爸”papá 一样。"
+    },
+    "papá": {
+      "ipa": "paˈpa",
+      "say": "pa-PA，重音在最后一个 pa",
+      "zh": "爸爸",
+      "pos": "名词 · 阳性 · 单数",
+      "use": "papá 爸爸；复数 papás 可以指“爸爸妈妈”，也可以说 los padres（父母）。",
+      "cmp": "中文说“爸爸妈妈”，爸爸在前；西语常说 mamá y papá，妈妈在前。语序不同，意思一样。"
+    }
+  },
+  "vocab": [
+    {
+      "title": "昵称：小小的爱",
+      "note": "西语爱说“小小的”：词后加 -ito / -cito",
+      "items": [
+        {
+          "es": "cachito",
+          "zh": "小宝贝、小心肝（本意“一小块”）"
+        },
+        {
+          "es": "pedacito",
+          "zh": "一小块、一小片"
+        },
+        {
+          "es": "amorcito",
+          "zh": "小宝贝、小心肝"
+        },
+        {
+          "es": "mi amor",
+          "zh": "我的爱人、亲爱的",
+          "extra": true
+        },
+        {
+          "es": "mi vida",
+          "zh": "我的生命；亲爱的",
+          "extra": true
+        },
+        {
+          "es": "mi cielo",
+          "zh": "我的天空；我的宝贝",
+          "extra": true
+        }
+      ]
+    },
+    {
+      "title": "天、运气和爱",
+      "items": [
+        {
+          "es": "cielo",
+          "zh": "天空"
+        },
+        {
+          "es": "Dios",
+          "zh": "上帝"
+        },
+        {
+          "es": "suerte",
+          "zh": "运气、命运"
+        },
+        {
+          "es": "vida",
+          "zh": "生命、生活"
+        },
+        {
+          "es": "amor",
+          "zh": "爱；爱人"
+        },
+        {
+          "es": "pedazo",
+          "zh": "一块、一片"
+        }
+      ]
+    },
+    {
+      "title": "动词（原形 → 歌里的形式）",
+      "note": "西语动词随“谁”变形，要连着变化一起记",
+      "items": [
+        {
+          "es": "miro",
+          "zh": "我看 ← mirar"
+        },
+        {
+          "es": "siento",
+          "zh": "我感觉 ← sentir"
+        },
+        {
+          "es": "quiero",
+          "zh": "我爱、我想要 ← querer"
+        },
+        {
+          "es": "bendigo",
+          "zh": "我感恩 ← bendecir"
+        },
+        {
+          "es": "eres",
+          "zh": "你是 ← ser"
+        },
+        {
+          "es": "dio",
+          "zh": "（他）给了 ← dar"
+        },
+        {
+          "es": "preguntan",
+          "zh": "（他们）问 ← preguntar"
+        },
+        {
+          "es": "responder",
+          "zh": "回答"
+        },
+        {
+          "es": "querer",
+          "zh": "爱；想要"
+        },
+        {
+          "es": "ser",
+          "zh": "是；成为"
+        }
+      ]
+    },
+    {
+      "title": "家人",
+      "items": [
+        {
+          "es": "mamá",
+          "zh": "妈妈"
+        },
+        {
+          "es": "papá",
+          "zh": "爸爸"
+        },
+        {
+          "es": "los padres",
+          "zh": "父母、爸爸妈妈",
+          "extra": true
+        },
+        {
+          "es": "el bebé",
+          "zh": "宝宝",
+          "extra": true
+        }
+      ]
+    },
+    {
+      "title": "整组记的说法",
+      "note": "这些要当成一个整体来记",
+      "items": [
+        {
+          "es": "por qué",
+          "zh": "为什么"
+        },
+        {
+          "es": "porque",
+          "zh": "因为"
+        },
+        {
+          "es": "al fin",
+          "zh": "终于"
+        },
+        {
+          "es": "al responder",
+          "zh": "回答的时候"
+        },
+        {
+          "es": "un pedazo de",
+          "zh": "一块……、一片……"
+        },
+        {
+          "es": "como a nadie",
+          "zh": "像对任何人（都不会那样）"
+        },
+        {
+          "es": "muy bonito",
+          "zh": "很美好、特别美"
+        },
+        {
+          "es": "por fin",
+          "zh": "终于（和 al fin 一样）",
+          "extra": true
+        }
+      ]
+    },
+    {
+      "title": "小词",
+      "items": [
+        {
+          "es": "yo",
+          "zh": "我"
+        },
+        {
+          "es": "tú",
+          "zh": "你（主语）"
+        },
+        {
+          "es": "te",
+          "zh": "你（宾语）"
+        },
+        {
+          "es": "me",
+          "zh": "我（宾语）"
+        },
+        {
+          "es": "mi",
+          "zh": "我的（放名词前）"
+        },
+        {
+          "es": "mío",
+          "zh": "我的（放名词后）"
+        },
+        {
+          "es": "tu",
+          "zh": "你的"
+        },
+        {
+          "es": "que",
+          "zh": "……的；那"
+        },
+        {
+          "es": "qué",
+          "zh": "什么"
+        },
+        {
+          "es": "muy",
+          "zh": "很"
+        },
+        {
+          "es": "nadie",
+          "zh": "没有人"
+        }
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "title": "-ito / -cito：把词变“小”变“亲”",
+      "body": "cachito、pedacito、amorcito 都是“小词”（指小词）：词尾 -o/-a 去掉，加 -ito/-ita；词尾是 -r 的加 -cito；z 遇到 i/e 要改成 c（pedazo → pedacito）。上一课的 pollitos（小鸡）也是这样来的。",
+      "cmp": "中文靠“小”或叠字、儿化：小鸡、宝宝、心肝儿；西语直接在词尾加 -ito，既表示“小”，又表示“亲、可爱”。",
+      "ex": [
+        "cachito",
+        "pedacito",
+        "amorcito",
+        "pedazo"
+      ]
+    },
+    {
+      "title": "que 把一整句话挂在名词后面",
+      "body": "pedazo de cielo que Dios me dio：que 后面整句话“上帝给我的”是在说明是哪一片天。西语是“名词 + que + 一整句”。",
+      "cmp": "中文把修饰的话放在名词前，加“的”：上帝给我的一片天；西语倒过来，名词在前，que + 整句话在后，读起来像把中文“的”前面那一长串搬到了后面。",
+      "ex": [
+        "que",
+        "pedazo",
+        "cielo",
+        "dio"
+      ]
+    },
+    {
+      "title": "por qué（为什么）和 porque（因为）",
+      "body": "问句里写两个词 por qué，qué 带重音；回答写一个词 porque，不带重音。歌里先是 Me preguntan por qué eres mi cachito，下一句 Porque eres… 就是回答。",
+      "cmp": "中文问“为什么”答“因为”，两个词完全不同；西语问和答几乎同音，只靠写法区别：por qué（两个词、带重音）问，porque（一个词、不带重音）答。",
+      "ex": [
+        "por qué",
+        "porque",
+        "qué",
+        "que"
+      ]
+    },
+    {
+      "title": "动词要变形，主语常常省略",
+      "body": "miro 我看、eres 你是、siento 我感觉、quiero 我爱、preguntan 他们问：动词的结尾已经告诉你“谁”在做，所以 yo、tú 常常不说。说出来是强调：yo siento（而我，觉得……）、tú eres（就是你，是……）。",
+      "cmp": "中文动词不变形，必须说出“我、你”；西语把“谁”放进动词词尾里，所以可以只说 miro（我看）。要强调时才加 yo、tú，像中文的“我呢”“你呀”。",
+      "ex": [
+        "miro",
+        "siento",
+        "quiero",
+        "eres"
+      ]
+    },
+    {
+      "title": "me、te 放在动词前面",
+      "body": "te miro 我看你，Dios me dio 上帝给了我，me preguntan 他们问我。“我、你”做宾语时用 me、te，放在动词前面。",
+      "cmp": "中文宾语放在动词后面：看你、给我、问我；西语宾语代词放在动词前面，连着动词一起读。",
+      "ex": [
+        "te",
+        "me",
+        "miro",
+        "preguntan"
+      ]
+    },
+    {
+      "title": "mi cachito 和 cachito mío：两个“我的”",
+      "body": "mi 放在名词前（mi cachito），比较平常；mío 放在名词后（cachito mío），像在呼唤对方，更亲近、更有感情，所以昵称常这样说。",
+      "cmp": "中文“我的小宝贝”只有一种说法；西语有两种，位置不同，语气也不同：叫人时多用后置的 mío。",
+      "ex": [
+        "mi",
+        "mío",
+        "cachito"
+      ]
+    },
+    {
+      "title": "tú（你）和 tu（你的）、eres 和 ser",
+      "body": "tú 带 ´ 是“你”，tu 不带是“你的”，读音一样。ser 是“是”的原形，tú eres 你是，yo soy 我是。de ser tu amor 里用原形 ser，表示“成为”。",
+      "cmp": "中文靠“的”区分你、你的；西语靠一个重音符号区分 tú / tu。“是”在中文只有一个字，西语 ser 要变：soy、eres、es。",
+      "ex": [
+        "tú",
+        "tu",
+        "eres",
+        "ser"
+      ]
+    },
+    {
+      "title": "al + 动词原形：“……的时候”",
+      "body": "al responder 回答的时候；al fin 终于。al 是 a + el 的缩写，后面接动词原形，表示“当……的时候”，动词不用变位。",
+      "cmp": "中文说“回答的时候”，“的时候”在后面；西语把 al 放前面：al responder（当回答）。al fin 字面“到了尽头”，意思是“终于”。",
+      "ex": [
+        "al",
+        "responder",
+        "al responder",
+        "al fin"
+      ]
+    },
+    {
+      "title": "querer：想要，也是“爱”；a nadie 里的 a",
+      "body": "quiero 既是“我想要”也是“我爱”。对人说就是爱：quiero a mi mamá。宾语是人时要加 a：a nadie（任何人）。he de querer 是书面说法，“我终将爱”。",
+      "cmp": "中文“想要”和“爱”是两个词，爱妈妈、爱你，宾语直接跟在动词后；西语一个 querer 两用，宾语是人时还要多放一个 a：quiero a mamá。",
+      "ex": [
+        "quiero",
+        "querer",
+        "a",
+        "nadie",
+        "he"
+      ]
+    },
+    {
+      "title": "几个要先会的发音和重音符号",
+      "body": "h 不发音（he = e）；qu 读 k（que、quiero、querer、qué）；ce/ci 拉美读 s（cielo、pedacito、amorcito）；v 读 b（vida）；mamá、papá 的 ´ 表示重音在最后；tú 和 qué 的 ´ 区别词义。",
+      "cmp": "中文靠声调分意思，西语靠重音位置和重音符号；元音 a e i o u 永远只有一种读法，比英语好学，看到就能读。",
+      "ex": [
+        "he",
+        "quiero",
+        "cielo",
+        "mamá",
+        "papá"
+      ]
+    }
+  ]
+}
