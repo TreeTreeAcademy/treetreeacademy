@@ -21,6 +21,12 @@ export default function PrompterApp() {
   const [heard, setHeard] = useState("");
   const [msg, setMsg] = useState("");
   const [supported, setSupported] = useState(true);
+  const [lastErr, setLastErr] = useState("");
+  const [score, setScore] = useState(0);
+  const [showDiag, setShowDiag] = useState(true);
+  const [diag, setDiag] = useState({ starts: 0, results: 0, matched: 0, err: "" });
+  const quickEnds = useRef(0);
+  const netFails = useRef(0);
   const [panel, setPanel] = useState(false);
   const [barHidden, setBarHidden] = useState(false);
   const [full, setFull] = useState(false);
@@ -199,14 +205,15 @@ export default function PrompterApp() {
     clearTimeout(timerRef.current);
     const r = recRef.current;
     recRef.current = null;
-    if (r) { r.onend = null; r.onerror = null; r.onresult = null; try { r.abort(); } catch { /* ignore */ } }
+    if (r) { r.onend = null; r.onerror = null; r.onresult = null; r.onstart = null; try { r.abort(); } catch { /* ignore */ } }
   }, []);
   const startRec = useCallback(() => {
     const w = window as any;
     const SR = w.SpeechRecognition || w.webkitSpeechRecognition;
     if (!SR || !wantRef.current) return;
     killRec();
-    const rec = new SR();
+    let rec: any;
+    try { rec = new SR(); } catch (e) { setLastErr("无法创建语音识别：" + String(e)); return; }
     recRef.current = rec;
     const lang = langRef.current;
     rec.lang = lang;
@@ -214,49 +221,92 @@ export default function PrompterApp() {
     rec.interimResults = true;
     rec.maxAlternatives = 1;
     const join = lang === "zh-CN" ? "" : " ";
-    let full = "";
-    rec.onstart = () => { setListen("on"); };
+    let finals = "";
+    let latest = "";
+    let gotResult = false;
+    const startedAt = Date.now();
+    rec.onstart = () => { setListen("on"); setDiag((d) => ({ ...d, starts: d.starts + 1 })); };
     rec.onresult = (e: any) => {
-      let t = "";
-      for (let i = 0; i < e.results.length; i++) t += (i ? join : "") + e.results[i][0].transcript;
-      full = t;
-      const all = carryRef.current ? carryRef.current + join + t : t;
-      setHeard(all.slice(-40));
+      // 每次都从 event.results 整体重建：已确定的句子 + 临时结果，不依赖 resultIndex
+      let fin = "", all = "";
+      const res = e.results || [];
+      for (let i = 0; i < res.length; i++) {
+        const t = String(res[i]?.[0]?.transcript ?? "").trim();
+        all += (all && join ? join : "") + t;
+        if (res[i]?.isFinal) fin += (fin && join ? join : "") + t;
+      }
+      finals = fin;
+      latest = all;
+      if (all) gotResult = true;
+      netFails.current = 0;
+      setLastErr((x) => (x === "no-speech" || x === "network" ? "" : x));
+      const carried = carryRef.current ? carryRef.current + join + all : all;
+      setHeard(carried.slice(-60));
+      setDiag((d) => ({ ...d, results: d.results + 1 }));
       const m = matcherRef.current;
       if (!m) return;
-      const r = m.update(all);
-      if (r.moved) go(r.index, true);
+      const r = m.update(carried);
+      setScore(r.score);
+      if (r.moved) { setDiag((d) => ({ ...d, matched: d.matched + 1 })); go(r.index, true); }
     };
     rec.onerror = (e: any) => {
-      const code = e?.error;
+      const code = String(e?.error || "unknown");
+      setDiag((d) => ({ ...d, err: code }));
       if (code === "not-allowed" || code === "service-not-allowed") {
         wantRef.current = false;
-        setMsg("麦克风被禁止了。请点地址栏左边的锁/麦克风图标，把麦克风设为「允许」，再点一次开始。");
+        setLastErr(code);
+        setMsg("请允许麦克风：点地址栏左边的锁或麦克风图标，把「麦克风」设为允许，然后刷新页面再点「开始听」。");
       } else if (code === "audio-capture") {
         wantRef.current = false;
-        setMsg("找不到可用的麦克风，请检查设备。");
+        setLastErr(code);
+        setMsg("没检测到麦克风，请检查电脑/手机的麦克风，或关掉正在占用麦克风的软件。");
       } else if (code === "network") {
-        setMsg("语音识别服务连不上。中文识别需要联网（浏览器会把声音发给识别服务），正在重试…");
+        netFails.current++;
+        setLastErr(code);
+        setMsg("语音服务连不上（需要能访问 Google 语音服务）。请检查网络；如果在国内网络或用了代理，可能连不上 Google。");
       } else if (code === "language-not-supported") {
-        wantRef.current = false;
-        setMsg("这个浏览器不支持当前识别语言，请换用 Chrome 或改用手动模式。");
+        setLastErr(code);
+        setMsg("这个浏览器不支持当前识别语言，请在设置里换语言，或用电脑上的 Chrome。");
+      } else if (code === "no-speech") {
+        setLastErr(code); // 不算故障：静音一会儿浏览器会停，onend 会自动重开
+      } else if (code !== "aborted") {
+        setLastErr(code);
+        setMsg("语音识别出错：" + code);
       }
     };
     rec.onend = () => {
-      carryRef.current = (carryRef.current ? carryRef.current + join + full : full).slice(-60);
-      full = "";
+      const piece = finals || latest;
+      if (piece) carryRef.current = (carryRef.current ? carryRef.current + join + piece : piece).slice(-80);
       if (recRef.current === rec) recRef.current = null;
-      if (wantRef.current) {
-        setListen("reconnect");
-        timerRef.current = window.setTimeout(startRec, 350);
-      } else setListen("off");
+      if (!wantRef.current) { setListen("off"); return; }
+      setListen("reconnect");
+      const lived = Date.now() - startedAt;
+      if (!gotResult && lived < 1500) quickEnds.current++; else if (gotResult || lived > 4000) quickEnds.current = 0;
+      if (quickEnds.current >= 6) {
+        wantRef.current = false;
+        setListen("off");
+        setMsg("语音识别一直马上就停了，没听到内容。请刷新页面重试；如果还是不行，请截图下面的诊断信息发给我。");
+        return;
+      }
+      const delay = netFails.current ? Math.min(8000, 800 * netFails.current) : quickEnds.current ? 600 : 250;
+      timerRef.current = window.setTimeout(startRec, delay);
     };
-    try { rec.start(); setListen((l) => (l === "on" ? l : "starting")); } catch { timerRef.current = window.setTimeout(startRec, 600); }
+    try { rec.start(); setListen((l) => (l === "on" ? l : "starting")); }
+    catch (e: any) {
+      const name = String(e?.name || e);
+      setDiag((d) => ({ ...d, err: "start:" + name }));
+      quickEnds.current++;
+      if (quickEnds.current >= 6) { wantRef.current = false; setListen("off"); setMsg("语音识别启动失败：" + name); return; }
+      timerRef.current = window.setTimeout(startRec, 700);
+    }
   }, [go, killRec]);
   const startVoice = useCallback(() => {
     setMsg("");
+    setLastErr("");
     wantRef.current = true;
     carryRef.current = "";
+    quickEnds.current = 0;
+    netFails.current = 0;
     setHeard("");
     setListen("starting");
     matcherRef.current?.reset(curRef.current);
@@ -268,8 +318,16 @@ export default function PrompterApp() {
     setListen("off");
   }, [killRec]);
   useEffect(() => () => { wantRef.current = false; killRec(); }, [killRec]);
-  // 离开提词页 / 切回手动 / 语言变化 时处理麦克风
+  // 离开提词页 / 切回手动时停止麦克风
   useEffect(() => { if (mode !== "prompt" || st.follow !== "voice") { if (wantRef.current) stopVoice(); } }, [mode, st.follow, stopVoice]);
+  // 切到「语音」就直接开始听（点「语音」本身就是一次点击，浏览器允许这时打开麦克风）
+  const prevFollow = useRef(st.follow);
+  useEffect(() => {
+    const was = prevFollow.current;
+    prevFollow.current = st.follow;
+    if (mode === "prompt" && st.follow === "voice" && was !== "voice" && supported && !wantRef.current) startVoice();
+  }, [st.follow, mode, supported, startVoice]);
+  // 语言变化时重开识别
   useEffect(() => { if (wantRef.current) { killRec(); carryRef.current = ""; startRec(); } }, [resolvedLang, killRec, startRec]);
 
   // ---------- 键盘 ----------
@@ -383,17 +441,29 @@ export default function PrompterApp() {
                 </span>
               </label>
               <label className="chk"><input type="checkbox" checked={st.mirror} onChange={(e) => upd({ mirror: e.target.checked })} />镜像（左右翻转）</label>
+              <label className="chk"><input type="checkbox" checked={showDiag} onChange={(e) => setShowDiag(e.target.checked)} />显示诊断信息（语音出问题时截图用）</label>
             </div>
           )}
         </div>
       ) : (
         <button className="ttp-fab" onClick={() => setBarHidden(false)} aria-label="显示工具栏">⋯</button>
       )}
-      {st.follow === "voice" && !barHidden && (
-        <div className={"ttp-heard" + (listen === "off" ? " idle" : "")}>
+      {st.follow === "voice" && (
+        <div className={"ttp-heard" + (listen === "off" ? " idle" : "") + (lastErr && lastErr !== "no-speech" && lastErr !== "aborted" ? " bad" : "")}>
           <span className={"ttp-dot " + (listen === "on" ? "on" : listen === "off" ? "" : "re")} />
-          {listen === "on" ? "听着呢（" + langName + "）" : listen === "off" ? "没在听 · 点「开始听」并允许麦克风" : listen === "starting" ? "正在打开麦克风…" : "重新连接中…"}
-          {heard ? "　" + heard : ""}
+          {listen === "on" ? "正在听（" + langName + "）" : listen === "off" ? "未启动 · 点「🎤 开始听」并允许麦克风" : listen === "starting" ? "正在打开麦克风…" : "已停止，正在重新连接…"}
+          {heard ? "　听到：" + heard : listen === "on" ? "　（还没听到文字，请开口说话）" : ""}
+        </div>
+      )}
+      {st.follow === "voice" && showDiag && (
+        <div className="ttp-diag">
+          诊断：{listen === "on" ? "正在听" : listen === "off" ? "未启动" : listen === "starting" ? "启动中" : "已停止/重连中"}
+          {" · 语言 " + resolvedLang + (st.lang === "auto" ? "(自动)" : "")}
+          {" · 启动" + diag.starts + "次 · 收到识别" + diag.results + "次 · 跳句" + diag.matched + "次"}
+          {" · 最后错误 " + (diag.err || "无")}
+          {" · 匹配分 " + score.toFixed(2)}
+          {" · 当前第 " + (cur + 1) + "/" + sentences.length + " 句"}
+          {" · " + (typeof navigator !== "undefined" ? navigator.userAgent.replace(/^.*?(Chrome\/[\d.]+|Firefox\/[\d.]+|Version\/[\d.]+ Safari).*$/, "$1") : "")}
         </div>
       )}
       {msg && <div className="ttp-err" style={{ margin: 6 }}>{msg}</div>}

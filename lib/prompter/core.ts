@@ -1,3 +1,4 @@
+import { pinyinOf } from "./pinyin";
 // 提词器核心逻辑：分句 + 语音内容模糊匹配（纯函数，无 DOM 依赖，可在 node 里直接测试）
 
 export type Sentence = { text: string; para: number; start: boolean };
@@ -68,11 +69,12 @@ export function splitSentences(script: string): Sentence[] {
   return out;
 }
 
-/** 按文案主要文字判断识别语言 */
+/** 按文案判断识别语言：只要有一定量的中文（≥8 个汉字，或汉字数 ≥ 英文单词数的 1/3）就用中文识别 */
 export function detectLang(script: string): "zh-CN" | "en-US" {
   const cjk = (script.match(/[\u3400-\u9fff]/g) || []).length;
   const words = (script.match(/[A-Za-z]+/g) || []).length;
-  return cjk >= words * 0.8 ? "zh-CN" : "en-US";
+  if (cjk === 0) return "en-US";
+  return cjk >= 8 || cjk >= words / 3 ? "zh-CN" : "en-US";
 }
 
 const STOP = new Set(("a an the and or but if so of to in on at by for with from as is am are was were be been being do does did have has had will would can could should may might must shall that this these those it its i me my we our you your he him his she her they them their there here what which who whom when where why how not no yes than then too very just also about into over out up down off again more most some any all each both few other such only own same s t don ll re ve d m let us like get got one").split(/\s+/));
@@ -134,78 +136,158 @@ export function tailWindow(text: string, units = 32): string {
   return text;
 }
 
-export type MatchResult = { index: number; score: number; moved: boolean };
+
+// ---------------- 匹配（v2）----------------
+// 思路：把「刚听到的一小段」和每个候选句（本句、本句+下一句）做对齐：
+//  - 中文：逐字比较，同字 1 分，同音不同字 0.75 分，用局部对齐（Smith-Waterman）找最佳片段，
+//    所以只说了句子的开头、中间或跨两句都能对上；覆盖率 = 对齐得分 / 听到的字数。
+//  - 英文：去停用词、取词干后比较单词集合的重合率。
+// 分数再按位置加权：优先往后 1~3 句，往回和小幅跳转有惩罚，远处跳转需要高分。
+
+type Tok = { ch: string; py: string; cjk: boolean; w: string };
+
+const CN_DIGIT: Record<string, string> = { "0": "零", "1": "一", "2": "二", "3": "三", "4": "四", "5": "五", "6": "六", "7": "七", "8": "八", "9": "九" };
+
+function tokenize(text: string): Tok[] {
+  const out: Tok[] = [];
+  const re = /[\u3400-\u9fff]|[A-Za-z][A-Za-z']*|\d/g;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(text))) {
+    let c = m[0];
+    if (CN_DIGIT[c]) c = CN_DIGIT[c];
+    if (/[\u3400-\u9fff]/.test(c)) out.push({ ch: c, py: pinyinOf(c), cjk: true, w: "" });
+    else if (/^\d$/.test(c)) out.push({ ch: c, py: c, cjk: true, w: "" });
+    else {
+      const lw = c.toLowerCase();
+      if (STOP.has(lw) || lw.length < 2) continue;
+      out.push({ ch: "", py: "", cjk: false, w: stem(lw) });
+    }
+  }
+  return out;
+}
+
+function sim(a: Tok, b: Tok): number {
+  if (a.cjk && b.cjk) {
+    if (a.ch === b.ch) return CJK_STOP.has(a.ch) ? 0.6 : 1;
+    if (a.py === b.py) return 0.75;
+    return -0.6;
+  }
+  if (!a.cjk && !b.cjk) return a.w === b.w ? 1 : -0.5;
+  return -0.5;
+}
+
+/** 局部对齐：heard 与 cand 的最佳连续片段匹配，返回 0..1 的覆盖率 */
+function alignScore(heard: Tok[], cand: Tok[]): number {
+  const n = heard.length, m = cand.length;
+  if (!n || !m) return 0;
+  let prev = new Float64Array(m + 1);
+  let best = 0;
+  let total = 0;
+  for (const h of heard) total += h.cjk && CJK_STOP.has(h.ch) ? 0.6 : 1;
+  for (let i = 1; i <= n; i++) {
+    const cur = new Float64Array(m + 1);
+    for (let j = 1; j <= m; j++) {
+      const d = prev[j - 1] + sim(heard[i - 1], cand[j - 1]);
+      const u = prev[j] - 0.7;
+      const l = cur[j - 1] - 0.7;
+      const v = Math.max(0, d, u, l);
+      cur[j] = v;
+      if (v > best) best = v;
+    }
+    prev = cur;
+  }
+  return best / (total || 1);
+}
+
+/** 词袋覆盖率：听到的内容有多少出现在候选句里（不看顺序），用来兼容换说法 */
+function bagScore(heard: Tok[], cand: Tok[]): number {
+  if (!heard.length || !cand.length) return 0;
+  const used = new Array(cand.length).fill(false);
+  let got = 0, total = 0;
+  for (const h of heard) {
+    const w = h.cjk && CJK_STOP.has(h.ch) ? 0.5 : 1;
+    total += w;
+    let bi = -1, bs = 0;
+    for (let j = 0; j < cand.length; j++) {
+      if (used[j]) continue;
+      const c = cand[j];
+      let v = 0;
+      if (h.cjk && c.cjk) v = h.ch === c.ch ? 1 : h.py === c.py ? 0.75 : 0;
+      else if (!h.cjk && !c.cjk) v = h.w === c.w ? 1 : 0;
+      if (v > bs) { bs = v; bi = j; }
+    }
+    if (bi >= 0) { used[bi] = true; got += w * bs; }
+  }
+  return got / (total || 1);
+}
+
+export type MatchResult = { index: number; score: number; moved: boolean; best: number };
 
 export class Matcher {
-  private post = new Map<string, number[]>();
-  private idf = new Map<string, number>();
-  private norm: number[] = [];
-  private nfeat: number[] = [];
+  private toks: Tok[][];
   cur = 0;
   private pend = -1;
   private pendN = 0;
+  lastScore = 0;
   constructor(public sentences: string[]) {
-    const N = sentences.length;
-    const fs = sentences.map(features);
-    const df = new Map<string, number>();
-    fs.forEach((s) => s.forEach((f) => df.set(f, (df.get(f) || 0) + 1)));
-    df.forEach((d, f) => this.idf.set(f, Math.log(1 + (N + 1) / d)));
-    fs.forEach((s, i) => {
-      let n = 0;
-      s.forEach((f) => {
-        const w = this.idf.get(f)!;
-        n += w * w;
-        let p = this.post.get(f);
-        if (!p) this.post.set(f, (p = []));
-        p.push(i);
-      });
-      this.norm[i] = Math.sqrt(n) || 1;
-      this.nfeat[i] = s.size;
-    });
+    this.toks = sentences.map(tokenize);
   }
   reset(i: number) { this.cur = Math.max(0, Math.min(i, this.sentences.length - 1)); this.pend = -1; this.pendN = 0; }
 
-  /** 传入最近识别到的文字，返回当前应在的句子 */
+  private cand(i: number, span: number): Tok[] {
+    let t = this.toks[i] || [];
+    for (let k = 1; k < span && i + k < this.toks.length; k++) t = t.concat(this.toks[i + k]);
+    return t;
+  }
+
+  /** 传入最近识别到的文字（含临时结果），返回当前应在的句子 */
   update(recent: string): MatchResult {
-    const stay = { index: this.cur, score: 0, moved: false };
-    if (!this.sentences.length) return stay;
-    const win = extract(tailWindow(recent), true);
-    if (win.size < 2) return stay;
-    const acc = new Map<number, { dot: number; n: number }>();
-    let wn = 0;
-    win.forEach((rw, f) => {
-      const idf = this.idf.get(f);
-      if (idf === undefined) { wn += rw * rw; return; } // 稿子里没有的词也算进分母（略惩罚）
-      wn += rw * rw * idf * idf;
-      for (const i of this.post.get(f)!) {
-        const a = acc.get(i) || { dot: 0, n: 0 };
-        a.dot += rw * idf * idf; a.n++;
-        acc.set(i, a);
-      }
-    });
-    wn = Math.sqrt(wn) || 1;
-    let best = -1, bestAdj = 0, bestRaw = 0, curAdj = 0;
-    acc.forEach((a, i) => {
-      if (a.n < 2 && this.nfeat[i] > 2) return;
-      const raw = a.dot / (wn * this.norm[i]);
+    const stay: MatchResult = { index: this.cur, score: 0, moved: false, best: this.cur };
+    const N = this.sentences.length;
+    if (!N) return stay;
+    const all = tokenize(recent);
+    // 取末尾窗口：最多 14 个中文字 / 10 个英文词
+    const cjkN = all.filter((t) => t.cjk).length;
+    const win = all.slice(-(cjkN >= all.length / 2 ? 14 : 10));
+    const units = win.reduce((a, t) => a + (t.cjk && CJK_STOP.has(t.ch) ? 0.5 : 1), 0);
+    if (win.length < 2 || units < 1.5) return { ...stay };
+    type C = { i: number; raw: number; adj: number };
+    const cands: C[] = [];
+    const lo = Math.max(0, this.cur - 6), hi = Math.min(N - 1, this.cur + 14);
+    for (let i = lo; i <= hi; i++) {
+      const c1 = this.cand(i, 1), c2 = this.cand(i, 2);
+      // 单句分为主；「本句+下一句」只在听到的话正好跨在两句之间时补充，而且下一句自己也要对得上一部分，避免一直粘在上一句
+      const single = Math.max(alignScore(win, c1), bagScore(win, c1) * 0.9);
+      const nx = i + 1 < N ? this.toks[i + 1] : [];
+      const nextSingle = nx.length ? Math.max(alignScore(win, nx), bagScore(win, nx) * 0.9) : 0;
+      const pair = Math.max(alignScore(win, c2), bagScore(win, c2) * 0.9) * 0.97;
+      const raw = Math.max(single, single >= 0.3 && nextSingle >= 0.3 ? pair : 0);
       const d = i - this.cur;
-      let adj: number;
-      if (d >= 0 && d <= 8) adj = raw * (d >= 1 && d <= 3 ? 1.06 : 1 - 0.02 * d);
-      else if (d < 0) adj = raw * (d >= -2 ? 0.88 : 0.78);
-      else { if (raw < 0.45) return; adj = raw * 0.75; } // 远处跳转需要高置信度
-      if (i === this.cur) curAdj = adj;
-      if (adj > bestAdj) { bestAdj = adj; best = i; bestRaw = raw; }
-    });
-    if (best < 0 || bestAdj < 0.2) return stay;
-    if (best === this.cur || bestAdj < curAdj + 0.04) { this.pend = -1; return { index: this.cur, score: bestRaw, moved: false }; }
-    const d = best - this.cur;
-    const easy = d >= 1 && d <= 3;
-    if (!easy && bestRaw < 0.6) { // 大跳转/回退：连续两次确认才动
-      if (Math.abs(best - this.pend) <= 1) this.pendN++; else { this.pend = best; this.pendN = 1; }
-      if (this.pendN < 2) return { index: this.cur, score: bestRaw, moved: false };
+      let f: number;
+      if (d === 0) f = 1.0;
+      else if (d >= 1 && d <= 3) f = 1.04;
+      else if (d >= 4 && d <= 8) f = 0.92;
+      else if (d > 8) f = raw >= 0.75 ? 0.85 : 0; // 远处往后跳要很像
+      else if (d >= -2) f = 0.85;
+      else f = raw >= 0.7 ? 0.75 : 0; // 往回跳要很像
+      cands.push({ i, raw, adj: raw * f });
+    }
+    cands.sort((a, b) => b.adj - a.adj);
+    const top = cands[0];
+    this.lastScore = top ? top.raw : 0;
+    if (!top || top.adj < 0.42) return { index: this.cur, score: this.lastScore, moved: false, best: top ? top.i : this.cur };
+    if (top.i === this.cur) { this.pend = -1; return { index: this.cur, score: top.raw, moved: false, best: top.i }; }
+    const curC = cands.find((c) => c.i === this.cur);
+    if (curC && top.adj < curC.adj + 0.05) return { index: this.cur, score: top.raw, moved: false, best: top.i };
+    const d = top.i - this.cur;
+    const easy = d >= 1 && d <= 3 && top.raw >= 0.5;
+    if (!easy) { // 其它移动要连续两次落在同一句附近才动，避免抖动
+      if (Math.abs(top.i - this.pend) <= 1) this.pendN++; else { this.pend = top.i; this.pendN = 1; }
+      const need = top.raw >= 0.8 ? 1 : 2;
+      if (this.pendN < need) return { index: this.cur, score: top.raw, moved: false, best: top.i };
     }
     this.pend = -1; this.pendN = 0;
-    this.cur = best;
-    return { index: best, score: bestRaw, moved: true };
+    this.cur = top.i;
+    return { index: top.i, score: top.raw, moved: true, best: top.i };
   }
 }
