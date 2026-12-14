@@ -1,0 +1,692 @@
+{
+ "id": "stop-calling-shy",
+ "title": "Stop calling your child shy",
+ "titleZh": "别再说孩子“害羞”了",
+ "series": "Shaping the Subconscious · Episode 1",
+ "audio": "/yingyu/audio/stop-calling-shy-0.7x.mp3",
+ "speed": 0.7,
+ "total": 348.091,
+ "parts": [
+  {
+   "part": 1,
+   "offset": 0.0,
+   "end": 33.406,
+   "labelZh": "开场 · 场景 · 中英文版本",
+   "labelEn": "Opening, the scene, the English & Chinese versions"
+  },
+  {
+   "part": 2,
+   "offset": 33.406,
+   "end": 101.09,
+   "labelZh": "核心观点",
+   "labelEn": "The core idea"
+  },
+  {
+   "part": 3,
+   "offset": 101.09,
+   "end": 159.184,
+   "labelZh": "个人经历",
+   "labelEn": "My own story"
+  },
+  {
+   "part": 4,
+   "offset": 159.184,
+   "end": 198.072,
+   "labelZh": "中间路线",
+   "labelEn": "The middle path"
+  },
+  {
+   "part": 5,
+   "offset": 198.072,
+   "end": 243.376,
+   "labelZh": "中文示范",
+   "labelEn": "Chinese demonstration"
+  },
+  {
+   "part": 6,
+   "offset": 243.376,
+   "end": 348.091,
+   "labelZh": "家里练习 + 结尾",
+   "labelEn": "Practice at home + closing"
+  }
+ ],
+ "sentences": [
+  {
+   "part": 1,
+   "para": 0,
+   "lang": "en",
+   "start": 0.0,
+   "text": "Stop calling your child shy."
+  },
+  {
+   "part": 1,
+   "para": 0,
+   "lang": "en",
+   "start": 2.73,
+   "text": "That one word followed me for ten years."
+  },
+  {
+   "part": 1,
+   "para": 1,
+   "lang": "en",
+   "start": 6.25,
+   "text": "Picture this."
+  },
+  {
+   "part": 1,
+   "para": 1,
+   "lang": "en",
+   "start": 7.59,
+   "text": "Your child is behind your leg."
+  },
+  {
+   "part": 1,
+   "para": 1,
+   "lang": "en",
+   "start": 9.99,
+   "text": "Someone is waiting for a hello."
+  },
+  {
+   "part": 1,
+   "para": 1,
+   "lang": "en",
+   "start": 12.38,
+   "text": "And we smile, and we apologize for them: \"Sorry, they're shy.\""
+  },
+  {
+   "part": 1,
+   "para": 2,
+   "lang": "en",
+   "start": 18.03,
+   "text": "Now I'm raising my kids here in the US, and I hear that apology in English."
+  },
+  {
+   "part": 1,
+   "para": 2,
+   "lang": "en",
+   "start": 23.88,
+   "text": "Growing up in China, I heard the Chinese version of it."
+  },
+  {
+   "part": 1,
+   "para": 3,
+   "lang": "zh",
+   "start": 28.42,
+   "text": "“这孩子就是内向。”"
+  },
+  {
+   "part": 1,
+   "para": 3,
+   "lang": "zh",
+   "start": 30.74,
+   "text": "“她太害羞了，胆子小。”"
+  },
+  {
+   "part": 2,
+   "para": 0,
+   "lang": "en",
+   "start": 33.41,
+   "text": "But here's the part we get wrong."
+  },
+  {
+   "part": 2,
+   "para": 0,
+   "lang": "en",
+   "start": 36.21,
+   "text": "A child watching from the edge is not necessarily a child without confidence."
+  },
+  {
+   "part": 2,
+   "para": 0,
+   "lang": "en",
+   "start": 42.12,
+   "text": "Sometimes they're doing something healthy."
+  },
+  {
+   "part": 2,
+   "para": 0,
+   "lang": "en",
+   "start": 45.17,
+   "text": "They're reading the room."
+  },
+  {
+   "part": 2,
+   "para": 0,
+   "lang": "en",
+   "start": 46.94,
+   "text": "Checking their own signals."
+  },
+  {
+   "part": 2,
+   "para": 0,
+   "lang": "en",
+   "start": 49.21,
+   "text": "Deciding when they're ready."
+  },
+  {
+   "part": 2,
+   "para": 1,
+   "lang": "en",
+   "start": 51.44,
+   "text": "Confidence isn't joining first."
+  },
+  {
+   "part": 2,
+   "para": 1,
+   "lang": "en",
+   "start": 54.19,
+   "text": "It's trusting what you feel inside, and knowing you can take the next step."
+  },
+  {
+   "part": 2,
+   "para": 2,
+   "lang": "en",
+   "start": 59.86,
+   "text": "The label is the problem, not the pause."
+  },
+  {
+   "part": 2,
+   "para": 2,
+   "lang": "en",
+   "start": 63.59,
+   "text": "\"Shy\" sounds like a description."
+  },
+  {
+   "part": 2,
+   "para": 2,
+   "lang": "en",
+   "start": 66.15,
+   "text": "But listen to the tone we say it in."
+  },
+  {
+   "part": 2,
+   "para": 2,
+   "lang": "en",
+   "start": 68.93,
+   "text": "It's usually an apology."
+  },
+  {
+   "part": 2,
+   "para": 2,
+   "lang": "en",
+   "start": 71.3,
+   "text": "Sorry my child isn't polite enough."
+  },
+  {
+   "part": 2,
+   "para": 2,
+   "lang": "en",
+   "start": 74.14,
+   "text": "Sorry they aren't outgoing enough."
+  },
+  {
+   "part": 2,
+   "para": 3,
+   "lang": "en",
+   "start": 76.86,
+   "text": "Kids hear that apology."
+  },
+  {
+   "part": 2,
+   "para": 3,
+   "lang": "en",
+   "start": 78.52,
+   "text": "And they connect two things: I didn't speak up, so something must be wrong with me."
+  },
+  {
+   "part": 2,
+   "para": 3,
+   "lang": "en",
+   "start": 85.59,
+   "text": "The worse they feel, the more they hide."
+  },
+  {
+   "part": 2,
+   "para": 3,
+   "lang": "en",
+   "start": 88.71,
+   "text": "The more they hide, the less they practice."
+  },
+  {
+   "part": 2,
+   "para": 3,
+   "lang": "en",
+   "start": 91.64,
+   "text": "Then when they really need to speak, they freeze."
+  },
+  {
+   "part": 2,
+   "para": 3,
+   "lang": "en",
+   "start": 95.9,
+   "text": "And that freeze feels like proof."
+  },
+  {
+   "part": 2,
+   "para": 3,
+   "lang": "en",
+   "start": 98.5,
+   "text": "See, I really can't do it."
+  },
+  {
+   "part": 3,
+   "para": 0,
+   "lang": "en",
+   "start": 101.09,
+   "text": "I know that cycle from the inside."
+  },
+  {
+   "part": 3,
+   "para": 0,
+   "lang": "en",
+   "start": 104.25,
+   "text": "Now I film videos."
+  },
+  {
+   "part": 3,
+   "para": 0,
+   "lang": "en",
+   "start": 106.38,
+   "text": "I've taught, and spoken to rooms of hundreds of people."
+  },
+  {
+   "part": 3,
+   "para": 0,
+   "lang": "en",
+   "start": 110.89,
+   "text": "But before college, I couldn't raise my hand in class."
+  },
+  {
+   "part": 3,
+   "para": 0,
+   "lang": "en",
+   "start": 115.26,
+   "text": "My heart would race."
+  },
+  {
+   "part": 3,
+   "para": 0,
+   "lang": "en",
+   "start": 117.06,
+   "text": "My palms would sweat."
+  },
+  {
+   "part": 3,
+   "para": 0,
+   "lang": "en",
+   "start": 119.01,
+   "text": "My mind would go blank."
+  },
+  {
+   "part": 3,
+   "para": 1,
+   "lang": "en",
+   "start": 121.36,
+   "text": "What changed me wasn't one big moment."
+  },
+  {
+   "part": 3,
+   "para": 1,
+   "lang": "en",
+   "start": 124.61,
+   "text": "It was regret."
+  },
+  {
+   "part": 3,
+   "para": 1,
+   "lang": "en",
+   "start": 125.7,
+   "text": "Every time I backed out of speaking up, I lay awake that night regretting it."
+  },
+  {
+   "part": 3,
+   "para": 1,
+   "lang": "en",
+   "start": 132.28,
+   "text": "After enough nights like that, I told myself: I can't keep living with this regret."
+  },
+  {
+   "part": 3,
+   "para": 1,
+   "lang": "en",
+   "start": 139.19,
+   "text": "That was the push, step by step."
+  },
+  {
+   "part": 3,
+   "para": 2,
+   "lang": "en",
+   "start": 142.47,
+   "text": "And here's the strange part."
+  },
+  {
+   "part": 3,
+   "para": 2,
+   "lang": "en",
+   "start": 144.6,
+   "text": "When kids are little, we worry they won't join the group."
+  },
+  {
+   "part": 3,
+   "para": 2,
+   "lang": "en",
+   "start": 148.81,
+   "text": "When they're teenagers, we worry they can't say no to the group."
+  },
+  {
+   "part": 3,
+   "para": 2,
+   "lang": "en",
+   "start": 152.92,
+   "text": "The pause we rush to fix early is the same pause we hope they keep later."
+  },
+  {
+   "part": 4,
+   "para": 0,
+   "lang": "en",
+   "start": 159.18,
+   "text": "So the choice isn't force the hello, or let them hide forever."
+  },
+  {
+   "part": 4,
+   "para": 0,
+   "lang": "en",
+   "start": 164.71,
+   "text": "There's a middle."
+  },
+  {
+   "part": 4,
+   "para": 0,
+   "lang": "en",
+   "start": 166.06,
+   "text": "Stay. Observe."
+  },
+  {
+   "part": 4,
+   "para": 0,
+   "lang": "en",
+   "start": 168.45,
+   "text": "Then one small step."
+  },
+  {
+   "part": 4,
+   "para": 1,
+   "lang": "en",
+   "start": 170.58,
+   "text": "My rule is simple: I translate, I don't label."
+  },
+  {
+   "part": 4,
+   "para": 1,
+   "lang": "en",
+   "start": 175.42,
+   "text": "See what they feel."
+  },
+  {
+   "part": 4,
+   "para": 1,
+   "lang": "en",
+   "start": 177.2,
+   "text": "Trust they'll join when they're ready."
+  },
+  {
+   "part": 4,
+   "para": 2,
+   "lang": "en",
+   "start": 179.78,
+   "text": "This is why Mandarin in our home is not just vocabulary practice."
+  },
+  {
+   "part": 4,
+   "para": 2,
+   "lang": "en",
+   "start": 184.61,
+   "text": "It's the language I use to put my child's feelings into words."
+  },
+  {
+   "part": 4,
+   "para": 2,
+   "lang": "en",
+   "start": 189.13,
+   "text": "A label tells a child who they are."
+  },
+  {
+   "part": 4,
+   "para": 2,
+   "lang": "en",
+   "start": 192.59,
+   "text": "A translation tells them what they feel, and that a feeling can move."
+  },
+  {
+   "part": 5,
+   "para": 0,
+   "lang": "en",
+   "start": 198.07,
+   "text": "When my child hides behind me in a new place, I don't apologize to the other adult anymore."
+  },
+  {
+   "part": 5,
+   "para": 0,
+   "lang": "en",
+   "start": 205.48,
+   "text": "I say this, in Chinese:"
+  },
+  {
+   "part": 5,
+   "para": 1,
+   "lang": "zh",
+   "start": 208.31,
+   "text": "“孩子需要一点时间适应一下，等舒服一点了就会打招呼。”"
+  },
+  {
+   "part": 5,
+   "para": 2,
+   "lang": "en",
+   "start": 215.29,
+   "text": "Then I crouch down to my child:"
+  },
+  {
+   "part": 5,
+   "para": 3,
+   "lang": "zh",
+   "start": 218.0,
+   "text": "“这里有点陌生，你正在观察对不对？妈妈陪着你，等你准备好了再打招呼。”"
+  },
+  {
+   "part": 5,
+   "para": 4,
+   "lang": "en",
+   "start": 227.08,
+   "text": "After a little while, when they look more relaxed, I offer one small step:"
+  },
+  {
+   "part": 5,
+   "para": 5,
+   "lang": "zh",
+   "start": 233.38,
+   "text": "“现在想跟阿姨挥挥手吗？”"
+  },
+  {
+   "part": 5,
+   "para": 6,
+   "lang": "en",
+   "start": 236.62,
+   "text": "A wave counts."
+  },
+  {
+   "part": 5,
+   "para": 6,
+   "lang": "en",
+   "start": 238.23,
+   "text": "I respect their pace, but I don't help them avoid people completely."
+  },
+  {
+   "part": 6,
+   "para": 0,
+   "lang": "en",
+   "start": 243.38,
+   "text": "And at home, I protect the practice."
+  },
+  {
+   "part": 6,
+   "para": 0,
+   "lang": "en",
+   "start": 247.21,
+   "text": "When they tell me something, even if the story takes a long time, even if they stop to find exactly the right word, I listen all the way through."
+  },
+  {
+   "part": 6,
+   "para": 0,
+   "lang": "en",
+   "start": 258.5,
+   "text": "I don't interrupt."
+  },
+  {
+   "part": 6,
+   "para": 0,
+   "lang": "en",
+   "start": 259.98,
+   "text": "I don't judge."
+  },
+  {
+   "part": 6,
+   "para": 0,
+   "lang": "en",
+   "start": 261.59,
+   "text": "That's where speaking starts to feel safe."
+  },
+  {
+   "part": 6,
+   "para": 1,
+   "lang": "en",
+   "start": 264.78,
+   "text": "This won't turn a quiet child into a loud child."
+  },
+  {
+   "part": 6,
+   "para": 1,
+   "lang": "en",
+   "start": 268.33,
+   "text": "Next time, they may still hide behind your leg."
+  },
+  {
+   "part": 6,
+   "para": 1,
+   "lang": "en",
+   "start": 272.72,
+   "text": "That's okay."
+  },
+  {
+   "part": 6,
+   "para": 1,
+   "lang": "en",
+   "start": 274.16,
+   "text": "We aren't removing labels to change who they are."
+  },
+  {
+   "part": 6,
+   "para": 1,
+   "lang": "en",
+   "start": 277.63,
+   "text": "We're removing them so they don't lose the practice, and don't have to take the long way around like I did."
+  },
+  {
+   "part": 6,
+   "para": 2,
+   "lang": "en",
+   "start": 284.96,
+   "text": "One careless word won't decide a child's life."
+  },
+  {
+   "part": 6,
+   "para": 2,
+   "lang": "en",
+   "start": 288.9,
+   "text": "But the everyday language they hear becomes the background music in their head."
+  },
+  {
+   "part": 6,
+   "para": 2,
+   "lang": "en",
+   "start": 294.34,
+   "text": "A heritage language passes down more than words."
+  },
+  {
+   "part": 6,
+   "para": 2,
+   "lang": "en",
+   "start": 298.4,
+   "text": "It passes down the patterns inside those words."
+  },
+  {
+   "part": 6,
+   "para": 2,
+   "lang": "en",
+   "start": 302.25,
+   "text": "This is Episode 1 of my Shaping the Subconscious series."
+  },
+  {
+   "part": 6,
+   "para": 2,
+   "lang": "en",
+   "start": 306.9,
+   "text": "I examine the old patterns in myself first, keep what is best, and pass that on to my kids."
+  },
+  {
+   "part": 6,
+   "para": 3,
+   "lang": "en",
+   "start": 314.46,
+   "text": "So next time, try one swap."
+  },
+  {
+   "part": 6,
+   "para": 3,
+   "lang": "en",
+   "start": 317.65,
+   "text": "Instead of \"Sorry, they're shy,\" translate what you see: they're still observing, and they'll join when they're ready."
+  },
+  {
+   "part": 6,
+   "para": 4,
+   "lang": "en",
+   "start": 325.65,
+   "text": "Then come back and tell me what happened."
+  },
+  {
+   "part": 6,
+   "para": 5,
+   "lang": "en",
+   "start": 328.89,
+   "text": "And stay with me for Episode 2."
+  },
+  {
+   "part": 6,
+   "para": 5,
+   "lang": "en",
+   "start": 331.71,
+   "text": "Next time, we go to the dinner table, and look at one small sentence many of us grew up hearing: \"Just two more bites.\""
+  },
+  {
+   "part": 6,
+   "para": 5,
+   "lang": "en",
+   "start": 341.23,
+   "text": "It sounds harmless."
+  },
+  {
+   "part": 6,
+   "para": 5,
+   "lang": "en",
+   "start": 343.05,
+   "text": "But it can follow us all the way to the adult table."
+  },
+  {
+   "part": 6,
+   "para": 5,
+   "lang": "en",
+   "start": 346.74,
+   "text": "See you there."
+  }
+ ]
+}

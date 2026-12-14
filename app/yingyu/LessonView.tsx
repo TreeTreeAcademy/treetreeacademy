@@ -5,6 +5,7 @@ import { isAdmin } from "@/lib/reader/users";
 import { blobConfigured } from "@/lib/reader/blob";
 import { readAnalysis, readManifest } from "@/lib/yingyu/crypto";
 import { YY_LESSONS } from "@/lib/yingyu/lessons";
+import { YY_MATERIALS } from "@/lib/yingyu/materials";
 import Coach from "./Coach";
 import Recorder from "./Recorder";
 
@@ -23,6 +24,15 @@ export default async function LessonView({ lessonId, path }: { lessonId?: string
     <div className="yy-page">
       <p className="xy-eyebrow">会员独享 🔒 · 口语助教</p>
       <h1 className="xy-title">口语助教<small>朗读诊断：逐句标注 · 单词示范 · 停顿建议 · 跟读反馈</small></h1>
+      <section className="yy-mats">
+        <h2 className="yy-mats__h">跟读素材<small>整篇脚本 · 0.7 倍速 · 逐句高亮 · 点句跳播</small></h2>
+        {YY_MATERIALS.map((m) => (
+          <a key={m.id} className="yy-mat" href={`/yingyu/shadow/${m.id}`}>
+            <b>{m.title}</b>
+            <span>{m.titleZh} · {m.series} · {m.sentences.length} 句 · {Math.round(m.total / 60)} 分钟</span>
+          </a>
+        ))}
+      </section>
       {mine.length > 1 && (
         <nav className="yy-lessons">
           {[...mine].reverse().map((l) => (
