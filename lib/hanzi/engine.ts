@@ -194,8 +194,10 @@ export function star(st: HzState, d: string): boolean {
   return newOk && revOk;
 }
 export function weekStars(st: HzState, date: string) {
-  const days = weekDays(date).map((d) => ({ d, star: star(st, d), planned: !!st.days[d]?.n?.length || learnedOn(st, d).length > 0 }));
-  return { days, sticker: days.every((x) => x.star) };
+  // Star strip shows the whole week Mon-Sun: any day (weekends too) earns a star when new chars were learned and review was done.
+  const all = [0, 1, 2, 3, 4, 5, 6].map((i) => addDays(monday(date), i));
+  const days = all.map((d) => ({ d, star: star(st, d), planned: !!st.days[d]?.n?.length || learnedOn(st, d).length > 0 }));
+  return { days, sticker: weekDays(date).every((d) => star(st, d)) };
 }
 export function stickersEarned(st: HzState): number {
   const mons = new Set(Object.keys(st.days).filter(isWeekday).map(monday));

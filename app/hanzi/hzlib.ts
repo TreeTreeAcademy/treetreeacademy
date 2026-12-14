@@ -31,9 +31,9 @@ async function load(k: string): Promise<string | null> {
   const i = clipIdx[k];
   if (i === undefined) return null;
   if (!pending.has(k)) pending.set(k, fetch(`/api/hanzi/a/${i}`).then(async (r) => {
-    if (!r.ok) return null;
+    if (!r.ok) { pending.delete(k); return null; }   // don't cache failures: the next tap retries
     const u = URL.createObjectURL(await r.blob()); urls.set(k, u); return u;
-  }).catch(() => null));
+  }).catch(() => { pending.delete(k); return null; }));
   return pending.get(k)!;
 }
 export function preload(keys: string[]) {
@@ -44,13 +44,18 @@ export function preload(keys: string[]) {
   return n;
 }
 let player: HTMLAudioElement | null = null;
-export async function play(k: string) {
-  const u = await load(k);
-  if (!u) return false;
+function start(u: string): Promise<boolean> {
   if (!player) player = new Audio();
   player.pause(); player.src = u; player.currentTime = 0;
-  try { await player.play(); } catch { return false; }
-  return true;
+  return player.play().then(() => true, () => false);
+}
+export async function play(k: string) {
+  // Already loaded: call play() synchronously inside the tap, so iPad Safari treats it as a user gesture.
+  const hit = urls.get(k);
+  if (hit) return start(hit);
+  const u = await load(k);
+  if (!u) return false;
+  return start(u);
 }
 export const charKey = (c: string) => `c:${c}`;
 export const wordKey = (w: string) => `w:${w}`;
