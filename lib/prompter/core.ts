@@ -248,7 +248,7 @@ export class Matcher {
     const all = tokenize(recent);
     // 取末尾窗口：最多 14 个中文字 / 10 个英文词
     const cjkN = all.filter((t) => t.cjk).length;
-    const win = all.slice(-(cjkN >= all.length / 2 ? 14 : 10));
+    const win = all.slice(-(cjkN >= all.length / 2 ? 14 : 7));
     const units = win.reduce((a, t) => a + (t.cjk && CJK_STOP.has(t.ch) ? 0.5 : 1), 0);
     if (win.length < 2 || units < 1.5) return { ...stay };
     type C = { i: number; raw: number; adj: number };
@@ -290,4 +290,86 @@ export class Matcher {
     this.cur = top.i;
     return { index: top.i, score: top.raw, moved: true, best: top.i };
   }
+}
+
+// ---------------- 中英混合 ----------------
+export type Lang = "zh-CN" | "en-US";
+
+/** 句子语言：有一定量汉字（≥2 个，或汉字数不少于英文单词数）算中文，否则英文 */
+export function sentenceLang(text: string): Lang {
+  const cjk = (text.match(/[\u3400-\u9fff]/g) || []).length;
+  const words = (text.match(/[A-Za-z]+/g) || []).length;
+  if (cjk === 0) return "en-US";
+  return cjk >= 2 || cjk >= words ? "zh-CN" : "en-US";
+}
+
+/** 当前句是否「快说完了」：最近听到的内容对得上这一句的结尾部分 */
+export function tailDone(sentence: string, recent: string): boolean {
+  const st = tokenize(sentence);
+  if (!st.length) return false;
+  const tail = st.slice(-Math.min(st.length, st.filter((t) => t.cjk).length >= st.length / 2 ? 5 : 3));
+  const rec = tokenize(recent);
+  if (!rec.length) return false;
+  const win = rec.slice(-Math.max(tail.length + 4, 8));
+  return Math.max(alignScore(tail, win), bagScore(tail, win) * 0.9) >= 0.7;
+}
+
+export type AutoState = {
+  lang: Lang;            // 当前识别语言
+  langSince: number;     // 当前语言开始时间
+  lastSwitch: number;    // 上次切换时间
+  probe: null | { back: Lang; until: number }; // 正在试另一种语言
+  lastResult: number;    // 最近一次收到识别文字
+  lastProgress: number;  // 最近一次匹配前进/得分提高
+  bestScore: number;
+  heardAny: boolean;
+};
+
+export function newAutoState(lang: Lang, now: number): AutoState {
+  return { lang, langSince: now, lastSwitch: 0, probe: null, lastResult: now, lastProgress: now, bestScore: 0, heardAny: false };
+}
+
+export type AutoInput = {
+  now: number;
+  curLang: Lang;          // 当前句的语言
+  nextLang: Lang | null;  // 下一句的语言
+  curDone: boolean;       // 当前句快说完
+  moved: boolean;         // 这次有没有跳句（手动跳也算）
+  gotText: boolean;       // 这次有没有收到识别文字
+  score: number;
+};
+
+/**
+ * 自动语言决策。返回要切换到的语言，或 null。
+ * 规则：跳到另一种语言的句子 → 立刻跟过去；当前句快说完且下一句是另一种语言 → 提前切；
+ * 5.5 秒没有进展（有文字但对不上，或一直没文字）→ 试另一种语言 4.5 秒，对上了就留下，否则切回。
+ * 两次切换至少间隔 1.5 秒。
+ */
+export function autoDecide(s: AutoState, e: AutoInput): Lang | null {
+  const other = (l: Lang): Lang => (l === "zh-CN" ? "en-US" : "zh-CN");
+  if (e.gotText) { s.lastResult = e.now; s.heardAny = true; }
+  if (e.moved || e.score > s.bestScore + 0.08 || (e.gotText && e.score >= 0.5)) { s.lastProgress = e.now; s.bestScore = Math.max(s.bestScore, e.score); }
+  if (e.moved) s.bestScore = e.score;
+  const canSwitch = e.now - s.lastSwitch >= 1500;
+  const go = (l: Lang) => { s.lang = l; s.langSince = e.now; s.lastSwitch = e.now; s.lastProgress = e.now; s.lastResult = e.now; s.bestScore = 0; return l; };
+
+  // 试另一种语言期间
+  if (s.probe) {
+    if (e.moved || (e.gotText && e.score >= 0.5 && s.lang === e.curLang)) { s.probe = null; return null; } // 对上了，留下
+    if (e.now >= s.probe.until) { const back = s.probe.back; s.probe = null; if (back !== s.lang && canSwitch) return go(back); }
+    return null;
+  }
+  // 跳到了另一种语言的句子
+  if (s.lang !== e.curLang && e.moved && canSwitch) return go(e.curLang);
+  // 当前句快说完，下一句是另一种语言：提前切
+  if (e.curDone && e.nextLang && e.nextLang !== s.lang && s.lang === e.curLang && canSwitch) return go(e.nextLang);
+  // 兜底：一段时间没进展
+  const stalled = e.now - s.lastProgress >= 5500 && e.now - s.langSince >= 5500;
+  if (stalled && canSwitch && s.lang === e.curLang) {
+    const target = e.nextLang && e.nextLang !== s.lang ? e.nextLang : other(s.lang);
+    s.probe = { back: s.lang, until: e.now + 4500 };
+    return go(target);
+  }
+  if (stalled && canSwitch && s.lang !== e.curLang) return go(e.curLang);
+  return null;
 }

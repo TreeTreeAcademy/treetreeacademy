@@ -43,3 +43,4 @@
 @media(max-width:480px){.ttp-bar{gap:4px;padding:6px}.ttp-bar button{padding:0 8px;min-width:40px}.ttp-edit{padding:12px}.ttp-edit textarea{font-size:17px}}
 .ttp-heard.bad{color:#ffb4b4}
 .ttp-diag{position:relative;z-index:2;font-size:11px;color:#8a8a8a;padding:2px 12px 3px;background:#0b0b0b;border-bottom:1px solid #1c1c1c;line-height:1.4;word-break:break-all}
+.ttp-root button.ttp-lang{min-width:44px;padding:0 8px;font-weight:600;white-space:nowrap}
