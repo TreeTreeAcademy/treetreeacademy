@@ -44,3 +44,8 @@
 .ttp-heard.bad{color:#ffb4b4}
 .ttp-diag{position:relative;z-index:2;font-size:11px;color:#8a8a8a;padding:2px 12px 3px;background:#0b0b0b;border-bottom:1px solid #1c1c1c;line-height:1.4;word-break:break-all}
 .ttp-root button.ttp-lang{min-width:44px;padding:0 8px;font-weight:600;white-space:nowrap}
+.ttp-taps{position:absolute;left:0;right:0;bottom:0;z-index:4;display:flex;justify-content:space-between;align-items:flex-end;padding:0 10px calc(10px + env(safe-area-inset-bottom));pointer-events:none}
+.ttp-root .ttp-taps button{pointer-events:auto;opacity:.82;font-weight:600;border-radius:16px}
+.ttp-root .ttp-tap.prev{min-height:52px;min-width:96px;font-size:16px;background:#1e1e1e}
+.ttp-root .ttp-tap.next{min-height:76px;min-width:150px;font-size:24px;background:#c0794a;border-color:#c0794a;color:#fff}
+.ttp-content{padding-bottom:calc(70vh + 90px)}

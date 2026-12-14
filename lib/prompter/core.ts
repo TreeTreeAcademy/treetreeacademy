@@ -166,13 +166,48 @@ function tokenize(text: string): Tok[] {
   return out;
 }
 
+/** 英文单词相似度：完全相同 1；前缀/拼错一点 0.8；辅音骨架相同 0.6 */
+function enSim(a: string, b: string): number {
+  if (a === b) return 1;
+  const n = Math.min(a.length, b.length);
+  if (n >= 4 && (a.startsWith(b) || b.startsWith(a))) return 0.8;
+  if (n >= 4 && lev(a, b) <= (Math.max(a.length, b.length) >= 7 ? 2 : 1)) return 0.75;
+  const sa = skel(a), sb = skel(b);
+  if (sa.length >= 2 && sa === sb && n >= 3) return 0.6;
+  return 0;
+}
+function lev(a: string, b: string): number {
+  const dp = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    let prev = dp[0]; dp[0] = i;
+    for (let j = 1; j <= b.length; j++) {
+      const t = dp[j];
+      dp[j] = Math.min(dp[j] + 1, dp[j - 1] + 1, prev + (a[i - 1] === b[j - 1] ? 0 : 1));
+      prev = t;
+    }
+  }
+  return dp[b.length];
+}
+function skel(w: string): string {
+  const m: Record<string, string> = { c: "k", q: "k", x: "k", z: "s", g: "k", d: "t", b: "p", v: "f", w: "f" };
+  let out = "";
+  for (let i = 0; i < w.length; i++) {
+    let c = w[i];
+    if ("aeiouy".includes(c) && !(i === 0 && c !== "y")) continue;
+    if (c === "h" && i > 0) continue;
+    c = m[c] || c;
+    if (out[out.length - 1] !== c) out += c;
+  }
+  return out;
+}
+
 function sim(a: Tok, b: Tok): number {
   if (a.cjk && b.cjk) {
     if (a.ch === b.ch) return CJK_STOP.has(a.ch) ? 0.6 : 1;
     if (a.py === b.py) return 0.75;
     return -0.6;
   }
-  if (!a.cjk && !b.cjk) return a.w === b.w ? 1 : -0.5;
+  if (!a.cjk && !b.cjk) { const v = enSim(a.w, b.w); return v > 0 ? v : -0.5; }
   return -0.5;
 }
 
@@ -213,7 +248,7 @@ function bagScore(heard: Tok[], cand: Tok[]): number {
       const c = cand[j];
       let v = 0;
       if (h.cjk && c.cjk) v = h.ch === c.ch ? 1 : h.py === c.py ? 0.75 : 0;
-      else if (!h.cjk && !c.cjk) v = h.w === c.w ? 1 : 0;
+      else if (!h.cjk && !c.cjk) v = enSim(h.w, c.w);
       if (v > bs) { bs = v; bi = j; }
     }
     if (bi >= 0) { used[bi] = true; got += w * bs; }
@@ -232,7 +267,7 @@ export class Matcher {
   constructor(public sentences: string[]) {
     this.toks = sentences.map(tokenize);
   }
-  reset(i: number) { this.cur = Math.max(0, Math.min(i, this.sentences.length - 1)); this.pend = -1; this.pendN = 0; }
+  reset(i: number) { this.cur = Math.max(0, Math.min(i, this.sentences.length - 1)); this.pend = -1; this.pendN = 0; this.enteredAt = ""; this.advancedFrom = -1; }
 
   private cand(i: number, span: number): Tok[] {
     let t = this.toks[i] || [];
@@ -247,8 +282,10 @@ export class Matcher {
     if (!N) return stay;
     const all = tokenize(recent);
     // 取末尾窗口：最多 14 个中文字 / 10 个英文词
-    const cjkN = all.filter((t) => t.cjk).length;
-    const win = all.slice(-(cjkN >= all.length / 2 ? 14 : 7));
+    // 末尾窗口约为最近 2~3 秒：中文最多 11 字，英文最多 6 个词；按末尾内容的语言决定长度
+    const tail = all.slice(-6);
+    const tailCjk = tail.filter((t) => t.cjk).length >= tail.length / 2;
+    const win = all.slice(-(tailCjk ? 11 : 6));
     const units = win.reduce((a, t) => a + (t.cjk && CJK_STOP.has(t.ch) ? 0.5 : 1), 0);
     if (win.length < 2 || units < 1.5) return { ...stay };
     type C = { i: number; raw: number; adj: number };
@@ -277,19 +314,63 @@ export class Matcher {
     this.lastScore = top ? top.raw : 0;
     if (!top || top.adj < 0.42) return { index: this.cur, score: this.lastScore, moved: false, best: top ? top.i : this.cur };
     if (top.i === this.cur) { this.pend = -1; return { index: this.cur, score: top.raw, moved: false, best: top.i }; }
+    // 刚主动前进到下一句时，不要因为上一句的尾巴又跳回去
+    if (this.advancedFrom >= 0 && top.i === this.advancedFrom && this.cur === this.advancedFrom + 1) return { index: this.cur, score: top.raw, moved: false, best: top.i };
     const curC = cands.find((c) => c.i === this.cur);
     if (curC && top.adj < curC.adj + 0.05) return { index: this.cur, score: top.raw, moved: false, best: top.i };
     const d = top.i - this.cur;
-    const easy = d >= 1 && d <= 3 && top.raw >= 0.5;
-    if (!easy) { // 其它移动要连续两次落在同一句附近才动，避免抖动
+    // 往前 1~3 句：分数够就立刻跳（临时结果一到就动）；把握不大时再多确认一次
+    const easy = d >= 1 && d <= 3 && top.raw >= 0.45;
+    if (!easy) {
       if (Math.abs(top.i - this.pend) <= 1) this.pendN++; else { this.pend = top.i; this.pendN = 1; }
-      const need = top.raw >= 0.8 ? 1 : 2;
+      const need = top.raw >= 0.7 ? 1 : 2;
       if (this.pendN < need) return { index: this.cur, score: top.raw, moved: false, best: top.i };
     }
     this.pend = -1; this.pendN = 0;
     this.cur = top.i;
+    this.enteredAt = recent;
     return { index: top.i, score: top.raw, moved: true, best: top.i };
   }
+
+  /**
+   * 当前句已经基本说完、而下一句还没怎么被听到时，主动前进到下一句（提词器显示下一句，等她开口）。
+   * 只在刚进入本句之后听到的内容里判断，避免用上一句的尾巴误判。
+   */
+  maybeAdvance(recent: string): boolean {
+    const N = this.sentences.length;
+    if (this.cur >= N - 1) return false;
+    const fresh = this.freshText(recent);
+    const heard = tokenize(fresh);
+    if (heard.length < 2) return false;
+    const curT = this.toks[this.cur];
+    if (!curT.length) return false;
+    const cover = Math.max(bagScore(curT, heard), alignScore(heard, curT) * 0.0 + bagScore(curT, heard));
+    // 结尾部分也要对上，避免只听到开头就提前跳
+    const tail = curT.slice(-Math.min(curT.length, 3));
+    const tailCov = Math.max(bagScore(tail, heard), alignScore(tail, heard));
+    if (tailCov < 0.6) return false;
+    const isEn = sentenceLang(this.sentences[this.cur]) === "en-US";
+    const need = isEn ? 0.62 : 0.75; // 英文被中文识别转写得差，门槛放低
+    if (cover < need) return false;
+    // 下一句如果已经被听到了，交给正常匹配
+    const nx = this.toks[this.cur + 1];
+    const nextSeen = nx.length ? Math.max(bagScore(heard.slice(-6), nx), alignScore(heard.slice(-6), nx)) : 0;
+    if (nextSeen >= 0.5) return false;
+    this.cur += 1;
+    this.pend = -1; this.pendN = 0;
+    this.enteredAt = recent;
+    this.advancedFrom = this.cur - 1;
+    return true;
+  }
+  private enteredAt = "";
+  private advancedFrom = -1;
+  private freshText(recent: string): string {
+    if (this.enteredAt && recent.startsWith(this.enteredAt)) return recent.slice(this.enteredAt.length);
+    // 识别结果被改写（临时结果修正）时，退回用末尾一段
+    return recent.slice(-40);
+  }
+  /** 进入某句时记录当时的识别文本 */
+  mark(recent: string, advanced = false) { this.enteredAt = recent; this.advancedFrom = advanced ? this.cur - 1 : -1; }
 }
 
 // ---------------- 中英混合 ----------------
