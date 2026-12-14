@@ -1,10 +1,14 @@
 "use client";
 import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { YyMaterial } from "@/lib/yingyu/materials";
+import Teleprompter from "./Teleprompter";
+import { FS_STEPS, stepIdx, readLS, writeLS } from "./prefs";
 
 const fmt = (t: number) => { const s = Math.max(0, Math.floor(t)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; };
+// Font-size steps as multiples of the default (default is already ~1.45x the old size).
+const DEF_FS = 2;
 
-// One continuous 0.7x track (all 6 parts joined). The active sentence is derived from audio.currentTime; tapping a sentence seeks there and keeps playing.
+// One continuous 0.7x track (all parts joined). The active sentence is derived from audio.currentTime; tapping a sentence seeks there and keeps playing.
 export default function ShadowPlayer({ m }: { m: YyMaterial }) {
   const S = m.sentences;
   const au = useRef<HTMLAudioElement | null>(null);
@@ -13,13 +17,22 @@ export default function ShadowPlayer({ m }: { m: YyMaterial }) {
   const activeRef = useRef(0);
   const loopRef = useRef(false);
   const followRef = useRef(true);
+  const tpRef = useRef(false);
   const [active, setActive] = useState(0);
   const [playing, setPlaying] = useState(false);
   const [time, setTime] = useState(0);
   const [loop, setLoop] = useState(false);
   const [follow, setFollow] = useState(true);
   const [err, setErr] = useState("");
-  loopRef.current = loop; followRef.current = follow;
+  const [fs, setFs] = useState(DEF_FS);
+  const [tp, setTp] = useState(false);
+  loopRef.current = loop; followRef.current = follow; tpRef.current = tp;
+
+  useEffect(() => {
+    const v = readLS("tt-yy-shadow-fs"); const n = v == null ? NaN : parseInt(v, 10);
+    if (Number.isFinite(n) && n >= 0 && n < FS_STEPS.length) setFs(n);
+  }, []);
+  const bumpFs = (d: number) => setFs((i) => { const n = stepIdx(i, d); writeLS("tt-yy-shadow-fs", String(n)); return n; });
 
   const idxAt = useCallback((t: number) => {
     let lo = 0, hi = S.length - 1;
@@ -38,7 +51,7 @@ export default function ShadowPlayer({ m }: { m: YyMaterial }) {
     const i = idxAt(t);
     if (i !== activeRef.current) {
       activeRef.current = i; setActive(i);
-      if (followRef.current) els.current[i]?.scrollIntoView({ block: "center", behavior: "smooth" });
+      if (followRef.current && !tpRef.current) els.current[i]?.scrollIntoView({ block: "center", behavior: "smooth" });
     }
     setTime(t);
   }, [S, idxAt, endOf]);
@@ -72,12 +85,19 @@ export default function ShadowPlayer({ m }: { m: YyMaterial }) {
     return out;
   }, [S]);
 
+  // Teleprompter hand-off
+  const openTp = () => { au.current?.pause(); setTp(true); };
+  const closeTp = (t: number) => {
+    setTp(false);
+    const a = au.current; if (a) { if (t >= 0) a.currentTime = t; sync(); }
+  };
+
   const cur = S[active];
   const curPart = m.parts.find((p) => p.part === cur.part)!;
   const key = (e: React.KeyboardEvent, i: number) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); jump(i); } };
 
   return (
-    <div className="yy-shadow">
+    <div className="yy-shadow" style={{ ["--sh-scale" as string]: FS_STEPS[fs] }}>
       <audio
         ref={au} src={m.audio} preload="auto"
         onPlay={() => { setPlaying(true); if (!raf.current) raf.current = requestAnimationFrame(tick); }}
@@ -86,6 +106,13 @@ export default function ShadowPlayer({ m }: { m: YyMaterial }) {
         onSeeked={sync} onTimeUpdate={() => { if (!raf.current) sync(); }}
         onError={() => setErr("音频加载失败，请刷新页面重试。")}
       />
+      <div className="yy-sh-tools">
+        <button type="button" className="yy-sh-tpbtn" onClick={openTp}>📺 提词器模式</button>
+        <span className="yy-sh-fs" role="group" aria-label="字号">
+          <button type="button" onClick={() => bumpFs(-1)} disabled={fs === 0} aria-label="字小一点">A−</button>
+          <button type="button" onClick={() => bumpFs(1)} disabled={fs === FS_STEPS.length - 1} aria-label="字大一点">A+</button>
+        </span>
+      </div>
       <p className="yy-sh-hint">点任意一句，从那一句开始继续往下读 · 当前句会高亮并自动滚动</p>
       <article className="yy-article yy-sh-text">
         {partBlocks.map((pb) => {
@@ -132,6 +159,8 @@ export default function ShadowPlayer({ m }: { m: YyMaterial }) {
         </div>
         {err && <p className="yy-msg" role="alert">{err}</p>}
       </div>
+
+      {tp && <Teleprompter m={m} startTime={au.current?.currentTime ?? 0} onClose={closeTp} />}
     </div>
   );
 }
