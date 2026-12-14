@@ -19,7 +19,7 @@ export default async function ShadowPage({ params }: { params: Promise<{ id: str
   return (
     <div className="yy-page">
       <p className="xy-eyebrow">会员独享 🔒 · 口语助教 · 跟读素材</p>
-      <h1 className="xy-title">{m.title}<small>{m.titleZh} · {m.series} · 0.7 倍速</small></h1>
+      <h1 className="xy-title">{m.title}<small>{m.titleZh} · {m.series} · 正常速度</small></h1>
       <p className="yy-back"><a href="/yingyu">← 返回口语助教</a></p>
       <ShadowPlayer m={m} />
     </div>

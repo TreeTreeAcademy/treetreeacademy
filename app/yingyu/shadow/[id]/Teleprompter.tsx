@@ -280,7 +280,7 @@ export default function Teleprompter({ m, startTime, onClose }: Props) {
 
       {hint && !playing && count == null && (
         <div className="yy-tp-hint" onClick={() => setHint(false)}>
-          {mode === "audio" ? "跟音频：点下面「开始」，文字跟着 0.7 倍速音频走；点某一句可跳到那一句。" : "自己读：点屏幕任意处（或按空格）开始，3-2-1 倒计时后自动滚动；再点一下暂停。"}
+          {mode === "audio" ? "跟音频：点下面「开始」，文字跟着音频走；点某一句可跳到那一句。" : "自己读：点屏幕任意处（或按空格）开始，3-2-1 倒计时后自动滚动；再点一下暂停。"}
         </div>
       )}
 
