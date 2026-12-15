@@ -1,5 +1,4 @@
 import { checkToken, cookieFrom, missingEnv } from "@/lib/plan/server";
-import { COCKPIT_HTML } from "@/lib/plan/cockpitHtml";
 
 export const dynamic = "force-dynamic";
 
@@ -11,7 +10,8 @@ const html = (s: string, status = 200) =>
 export async function GET(req: Request) {
   const miss = missingEnv();
   if (miss.length) return html(page(`<h1>成事搭档 驾驶舱</h1><p>驾驶舱尚未设置完成。</p><small>需要在 Vercel 中设置：${miss.join("、")}</small>`), 503);
-  if (checkToken(cookieFrom(req))) return html(COCKPIT_HTML);
+  // 旧驾驶舱已停用：登录后直接进入自媒体工作台。旧页面保留在 /plan/old。
+  if (checkToken(cookieFrom(req))) return Response.redirect(new URL("/plan/studio", req.url), 307);
   const err = new URL(req.url).searchParams.get("err") ? `<p class="e">密码不对，请再试一次。</p>` : "";
   return html(page(`<h1>成事搭档 驾驶舱</h1>${err}<form method="post" action="/api/plan/login"><input type="password" name="password" placeholder="请输入密码" autocomplete="current-password" required autofocus><button type="submit">进入</button></form><small>登录一次可保持 180 天</small>`));
 }

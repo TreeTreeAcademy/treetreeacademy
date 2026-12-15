@@ -215,7 +215,7 @@ export default function StudioApp() {
         <div className="st-group">
           <div className="st-gname">工具</div>
           <a className="st-nav" href="/plan/prompter"><span>🎤</span>提词器</a>
-          <a className="st-nav" href="/plan"><span>🧭</span>驾驶舱</a>
+          <a className="st-nav" href="/plan/messages"><span>✉️</span>留言</a>
         </div>
         <div className={"st-save s-" + save}>{saveLabel}</div>
       </aside>

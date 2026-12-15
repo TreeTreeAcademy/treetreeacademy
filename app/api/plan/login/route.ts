@@ -8,7 +8,7 @@ export async function POST(req: Request) {
   let pw = "";
   try { pw = String((await req.formData()).get("password") || ""); } catch { /* ignore */ }
   if (!passwordOk(pw)) return back("?err=1");
-  const res = back("");
+  const res = new Response(null, { status: 303, headers: { Location: "/plan/studio" } });
   res.headers.append("Set-Cookie", `${COOKIE}=${makeToken()}; Path=/; Max-Age=${MAX_AGE}; HttpOnly; Secure; SameSite=Lax`);
   return res;
 }
