@@ -428,7 +428,7 @@ export default function PrompterApp() {
       <div className="ttp-root" ref={rootRef}>
         <div className="ttp-edit">
           <div className="row">
-            <h1>🎤 提词器</h1>
+            <h1><a href="/plan/studio" style={{ fontSize: 14, color: "#9a9a9a", textDecoration: "none", marginRight: 10 }}>← 工作台</a>🎤 提词器</h1>
             <div>
               <button onClick={clearAll} disabled={!script}>清空</button>
               <button className="pri" onClick={startPrompt}>开始提词 ▶</button>
