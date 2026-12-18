@@ -15,9 +15,9 @@ export default function XiyuIndex() {
       <div className="card-list">
         {LESSONS.map((l) => (
           <a key={l.slug} href={`/xiyu/${l.slug}`} className="card card-link">
-            <div className="card__eyebrow"><span className="badge">{l.level}</span><span className="badge badge--warm">🎵 {l.kind ?? "儿歌"}</span></div>
+            <div className="card__eyebrow"><span className="badge">{l.level}</span><span className="badge badge--warm">{l.source ? "🎵" : "📖"} {l.kind ?? "儿歌"}</span></div>
             <h2 className="card__title"><span lang="es">{l.title}</span> · {l.titleZh}</h2>
-            <p className="card__themes">{l.lines.length} 句歌词 · {Object.keys(l.words).length} 个单词可点读 · {l.tips.length} 条语法小提示</p>
+            <p className="card__themes">{l.lines.length} {l.source ? "句歌词" : "句"} · {Object.keys(l.words).length} 个单词可点读 · {l.tips.length} 条语法小提示</p>
           </a>
         ))}
       </div>

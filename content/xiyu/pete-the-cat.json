@@ -1,0 +1,948 @@
+{
+  "slug": "pete-the-cat",
+  "title": "Pete el gato 1: Amo mis zapatos sucios",
+  "titleZh": "皮特猫① 我爱我的脏鞋子",
+  "kind": "绘本点读",
+  "level": "入门 · 第 4 课",
+  "about": "经典绘本《皮特猫① 我爱我的脏鞋子》的西班牙语版（Pete el gato 1: Amo mis zapatos sucios）。每个西语句子都用你认可的克隆朗读声音预先录好，点 ▶ 听整句，点任意一个西语单词听发音、看读音和用法，还可以切换慢速跟读。",
+  "lines": [
+    {
+      "es": "Pete el gato caminaba por la calle con sus zapatos blancos nuevos.",
+      "zh": "皮特猫穿着新买的白鞋子，走在大街上。"
+    },
+    {
+      "es": "A Pete le gustaban tanto sus zapatos blancos que cantó esta canción:",
+      "zh": "皮特太喜欢他的白鞋子了，他唱起了这样一首歌："
+    },
+    {
+      "es": "“Amo mis zapatos blancos, amo mis zapatos blancos, amo mis zapatos blancos.”",
+      "zh": "“我爱我的白鞋子，我爱我的白鞋子，我爱我的白鞋子。”"
+    },
+    {
+      "es": "¡Ay, no! Pete pisó un montón grande de… ¡fresas!",
+      "zh": "哎呀，糟糕！皮特踩到了一大堆……草莓！"
+    },
+    {
+      "es": "¿De qué color se pusieron sus zapatos?",
+      "zh": "他的鞋子变成什么颜色了？"
+    },
+    {
+      "es": "Rojo. ¿Lloró Pete? ¡No, no lloró!",
+      "zh": "红色。皮特哭了吗？不，他才不哭哪！"
+    },
+    {
+      "es": "Siguió caminando y cantando su canción. ¡Genial!",
+      "zh": "他继续一边往前走，一边唱他的歌。酷喔！"
+    },
+    {
+      "es": "“Amo mis zapatos rojos, amo mis zapatos rojos, amo mis zapatos rojos.”",
+      "zh": "“我爱我的红鞋子，我爱我的红鞋子，我爱我的红鞋子。”"
+    },
+    {
+      "es": "¡Ay, no! Pete pisó un montón grande de… ¡arándanos!",
+      "zh": "哎呀，糟糕！皮特踩到了一大堆……蓝莓！"
+    },
+    {
+      "es": "¿De qué color se pusieron sus zapatos?",
+      "zh": "他的鞋子变成什么颜色了？"
+    },
+    {
+      "es": "Azul. ¿Lloró Pete? ¡No, no lloró!",
+      "zh": "蓝色。皮特哭了吗？不，他才不哭哪！"
+    },
+    {
+      "es": "Siguió caminando y cantando su canción. ¡Qué bien!",
+      "zh": "他继续一边往前走，一边唱他的歌。帅喔！"
+    },
+    {
+      "es": "“Amo mis zapatos azules, amo mis zapatos azules, amo mis zapatos azules.”",
+      "zh": "“我爱我的蓝鞋子，我爱我的蓝鞋子，我爱我的蓝鞋子。”"
+    },
+    {
+      "es": "¡Ay, no! Pete pisó un montón grande de… ¡lodo!",
+      "zh": "哎呀，糟糕！皮特踩到了一大堆……烂泥！"
+    },
+    {
+      "es": "¿De qué color se pusieron sus zapatos?",
+      "zh": "他的鞋子变成什么颜色了？"
+    },
+    {
+      "es": "Marrón. ¿Lloró Pete? ¡No, no lloró!",
+      "zh": "棕色。皮特哭了吗？不，他才不哭哪！"
+    },
+    {
+      "es": "Siguió caminando y cantando su canción. ¡Estupendo!",
+      "zh": "他继续一边往前走，一边唱他的歌。棒喔！"
+    },
+    {
+      "es": "“Amo mis zapatos marrones, amo mis zapatos marrones, amo mis zapatos marrones.”",
+      "zh": "“我爱我的棕鞋子，我爱我的棕鞋子，我爱我的棕鞋子。”"
+    },
+    {
+      "es": "¡Ay, no! Pete pisó una tina de agua…",
+      "zh": "哎呀，糟糕！皮特踩到了一盆水……"
+    },
+    {
+      "es": "Todo el marrón, todo el azul y todo el rojo se fue con el agua.",
+      "zh": "所有的棕色，所有的蓝色，所有的红色，都被洗掉了。"
+    },
+    {
+      "es": "¿De qué color son sus zapatos ahora?",
+      "zh": "他的鞋子又变成什么颜色了？"
+    },
+    {
+      "es": "Blanco, pero ahora están todos mojados.",
+      "zh": "白色，可现在它们湿漉漉的。"
+    },
+    {
+      "es": "¿Lloró Pete? ¡No, no lloró!",
+      "zh": "皮特哭了吗？不，他才不哭哪！"
+    },
+    {
+      "es": "Siguió caminando y cantando su canción. ¡La, la, la!",
+      "zh": "他继续一边往前走，一边唱他的歌。噜啦啦！"
+    },
+    {
+      "es": "“Amo mis zapatos mojados, amo mis zapatos mojados, amo mis zapatos mojados.”",
+      "zh": "“我爱我的湿鞋子，我爱我的湿鞋子，我爱我的湿鞋子。”"
+    },
+    {
+      "es": "¡Ñic, ñic, ñic!",
+      "zh": "呱唧，呱唧，呱唧。"
+    },
+    {
+      "es": "La historia de Pete nos dice: No importa lo que pises, sigue caminando y sigue cantando tu canción…",
+      "zh": "皮特的故事告诉我们：不管你踩到了什么，继续往前走，继续唱你的歌……"
+    },
+    {
+      "es": "Porque, pase lo que pase, lo importante es estar contento.",
+      "zh": "因为不管怎样，高兴就好。"
+    }
+  ],
+  "words": {
+    "pete": {
+      "ipa": "pete",
+      "say": "皮特（英语名字，按英语读“皮特”，t 不送气）",
+      "zh": "皮特（猫的名字）",
+      "pos": "专有名词 · 人名",
+      "use": "Pete el gato 皮特猫。英语名字，西语里保留原来的拼写。",
+      "cmp": "西语里外来人名常保留原拼写；结尾的 e 在西语里本来要读出来，但这个名字按英语读，不读成“佩特”。"
+    },
+    "el": {
+      "ipa": "el",
+      "say": "埃尔（e 短而清楚，l 舌尖抵上齿龈）",
+      "zh": "这、那（阳性单数的“the”）",
+      "pos": "定冠词 · 阳性 · 单数",
+      "use": "Pete el gato 皮特猫；todo el marrón 所有的棕色。",
+      "cmp": "中文没有冠词；西语名词前常要有冠词，并跟名词的阴阳性、单复数一致：el（阳单）、la（阴单）、los（阳复）、las（阴复）。"
+    },
+    "gato": {
+      "ipa": "ˈɡato",
+      "say": "嘎-托（两个音节一样重在前；t 不送气）",
+      "zh": "猫（公猫）",
+      "pos": "名词 · 阳性 · 单数",
+      "use": "Pete el gato 皮特猫。",
+      "cmp": "中文说“猫”不分公母；西语 gato 是阳性，母猫是 gata。"
+    },
+    "caminaba": {
+      "ipa": "kamiˈnaβa",
+      "say": "卡-米-纳-巴（重音在 na；中间的 b 读得很软，像轻轻擦过的 b/v）",
+      "zh": "（那时）走着、正在走（caminar 的过去未完成时）",
+      "pos": "动词 · 过去未完成时 · 他/她",
+      "use": "caminaba por la calle 当时正走在大街上。",
+      "cmp": "中文靠“正在、那时”表示过去持续的动作；西语把“持续、背景”做进动词词尾 -aba：caminar → caminaba。"
+    },
+    "por": {
+      "ipa": "poɾ",
+      "say": "波尔（r 是舌尖轻弹一下）",
+      "zh": "沿着、经过；为了",
+      "pos": "介词",
+      "use": "por la calle 沿着大街。",
+      "cmp": "西语 por 用途很多，这里表示“沿着某处”：por la calle = 沿着大街。"
+    },
+    "la": {
+      "ipa": "la",
+      "say": "拉",
+      "zh": "这、那（阴性单数的“the”）",
+      "pos": "定冠词 · 阴性 · 单数",
+      "use": "la calle 大街；la historia 故事。",
+      "cmp": "calle、historia 是阴性名词，所以用 la。"
+    },
+    "calle": {
+      "ipa": "ˈkaʎe / ˈkaje",
+      "say": "卡-耶（ll 在多数地区读“耶”）",
+      "zh": "街道、大街",
+      "pos": "名词 · 阴性 · 单数",
+      "use": "por la calle 沿着大街。",
+      "cmp": "以 -e 结尾的名词阴阳性要单独记，calle 是阴性：la calle。"
+    },
+    "con": {
+      "ipa": "kon",
+      "say": "孔（尾音 n）",
+      "zh": "和、带着、穿着",
+      "pos": "介词",
+      "use": "con sus zapatos blancos nuevos 穿着他新买的白鞋子。",
+      "cmp": "中文“穿着”用动词；西语这里用介词 con（带着）表达“穿着”。"
+    },
+    "sus": {
+      "ipa": "sus",
+      "say": "苏斯",
+      "zh": "他的/她的/他们的（复数）",
+      "pos": "物主形容词 · 复数",
+      "use": "sus zapatos 他的鞋子。",
+      "cmp": "中文“他的”不随名词变化；西语物主词要跟名词单复数一致：su zapato 他的一只鞋，sus zapatos 他的鞋子。"
+    },
+    "zapatos": {
+      "ipa": "saˈpatos",
+      "say": "萨-帕-托斯（重音在 pa；z 在拉美读 s）",
+      "zh": "鞋子（复数）",
+      "pos": "名词 · 阳性 · 复数",
+      "use": "zapatos blancos 白鞋子。单数是 zapato。",
+      "cmp": "鞋成双，西语常用复数 zapatos；颜色词放在名词后面，并且跟着变成复数：zapatos blancos。"
+    },
+    "blancos": {
+      "ipa": "ˈblaŋkos",
+      "say": "布兰-科斯（b 和 l 连着读）",
+      "zh": "白色的（阳性复数）",
+      "pos": "形容词 · 阳性 · 复数",
+      "use": "zapatos blancos 白鞋子。",
+      "cmp": "中文“白鞋子”形容词在前且不变；西语形容词放名词后面，并要和名词同性同数：blanco → blancos。"
+    },
+    "nuevos": {
+      "ipa": "ˈnweβos",
+      "say": "努埃-沃斯（ue 连成一个音节；v 读成软 b）",
+      "zh": "新的（阳性复数）",
+      "pos": "形容词 · 阳性 · 复数",
+      "use": "zapatos blancos nuevos 新的白鞋子。",
+      "cmp": "西语可以在名词后连用两个形容词：颜色 + 新旧，两个都要变复数。"
+    },
+    "a": {
+      "ipa": "a",
+      "say": "阿",
+      "zh": "（引出感受的对象）对……来说",
+      "pos": "介词",
+      "use": "A Pete le gustaban… 皮特很喜欢……（直译：对皮特来说……令人喜欢）",
+      "cmp": "西语 gustar 的结构像“某物让某人喜欢”：A Pete le gustaban… = 皮特喜欢……，和中文“皮特喜欢”主语顺序不同。"
+    },
+    "le": {
+      "ipa": "le",
+      "say": "莱",
+      "zh": "（间接宾语）给他/她",
+      "pos": "代词 · 间接宾语",
+      "use": "A Pete le gustaban 皮特喜欢（它们）。",
+      "cmp": "le 在 gustar 句里指“让谁”喜欢，中文里没有对应的小词，要整句理解。"
+    },
+    "gustaban": {
+      "ipa": "ɡusˈtaβan",
+      "say": "古斯-塔-班（重音在 ta；b 读软）",
+      "zh": "（曾）令人喜欢（gustar 的过去未完成时复数）",
+      "pos": "动词 · 过去未完成时 · 复数",
+      "use": "le gustaban tanto sus zapatos 他那么喜欢他的鞋子。",
+      "cmp": "gustar 跟着“被喜欢的东西”变：喜欢的是复数 zapatos，所以用 gustaban；中文动词不变。"
+    },
+    "tanto": {
+      "ipa": "ˈtanto",
+      "say": "坦-托",
+      "zh": "那么、如此",
+      "pos": "副词",
+      "use": "le gustaban tanto … que … 那么喜欢……以至于……",
+      "cmp": "tanto … que … = “那么……以至于……”，和中文“太……了，于是……”对应。"
+    },
+    "que": {
+      "ipa": "ke",
+      "say": "凯",
+      "zh": "（连接）以至于、……的；que 也作“什么”以外的连接词",
+      "pos": "连词 / 关系代词",
+      "use": "tanto … que cantó 那么……以至于唱了起来；lo que 所……的。",
+      "cmp": "que 很常用，读音里 qu 只读 /k/，u 不发音。"
+    },
+    "cantó": {
+      "ipa": "kanˈto",
+      "say": "坎-托（重音在最后的 tó）",
+      "zh": "唱了（cantar 的简单过去时）",
+      "pos": "动词 · 简单过去时 · 他/她",
+      "use": "cantó esta canción 唱了这首歌。",
+      "cmp": "重音符号很重要：canto（我唱）和 cantó（他唱了）只差重音位置。"
+    },
+    "esta": {
+      "ipa": "ˈesta",
+      "say": "埃斯-塔",
+      "zh": "这、这首（阴性）",
+      "pos": "指示形容词 · 阴性 · 单数",
+      "use": "esta canción 这首歌。",
+      "cmp": "西语“这”要跟名词阴阳性一致：este（阳）、esta（阴）。"
+    },
+    "canción": {
+      "ipa": "kanˈsjon",
+      "say": "坎-雄（重音在最后；-ción 结尾）",
+      "zh": "歌、歌曲",
+      "pos": "名词 · 阴性 · 单数",
+      "use": "cantó esta canción 唱了这首歌。",
+      "cmp": "以 -ción 结尾的名词几乎都是阴性，而且重音在最后一个音节，所以写重音符号。"
+    },
+    "amo": {
+      "ipa": "ˈamo",
+      "say": "阿-莫",
+      "zh": "我爱（amar 的第一人称）",
+      "pos": "动词 · 现在时 · 我",
+      "use": "Amo mis zapatos blancos. 我爱我的白鞋子。",
+      "cmp": "西语动词词尾已经说明主语是“我”，所以常常省略 yo。"
+    },
+    "mis": {
+      "ipa": "mis",
+      "say": "米斯",
+      "zh": "我的（复数）",
+      "pos": "物主形容词 · 复数",
+      "use": "mis zapatos 我的鞋子。",
+      "cmp": "同 sus：名词是复数，mi 要变成 mis。"
+    },
+    "ay": {
+      "ipa": "ai",
+      "say": "唉（像中文“哎”）",
+      "zh": "哎呀",
+      "pos": "感叹词",
+      "use": "¡Ay, no! 哎呀，糟糕！",
+      "cmp": "西语感叹句前后都要写感叹号：¡Ay, no!"
+    },
+    "no": {
+      "ipa": "no",
+      "say": "诺",
+      "zh": "不、没有",
+      "pos": "副词",
+      "use": "¡Ay, no! 哎呀，不！/糟糕！ ¡No, no lloró! 不，他没哭！",
+      "cmp": "西语否定把 no 放在动词前面：no lloró = 没哭。"
+    },
+    "pisó": {
+      "ipa": "piˈso",
+      "say": "皮-索（重音在 só）",
+      "zh": "踩了（pisar 的简单过去时）",
+      "pos": "动词 · 简单过去时 · 他/她",
+      "use": "Pete pisó un montón grande de fresas. 皮特踩到了一大堆草莓。",
+      "cmp": "简单过去时表示“发生了的一件事”，相当于中文的“踩到了”。"
+    },
+    "un": {
+      "ipa": "un",
+      "say": "温",
+      "zh": "一个、一（阳性）",
+      "pos": "不定冠词 · 阳性 · 单数",
+      "use": "un montón 一堆。",
+      "cmp": "相当于中文量词前的“一”，但西语里它同时表示“某个”。"
+    },
+    "montón": {
+      "ipa": "monˈton",
+      "say": "蒙-通（重音在后）",
+      "zh": "堆",
+      "pos": "名词 · 阳性 · 单数",
+      "use": "un montón grande de fresas 一大堆草莓。",
+      "cmp": "un montón de + 东西 = 一大堆……，类似中文“一堆”。"
+    },
+    "grande": {
+      "ipa": "ˈɡɾande",
+      "say": "格-兰-德（r 轻弹）",
+      "zh": "大的",
+      "pos": "形容词",
+      "use": "un montón grande 一大堆。",
+      "cmp": "grande 在名词前会缩短成 gran（gran montón），放在名词后保持 grande。"
+    },
+    "de": {
+      "ipa": "de",
+      "say": "德（d 较软）",
+      "zh": "……的；从",
+      "pos": "介词",
+      "use": "un montón de fresas 一堆草莓；una tina de agua 一盆水。",
+      "cmp": "西语 de 连接“容器/数量 + 东西”，相当于中文“一堆草莓”里的连接关系。"
+    },
+    "fresas": {
+      "ipa": "ˈfɾesas",
+      "say": "夫雷-萨斯",
+      "zh": "草莓（复数）",
+      "pos": "名词 · 阴性 · 复数",
+      "use": "¡fresas! 草莓！",
+      "cmp": "西语复数一般加 -s：fresa → fresas。"
+    },
+    "qué": {
+      "ipa": "ke",
+      "say": "凯",
+      "zh": "什么；多么",
+      "pos": "疑问词 / 感叹词",
+      "use": "¿De qué color…? 什么颜色……？ ¡Qué bien! 多好啊！",
+      "cmp": "带重音的 qué 用于疑问或感叹；不带重音的 que 是连接词。"
+    },
+    "color": {
+      "ipa": "koˈloɾ",
+      "say": "科-洛尔（重音在后）",
+      "zh": "颜色",
+      "pos": "名词 · 阳性 · 单数",
+      "use": "¿De qué color…? 什么颜色？",
+      "cmp": "西语问“什么颜色”说 ¿De qué color…?，字面是“属于什么颜色”。"
+    },
+    "se": {
+      "ipa": "se",
+      "say": "塞",
+      "zh": "（反身/变化标记）",
+      "pos": "代词",
+      "use": "se pusieron 变成了。",
+      "cmp": "ponerse 在这里表示“变成（某种状态）”，se 是它的一部分，中文没有对应的小词。"
+    },
+    "pusieron": {
+      "ipa": "puˈsjeɾon",
+      "say": "普-谢-龙（重音在 sie）",
+      "zh": "（它们）变成了（ponerse 的简单过去时）",
+      "pos": "动词 · 简单过去时 · 它们",
+      "use": "¿De qué color se pusieron sus zapatos? 他的鞋子变成了什么颜色？",
+      "cmp": "主语是复数 zapatos，所以动词用 pusieron（复数）。"
+    },
+    "rojo": {
+      "ipa": "ˈroxo",
+      "say": "罗-霍（j 是喉咙里发出的“喝”音）",
+      "zh": "红色；红色的（阳性单数）",
+      "pos": "形容词 / 名词",
+      "use": "Rojo. 红色。",
+      "cmp": "西语 j 不像英语 j，要从喉咙摩擦出声。"
+    },
+    "rojos": {
+      "ipa": "ˈroxos",
+      "say": "罗-霍斯",
+      "zh": "红色的（阳性复数）",
+      "pos": "形容词 · 阳性 · 复数",
+      "use": "zapatos rojos 红鞋子。",
+      "cmp": "形容词跟复数名词一起变复数：rojo → rojos。"
+    },
+    "lloró": {
+      "ipa": "ʎoˈɾo / ʝoˈɾo",
+      "say": "约-罗（ll 读“约”，重音在后）",
+      "zh": "哭了（llorar 的简单过去时）",
+      "pos": "动词 · 简单过去时 · 他/她",
+      "use": "¿Lloró Pete? 皮特哭了吗？",
+      "cmp": "西语疑问句可以把动词放在主语前面，句末语调上升；中文在句尾加“吗”。"
+    },
+    "siguió": {
+      "ipa": "siˈɣjo",
+      "say": "西-吉-奥（重音在最后；g 在这里较软）",
+      "zh": "继续了（seguir 的简单过去时）",
+      "pos": "动词 · 简单过去时 · 他/她",
+      "use": "Siguió caminando 他继续走着。",
+      "cmp": "seguir + 动词-ndo = 继续做某事，相当于中文“继续……”。"
+    },
+    "caminando": {
+      "ipa": "kamiˈnando",
+      "say": "卡-米-南-多",
+      "zh": "走着（caminar 的副动词）",
+      "pos": "动词 · 副动词",
+      "use": "siguió caminando 继续走。",
+      "cmp": "-ndo 相当于英语 -ing，表示动作正在进行。"
+    },
+    "y": {
+      "ipa": "i",
+      "say": "伊",
+      "zh": "和、并且",
+      "pos": "连词",
+      "use": "caminando y cantando 一边走一边唱。",
+      "cmp": "中文用“一边……一边……”；西语用 y 连接两个 -ndo 形式。"
+    },
+    "cantando": {
+      "ipa": "kanˈtando",
+      "say": "坎-坦-多",
+      "zh": "唱着（cantar 的副动词）",
+      "pos": "动词 · 副动词",
+      "use": "siguió … cantando su canción 继续唱他的歌。",
+      "cmp": "动词原形词尾 -ar 换成 -ando 就是副动词。"
+    },
+    "su": {
+      "ipa": "su",
+      "say": "苏",
+      "zh": "他的/她的（单数）",
+      "pos": "物主形容词 · 单数",
+      "use": "su canción 他的歌。",
+      "cmp": "名词 canción 是单数，所以用 su；复数名词用 sus。"
+    },
+    "genial": {
+      "ipa": "xeˈnjal",
+      "say": "赫-尼阿尔（g 在 e 前读喉咙音“赫”）",
+      "zh": "太棒了、酷",
+      "pos": "形容词 / 感叹",
+      "use": "¡Genial! 酷喔！",
+      "cmp": "g 在 a/o/u 前读硬“格”（gato），在 e/i 前读“赫”（genial）。"
+    },
+    "arándanos": {
+      "ipa": "aˈɾandanos",
+      "say": "阿-兰-达-诺斯",
+      "zh": "蓝莓（复数）",
+      "pos": "名词 · 阳性 · 复数",
+      "use": "¡arándanos! 蓝莓！",
+      "cmp": "重音在第一个 a 后面的 rán，按拼写没有重音符号，因为以元音/n/s 结尾的词默认重音在倒数第二个音节。"
+    },
+    "azul": {
+      "ipa": "aˈsul / aˈθul",
+      "say": "阿-苏尔",
+      "zh": "蓝色；蓝色的",
+      "pos": "形容词 / 名词",
+      "use": "Azul. 蓝色。 zapatos azules 蓝鞋子。",
+      "cmp": "azul 单数不分阴阳，复数加 -es：azul → azules。"
+    },
+    "azules": {
+      "ipa": "aˈsules / aˈθules",
+      "say": "阿-苏-莱斯",
+      "zh": "蓝色的（复数）",
+      "pos": "形容词 · 复数",
+      "use": "zapatos azules 蓝鞋子。",
+      "cmp": "以辅音结尾的形容词变复数加 -es。"
+    },
+    "bien": {
+      "ipa": "bjen",
+      "say": "比恩",
+      "zh": "好",
+      "pos": "副词",
+      "use": "¡Qué bien! 帅喔！/真好！",
+      "cmp": "¡Qué + 形容词/副词! 表示感叹：“多么……啊！”。"
+    },
+    "lodo": {
+      "ipa": "ˈlodo",
+      "say": "洛-多",
+      "zh": "泥、烂泥",
+      "pos": "名词 · 阳性 · 单数",
+      "use": "¡lodo! 烂泥！",
+      "cmp": "不可数的“泥”，这里用单数。"
+    },
+    "marrón": {
+      "ipa": "maˈron",
+      "say": "马-龙（重音在后）",
+      "zh": "棕色；棕色的",
+      "pos": "形容词 / 名词",
+      "use": "Marrón. 棕色。",
+      "cmp": "marrón 复数去掉重音符号并加 -es：marrones。"
+    },
+    "marrones": {
+      "ipa": "maˈrones",
+      "say": "马-罗-内斯",
+      "zh": "棕色的（复数）",
+      "pos": "形容词 · 复数",
+      "use": "zapatos marrones 棕鞋子。",
+      "cmp": "带重音符号的 marrón 变复数后重音仍在 ron，但不再需要写重音符号。"
+    },
+    "estupendo": {
+      "ipa": "estuˈpendo",
+      "say": "埃斯-图-彭-多",
+      "zh": "太棒了、好极了",
+      "pos": "形容词 / 感叹",
+      "use": "¡Estupendo! 棒喔！",
+      "cmp": "和 ¡Genial!、¡Qué bien! 一样，都是表示“真棒”的感叹。"
+    },
+    "una": {
+      "ipa": "ˈuna",
+      "say": "乌-纳",
+      "zh": "一个、一（阴性）",
+      "pos": "不定冠词 · 阴性 · 单数",
+      "use": "una tina 一盆。",
+      "cmp": "tina 是阴性，所以用 una。"
+    },
+    "tina": {
+      "ipa": "ˈtina",
+      "say": "蒂-纳",
+      "zh": "盆、浴缸",
+      "pos": "名词 · 阴性 · 单数",
+      "use": "una tina de agua 一盆水。",
+      "cmp": "una tina de + 东西 = 一盆……，相当于中文量词“盆”。"
+    },
+    "agua": {
+      "ipa": "ˈaɣwa",
+      "say": "阿-瓜（g 较软）",
+      "zh": "水",
+      "pos": "名词 · 阴性 · 单数",
+      "use": "una tina de agua 一盆水。",
+      "cmp": "agua 是阴性，但单数前为了发音顺口用 el agua；这里在 de 后面，用 una tina de agua。"
+    },
+    "todo": {
+      "ipa": "ˈtoðo",
+      "say": "托-多（中间 d 很软，接近英语 the 的 th）",
+      "zh": "全部、所有",
+      "pos": "限定词",
+      "use": "todo el marrón 所有的棕色。",
+      "cmp": "todo 要跟后面的名词一致：todo el marrón，复数 todos mojados。"
+    },
+    "fue": {
+      "ipa": "fwe",
+      "say": "夫埃（一个音节）",
+      "zh": "（ser/ir 的简单过去时）这里：消失了、走了",
+      "pos": "动词 · 简单过去时",
+      "use": "se fue con el agua 随着水冲走了。",
+      "cmp": "irse 表示“离开、消失”；se fue con el agua = 跟着水一起没了。"
+    },
+    "son": {
+      "ipa": "son",
+      "say": "松",
+      "zh": "是（ser 的复数现在时）",
+      "pos": "动词 · 现在时 · 它们",
+      "use": "¿De qué color son sus zapatos ahora? 他的鞋子现在是什么颜色？",
+      "cmp": "主语 zapatos 是复数，所以用 son，不用 es。"
+    },
+    "ahora": {
+      "ipa": "aˈoɾa",
+      "say": "阿-奥-拉",
+      "zh": "现在",
+      "pos": "副词",
+      "use": "sus zapatos ahora 他现在的鞋子。",
+      "cmp": "和中文“现在”一样，可放句尾。"
+    },
+    "blanco": {
+      "ipa": "ˈblaŋko",
+      "say": "布兰-科",
+      "zh": "白色；白色的（阳性单数）",
+      "pos": "形容词 / 名词",
+      "use": "Blanco, pero… 白色，可……",
+      "cmp": "单数形式，和复数 blancos 对比记。"
+    },
+    "pero": {
+      "ipa": "ˈpeɾo",
+      "say": "佩-罗",
+      "zh": "但是、可是",
+      "pos": "连词",
+      "use": "Blanco, pero ahora están todos mojados. 白色，可现在全湿了。",
+      "cmp": "和中文“但是”用法相近。"
+    },
+    "están": {
+      "ipa": "esˈtan",
+      "say": "埃斯-坦（重音在后）",
+      "zh": "（处于某种状态）是（estar 的复数）",
+      "pos": "动词 · 现在时 · 它们",
+      "use": "están todos mojados 它们全湿了。",
+      "cmp": "西语有两个“是”：estar 表示暂时状态（湿了），ser 表示性质。中文都用“是/很”。"
+    },
+    "todos": {
+      "ipa": "ˈtoðos",
+      "say": "托-多斯（d 软）",
+      "zh": "全部、都（阳性复数）",
+      "pos": "限定词 / 代词",
+      "use": "están todos mojados 全都湿了。",
+      "cmp": "todos 跟复数名词一致，相当于中文“都”。"
+    },
+    "mojados": {
+      "ipa": "moˈxaðos",
+      "say": "莫-哈-多斯（j 喉咙音；d 软）",
+      "zh": "湿的（阳性复数）",
+      "pos": "形容词 · 阳性 · 复数",
+      "use": "zapatos mojados 湿鞋子。",
+      "cmp": "形容词放在名词后面并变复数：mojado → mojados。"
+    },
+    "ñic": {
+      "ipa": "ɲik",
+      "say": "尼依克（ñ 读“尼”加“依”，像“尼娅”的 ni）",
+      "zh": "呱唧（湿鞋踩水声）",
+      "pos": "拟声词",
+      "use": "¡Ñic, ñic, ñic! 呱唧，呱唧，呱唧。",
+      "cmp": "ñ 是西语特有字母，读音接近“尼”+“呀”的开头。"
+    },
+    "historia": {
+      "ipa": "isˈtoɾja",
+      "say": "伊斯-托-里亚（h 不发音）",
+      "zh": "故事",
+      "pos": "名词 · 阴性 · 单数",
+      "use": "La historia de Pete 皮特的故事。",
+      "cmp": "西语词首 h 永远不发音：historia 读“伊斯托里亚”。"
+    },
+    "nos": {
+      "ipa": "nos",
+      "say": "诺斯",
+      "zh": "我们（宾格）/ 给我们",
+      "pos": "代词",
+      "use": "nos dice 告诉我们。",
+      "cmp": "nos 放在变位动词前面：nos dice = 对我们说。"
+    },
+    "dice": {
+      "ipa": "ˈdise / ˈdiθe",
+      "say": "迪-塞",
+      "zh": "说（decir 的第三人称单数）",
+      "pos": "动词 · 现在时 · 他/她/它",
+      "use": "La historia … nos dice 故事告诉我们。",
+      "cmp": "decir 是不规则动词：yo digo，él dice。"
+    },
+    "importa": {
+      "ipa": "imˈpoɾta",
+      "say": "因-波尔-塔",
+      "zh": "要紧、重要（importar）",
+      "pos": "动词 · 现在时",
+      "use": "No importa lo que pises 不管你踩到什么（字面：你踩到什么都不要紧）。",
+      "cmp": "No importa = 没关系、不要紧。"
+    },
+    "lo": {
+      "ipa": "lo",
+      "say": "洛",
+      "zh": "（中性）所……的",
+      "pos": "冠词 · 中性",
+      "use": "lo que pises 你所踩到的（东西）。",
+      "cmp": "lo que = “所……的东西/事情”，中文用“……的”表达。"
+    },
+    "pises": {
+      "ipa": "ˈpises",
+      "say": "皮-塞斯",
+      "zh": "（你）踩（pisar 的虚拟式）",
+      "pos": "动词 · 虚拟式 · 你",
+      "use": "lo que pises 你踩到的东西。",
+      "cmp": "在“不管……”这类不确定的表达里，西语用虚拟式 pises，而不是陈述式 pisas。"
+    },
+    "sigue": {
+      "ipa": "ˈsiɣe",
+      "say": "西-盖（g 软）",
+      "zh": "继续（seguir 的命令式）",
+      "pos": "动词 · 命令式 · 你",
+      "use": "sigue caminando 继续走。",
+      "cmp": "对“你”下指令用命令式 sigue，后面接 -ndo：sigue caminando = 继续走。"
+    },
+    "tu": {
+      "ipa": "tu",
+      "say": "图",
+      "zh": "你的（单数）",
+      "pos": "物主形容词 · 单数",
+      "use": "tu canción 你的歌。",
+      "cmp": "不带重音的 tu 是“你的”；带重音的 tú 是“你”。"
+    },
+    "porque": {
+      "ipa": "ˈpoɾke",
+      "say": "波尔-凯",
+      "zh": "因为",
+      "pos": "连词",
+      "use": "Porque, pase lo que pase… 因为不管发生什么……",
+      "cmp": "porque（因为）连写；¿por qué?（为什么）分开写并带重音。"
+    },
+    "pase": {
+      "ipa": "ˈpase",
+      "say": "帕-塞",
+      "zh": "（发生）经过（pasar 的虚拟式）",
+      "pos": "动词 · 虚拟式",
+      "use": "pase lo que pase 不管发生什么。",
+      "cmp": "pase lo que pase 是固定说法，前后都用虚拟式 pase，意思是“不管怎样”。"
+    },
+    "importante": {
+      "ipa": "impoɾˈtante",
+      "say": "因-波尔-坦-泰",
+      "zh": "重要的",
+      "pos": "形容词",
+      "use": "lo importante 重要的（事）。",
+      "cmp": "lo + 形容词 = “……的事情”：lo importante = 重要的事。"
+    },
+    "es": {
+      "ipa": "es",
+      "say": "埃斯",
+      "zh": "是（ser 的单数现在时）",
+      "pos": "动词 · 现在时",
+      "use": "lo importante es estar contento 重要的是保持开心。",
+      "cmp": "ser 表示本质、性质。"
+    },
+    "estar": {
+      "ipa": "esˈtaɾ",
+      "say": "埃斯-塔尔",
+      "zh": "处于、保持（状态）",
+      "pos": "动词 · 原形",
+      "use": "estar contento 保持开心。",
+      "cmp": "estar 用于状态和情绪：estar contento = 心情愉快。"
+    },
+    "contento": {
+      "ipa": "konˈtento",
+      "say": "孔-滕-托",
+      "zh": "高兴的、满足的",
+      "pos": "形容词 · 阳性 · 单数",
+      "use": "estar contento 开心。",
+      "cmp": "和 feliz 相近，contento 更偏“满意、心情好”。"
+    },
+    "sucios": {
+      "ipa": "ˈsusjos / ˈsuθjos",
+      "say": "苏-西奥斯",
+      "zh": "脏的（阳性复数）",
+      "pos": "形容词 · 阳性 · 复数",
+      "use": "zapatos sucios 脏鞋子（书名）。",
+      "cmp": "书名 Amo mis zapatos sucios 我爱我的脏鞋子。"
+    }
+  },
+  "vocab": [
+    {
+      "title": "故事里的颜色",
+      "note": "颜色词放在名词后面，并跟着名词变复数",
+      "items": [
+        {
+          "es": "zapatos blancos",
+          "zh": "白鞋子"
+        },
+        {
+          "es": "zapatos rojos",
+          "zh": "红鞋子"
+        },
+        {
+          "es": "zapatos azules",
+          "zh": "蓝鞋子"
+        },
+        {
+          "es": "zapatos marrones",
+          "zh": "棕鞋子"
+        },
+        {
+          "es": "zapatos mojados",
+          "zh": "湿鞋子"
+        },
+        {
+          "es": "zapatos sucios",
+          "zh": "脏鞋子"
+        }
+      ]
+    },
+    {
+      "title": "皮特踩到的东西",
+      "note": "un montón de = 一堆……；una tina de = 一盆……",
+      "items": [
+        {
+          "es": "fresas",
+          "zh": "草莓"
+        },
+        {
+          "es": "arándanos",
+          "zh": "蓝莓"
+        },
+        {
+          "es": "lodo",
+          "zh": "烂泥"
+        },
+        {
+          "es": "un montón grande de",
+          "zh": "一大堆……"
+        },
+        {
+          "es": "una tina de agua",
+          "zh": "一盆水"
+        }
+      ]
+    },
+    {
+      "title": "常用动作",
+      "note": "西语动词词尾会变，注意重音在哪里",
+      "items": [
+        {
+          "es": "caminaba",
+          "zh": "（那时）走着"
+        },
+        {
+          "es": "pisó",
+          "zh": "踩了"
+        },
+        {
+          "es": "se pusieron",
+          "zh": "变成了"
+        },
+        {
+          "es": "siguió caminando",
+          "zh": "继续走"
+        },
+        {
+          "es": "se fue con el agua",
+          "zh": "被水冲走了"
+        },
+        {
+          "es": "sigue caminando",
+          "zh": "继续走（命令式）"
+        }
+      ]
+    },
+    {
+      "title": "感叹与金句",
+      "note": "皮特猫的好心态",
+      "items": [
+        {
+          "es": "¡Ay, no!",
+          "zh": "哎呀，糟糕！"
+        },
+        {
+          "es": "¡Genial!",
+          "zh": "酷喔！"
+        },
+        {
+          "es": "¡Qué bien!",
+          "zh": "帅喔！真好！"
+        },
+        {
+          "es": "¡Estupendo!",
+          "zh": "棒喔！"
+        },
+        {
+          "es": "pase lo que pase",
+          "zh": "不管怎样"
+        },
+        {
+          "es": "estar contento",
+          "zh": "保持开心"
+        }
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "title": "形容词放在名词后面，还要跟着变复数",
+      "body": "西语里颜色、新旧、干湿这类形容词通常放在名词后面：zapatos blancos（白鞋子）、zapatos nuevos（新鞋子）。名词是复数，形容词也要变复数：blanco → blancos，rojo → rojos，marrón → marrones；以辅音结尾的 azul 加 -es → azules。",
+      "cmp": "中文“白鞋子、红鞋子”形容词在前，而且永远不变；西语形容词在后，还要跟名词的阴阳性、单复数保持一致。",
+      "ex": [
+        "zapatos blancos",
+        "zapatos rojos",
+        "zapatos azules",
+        "zapatos marrones",
+        "zapatos mojados"
+      ]
+    },
+    {
+      "title": "两种过去时：caminaba 是“当时正走着”，pisó 是“踩了一下”",
+      "body": "故事开头 Pete el gato caminaba por la calle 用过去未完成时 caminaba，像镜头里“当时正走在路上”的背景画面。后面 Pete pisó un montón… 用简单过去时 pisó，表示发生了一件具体的事“踩到了”。",
+      "cmp": "中文用“正在、那时”和“了”区分；西语直接换动词词尾：-aba 表示持续或背景，-ó 表示完成的一件事。",
+      "ex": [
+        "caminaba",
+        "pisó",
+        "cantó",
+        "lloró"
+      ]
+    },
+    {
+      "title": "感叹句两头都有感叹号：¡Genial! ¡Qué bien! ¡Estupendo!",
+      "body": "西语的感叹句开头写倒感叹号 ¡，结尾写 !：¡Ay, no!、¡Genial!、¡Estupendo!。¡Qué bien! 是“¡Qué + 副词/形容词!”的感叹结构，意思是“多好啊！”。",
+      "cmp": "中文只用一个“！”，西语开头先用 ¡ 提醒读者“这是感叹”，朗读时语气要上扬。",
+      "ex": [
+        "¡Ay, no!",
+        "¡Genial!",
+        "¡Qué bien!",
+        "¡Estupendo!"
+      ]
+    },
+    {
+      "title": "se pusieron：带 se 的动词表示“变成”",
+      "body": "¿De qué color se pusieron sus zapatos? 里的 ponerse 不是“放”，而是“变成（某种状态）”。se 是这个动词的一部分。主语 zapatos 是复数，所以用 pusieron。",
+      "cmp": "中文说“变成什么颜色”；西语用 ponerse + 颜色，se 会随着人称变化：me pongo、se puso、se pusieron。",
+      "ex": [
+        "se pusieron",
+        "se fue con el agua"
+      ]
+    },
+    {
+      "title": "seguir + 动词 -ndo = 继续做某事",
+      "body": "Siguió caminando y cantando su canción 里，siguió 后面接两个 -ndo 形式：caminando（走着）和 cantando（唱着），意思是“继续一边走一边唱”。结尾的建议也一样：sigue caminando y sigue cantando tu canción。",
+      "cmp": "中文“继续走、继续唱”直接连动词；西语在 seguir 后面把动词变成 -ndo（-ar → -ando，-er/-ir → -iendo）。",
+      "ex": [
+        "siguió caminando",
+        "sigue caminando"
+      ]
+    },
+    {
+      "title": "pase lo que pase：固定说法“不管怎样”",
+      "body": "Porque, pase lo que pase, lo importante es estar contento. 里的 pase lo que pase 是固定短语，意思是“不管发生什么、不管怎样”。动词用虚拟式 pase，表示事情还不确定。另外，lo importante 里的 lo + 形容词表示“重要的事情”。",
+      "cmp": "相当于中文“不管怎样”“无论发生什么”；整句记下来就能直接用。",
+      "ex": [
+        "pase lo que pase",
+        "estar contento"
+      ]
+    },
+    {
+      "title": "发音小规律：h 不发音、ll 读“耶”、j 是喉咙音、重音符号",
+      "body": "historia 的 h 不发音；calle、lloró 的 ll 在多数地区读“耶”；rojo、mojados、genial 的 j（以及 e/i 前的 g）从喉咙里摩擦出声。词尾有重音符号时重音在那里：cantó、pisó、canción、montón。",
+      "cmp": "西语拼写和读音基本一一对应，掌握这几条就能把大部分词读对。",
+      "ex": [
+        "historia",
+        "lloró",
+        "rojo",
+        "cantó"
+      ]
+    }
+  ]
+}

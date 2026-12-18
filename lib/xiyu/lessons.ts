@@ -1,13 +1,15 @@
 import pollitos from "@/content/xiyu/los-pollitos-dicen.json";
 import vaca from "@/content/xiyu/la-vaca-lola.json";
 import cachito from "@/content/xiyu/cachito.json";
+import pete from "@/content/xiyu/pete-the-cat.json";
 
 export type XyWord = { ipa: string; say: string; zh: string; pos: string; use: string; cmp: string };
 export type XyLesson = {
   slug: string; title: string; titleZh: string; level: string; about: string;
   /** Badge on the index card; defaults to 儿歌. */
   kind?: string;
-  source: { youtubeId: string; videoTitle: string; channel: string };
+  /** YouTube source for songs. Omitted for picture books read with pre-generated audio. */
+  source?: { youtubeId: string; videoTitle: string; channel: string };
   sungNote?: string;
   lines: { es: string; zh: string; sung?: { start: number; end: number }[] }[];
   words: Record<string, XyWord>;
@@ -16,7 +18,7 @@ export type XyLesson = {
 };
 
 /** Add new songs / lessons here (content/xiyu/<slug>.json + `python scripts/xiyu/gen_audio.py content/xiyu/<slug>.json`). */
-export const LESSONS: XyLesson[] = [pollitos as XyLesson, vaca as XyLesson, cachito as XyLesson];
+export const LESSONS: XyLesson[] = [pollitos as XyLesson, vaca as XyLesson, cachito as XyLesson, pete as XyLesson];
 
 export const getLesson = (slug: string) => LESSONS.find((l) => l.slug === slug);
 

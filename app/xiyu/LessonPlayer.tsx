@@ -118,7 +118,7 @@ export default function LessonPlayer({ lesson }: { lesson: XyLesson }) {
   // We never download or host the recording — only drive the official YouTube player.
   useEffect(() => {
     const wrap = ytHost.current;
-    const id = lesson.source.youtubeId;
+    const id = lesson.source?.youtubeId;
     if (!wrap || !id) return;
     const mount = document.createElement("div");
     wrap.innerHTML = "";
@@ -173,7 +173,7 @@ export default function LessonPlayer({ lesson }: { lesson: XyLesson }) {
       yt.current = null;
       if (wrap) wrap.innerHTML = "";
     };
-  }, [lesson.source.youtubeId]);
+  }, [lesson.source?.youtubeId]);
 
   const stopSung = () => {
     stopWatch();
@@ -228,21 +228,27 @@ export default function LessonPlayer({ lesson }: { lesson: XyLesson }) {
   const info = word ? lesson.words[word] : null;
   const total = new Set(allIds).size;
   const hasSung = lesson.lines.some((l) => l.sung && l.sung.length > 0);
+  const isBook = !lesson.source;
 
   return (
     <div className="xy">
-      <div className="xy-video">
-        <div ref={ytHost} className="xy-video__host" />
-      </div>
-      <p className="xy-src">视频：<a href={`https://www.youtube.com/watch?v=${lesson.source.youtubeId}`} target="_blank" rel="noopener noreferrer">{lesson.source.channel} ↗</a>　{lesson.about}</p>
+      {lesson.source && (
+        <>
+          <div className="xy-video">
+            <div ref={ytHost} className="xy-video__host" />
+          </div>
+          <p className="xy-src">视频：<a href={`https://www.youtube.com/watch?v=${lesson.source.youtubeId}`} target="_blank" rel="noopener noreferrer">{lesson.source.channel} ↗</a>　{lesson.about}</p>
+        </>
+      )}
+      {!lesson.source && <p className="xy-src">{lesson.about}</p>}
       {hasSung && <p className="xy-src">{lesson.sungNote || "点「听原唱」会在上面的视频里跳到这一句，唱完自动停。原唱只在 YouTube 里播放，我们不会另存录音。"}</p>}
 
       <section className="xy-sec">
-        <h2>🎵 歌词 · 中西对照</h2>
-        <p className="xy-howto">点 <b>▶</b> 听这一句的标准读音；点 <b>🎵 听原唱</b> 听视频里这一句是怎么唱的。点任意一个<span className="xy-u">西语单词</span>听这个词、看读音和用法。</p>
+        <h2>{isBook ? "📖 绘本正文 · 中西对照" : "🎵 歌词 · 中西对照"}</h2>
+        <p className="xy-howto">点 <b>▶</b> 听这一句的{isBook ? "朗读" : "标准读音"}；{hasSung && <>点 <b>🎵 听原唱</b> 听视频里这一句是怎么唱的。</>}点任意一个<span className="xy-u">西语单词</span>听这个词、看读音和用法。</p>
         <div className="xy-bar">
           <button type="button" className="xy-chip xy-chip--main" onClick={playAll}>
-            {all ? "■ 停止" : "▶ 整首连读"}
+            {all ? "■ 停止" : isBook ? "▶ 整本连读" : "▶ 整首连读"}
           </button>
           <button type="button" className={`xy-chip${slow ? " is-on" : ""}`} aria-pressed={slow} onClick={() => setSlow(!slow)}>🐢 慢速</button>
           <button type="button" className={`xy-chip${showZh ? " is-on" : ""}`} aria-pressed={showZh} onClick={() => setShowZh(!showZh)}>中文</button>
