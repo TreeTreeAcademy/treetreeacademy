@@ -224,3 +224,26 @@ select.st-in{appearance:auto}
 .st-stage-pick{scrollbar-width:none}
 .st-stage-pick::-webkit-scrollbar{display:none}
 @media (min-width:900px) and (max-width:1439px){ .st-sc-act .st-lbl{display:none} }
+
+/* 中文 / 英文脚本 */
+.st-lang{display:inline-flex;align-items:center;font-size:10.5px;font-weight:800;border-radius:6px;padding:0 5px;line-height:17px;background:#e8f0fe;color:#1a56b0;border:1px solid #bcd2f5;white-space:nowrap;vertical-align:1px}
+.st-pp{display:flex;gap:3px;flex:1;min-width:0}
+.st-pp .st-mini{flex:1;min-width:0;padding:0 3px !important;font-size:12px;font-weight:700}
+.st-sc-act>.st-mini{flex:1}
+.st-row .st-pp{flex:none}
+.st-row .st-pp .st-mini{background:#028a41 !important;color:#fff !important;border-color:#028a41 !important;padding:0 8px !important}
+.st-langtabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#eef5e2;border-radius:12px;padding:4px}
+.st-langtabs button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:46px;border-radius:9px !important;font-weight:700;font-size:14px;text-align:center;color:#4a6b52;min-width:0;padding:4px 6px !important}
+.st-langtabs button small{font-size:11.5px;font-weight:500;opacity:.85;white-space:nowrap}
+.st-langtabs button.on{background:#fff !important;color:#01702f;box-shadow:0 1px 4px rgba(0,122,64,.18)}
+.st-langtabs button[aria-selected=true]:nth-child(2){color:#1a56b0}
+.st-en-ta{background:#f7faff !important;border-color:#c9daf5 !important}
+.st-btn.pri.en{background:#1a56b0 !important;border-color:#1a56b0 !important}
+.st-btn.pri:disabled{opacity:.45}
+@media (max-width:520px){
+  .st-modal-f .st-btn{padding:0 12px !important}
+}
+/* 同时有中文和英文脚本时，卡片上的 🎤中 / 🎤EN 单独占一行，7 列窄卡片也不会挤在一起 */
+.st-sc-act:has(> .st-pp){flex-wrap:wrap;justify-content:space-between}
+.st-sc-act > .st-pp{flex:0 0 100%;order:3}
+.st-sc-act > .st-pp .st-mini{min-height:30px}

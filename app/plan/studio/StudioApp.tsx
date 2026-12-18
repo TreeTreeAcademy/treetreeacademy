@@ -32,6 +32,10 @@ const thisMonth = () => today().slice(0, 7);
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const chars = (s: string) => s.replace(/\s/g, "").length;
 const mins = (s: string) => { const c = chars(s); return c ? Math.max(0.5, Math.round((c / 220) * 2) / 2) : 0; };
+const words = (s: string) => (s.trim().match(/[A-Za-z0-9][A-Za-z0-9'’\-]*/g) || []).length;
+const minsEn = (s: string) => { const w = words(s); return w ? Math.max(0.5, Math.round((w / 140) * 2) / 2) : 0; };
+const hasZh = (s: Script) => !!s.body.trim();
+const hasEn = (s: Script) => !!(s.bodyEn || "").trim();
 const numOrNull = (v: string) => { const t = v.replace(/[,，\s$]/g, ""); if (!t) return null; const n = Number(t); return isFinite(n) ? n : null; };
 const urls = (s: string) => Array.from(new Set(s.match(/https?:\/\/[^\s，。、）)]+/g) || []));
 const short = (u: string) => u.replace(/^https?:\/\/(www\.)?/, "").slice(0, 40);
@@ -52,12 +56,14 @@ async function api(method: "GET" | "PUT", body?: unknown): Promise<{ status: num
   return { status: last };
 }
 
-export function openInPrompter(text: string) {
+// lang: 中文脚本 -> 提词器语言「中」(zh-CN)；英文脚本 -> 「EN」(en-US)。其他提词器设置保持不变。
+export function openInPrompter(text: string, lang: "zh" | "en" = "zh") {
   try {
     const raw = localStorage.getItem(PROMPTER_KEY);
     const o = raw ? JSON.parse(raw) : {};
     if (typeof o.script === "string" && o.script.trim() && o.script !== text && !confirm("提词器里现在有另一份文案，会被这份脚本替换。继续吗？")) return;
-    localStorage.setItem(PROMPTER_KEY, JSON.stringify({ ...o, script: text, cur: 0 }));
+    const st = { ...(o.st && typeof o.st === "object" ? o.st : {}), lang: lang === "en" ? "en-US" : "zh-CN" };
+    localStorage.setItem(PROMPTER_KEY, JSON.stringify({ ...o, script: text, st, cur: 0 }));
   } catch { /* ignore */ }
   location.href = "/plan/prompter";
 }
@@ -279,6 +285,23 @@ function Auto({ value, onChange, placeholder, min = 3, className }: { value: str
   return <textarea ref={ref} className={"st-ta " + (className || "")} rows={min} value={value} placeholder={placeholder} onChange={(e) => onChange(e.target.value)} />;
 }
 
+function LangBadge({ s }: { s: Script }) {
+  const z = hasZh(s), e = hasEn(s);
+  if (!e) return null; // 只有中文时和以前一样，不加标记
+  return <span className="st-lang">{z ? "中+EN" : "EN"}</span>;
+}
+function PromptBtns({ s, cls = "" }: { s: Script; cls?: string }) {
+  const z = hasZh(s), e = hasEn(s);
+  if (z && e) return (
+    <span className={"st-pp " + cls}>
+      <button className="st-mini" onClick={() => openInPrompter(s.body, "zh")} title="用提词器打开中文脚本" aria-label="用提词器打开中文脚本">🎤中</button>
+      <button className="st-mini" onClick={() => openInPrompter(s.bodyEn || "", "en")} title="Open English script in teleprompter" aria-label="用提词器打开英文脚本">🎤EN</button>
+    </span>
+  );
+  if (e) return <button className={"st-mini " + cls} onClick={() => openInPrompter(s.bodyEn || "", "en")} title="Open English script in teleprompter" aria-label="用提词器打开英文脚本"><span className="st-mic">🎤</span><span className="st-lbl"> 提词</span> EN</button>;
+  return <button className={"st-mini " + cls} disabled={!z} onClick={() => openInPrompter(s.body, "zh")} title="用提词器打开" aria-label="用提词器打开"><span className="st-mic">🎤</span><span className="st-lbl"> 提词</span></button>;
+}
+
 // ---------- 今天 ----------
 function Today({ c }: { c: Ctx }) {
   const { data, scripts, pubs, notes, products } = c;
@@ -319,8 +342,8 @@ function Today({ c }: { c: Ctx }) {
           <div className="st-ch"><h2>🎬 随时可拍角</h2><small>待拍 {ready.length}</small></div>
           {ready.length ? ready.slice(0, 5).map((s) => (
             <div key={s.id} className="st-row">
-              <button className="st-row-t" onClick={() => c.setEditScript(s.id)}>{s.ep && <b>{s.ep} </b>}{s.title || "（未命名）"}</button>
-              <button className="st-mini pri" onClick={() => openInPrompter(s.body)} disabled={!s.body.trim()}>🎤 提词</button>
+              <button className="st-row-t" onClick={() => c.setEditScript(s.id)}>{s.ep && <b>{s.ep} </b>}{s.title || "（未命名）"} <LangBadge s={s} /></button>
+              <PromptBtns s={s} cls="pri" />
             </div>
           )) : <p className="st-muted">还没有「待拍」的脚本。写好的稿子放进「待拍」，状态好的时候打开就能拍。</p>}
         </section>
@@ -361,15 +384,15 @@ function ScriptCard({ c, s }: { c: Ctx; s: Script }) {
   return (
     <div className="st-sc">
       <button className="st-sc-main" onClick={() => c.setEditScript(s.id)}>
-        <div className="st-sc-tags">{s.ep && <span className="st-ep">{s.ep}</span>}<Pill t={s.pillar} c={PILLAR_COLOR[s.pillar]} /></div>
+        <div className="st-sc-tags">{s.ep && <span className="st-ep">{s.ep}</span>}<Pill t={s.pillar} c={PILLAR_COLOR[s.pillar]} /><LangBadge s={s} /></div>
         <b>{s.title || "（未命名）"}</b>
-        {s.body && <p>{s.body.slice(0, 70)}</p>}
+        {s.body ? <p>{s.body.slice(0, 70)}</p> : hasEn(s) ? <p>{(s.bodyEn || "").slice(0, 90)}</p> : null}
         {rs ? <p className="st-sc-rs">🔎 {rs.split("\n").find((x) => x.trim()) || rs}</p> : s.stage === "调研话题" ? <p className="st-sc-rs empty">🔎 还没写调研笔记</p> : null}
-        <small>{chars(s.body)} 字{s.body ? " · 约 " + mins(s.body) + " 分钟" : ""}</small>
+        <small>{hasZh(s) || !hasEn(s) ? "中 " + chars(s.body) + " 字" + (s.body ? " · 约 " + mins(s.body) + " 分钟" : "") : ""}{hasEn(s) ? (hasZh(s) ? " · " : "") + "EN " + words(s.bodyEn || "") + " 词 · 约 " + minsEn(s.bodyEn || "") + " 分钟" : ""}</small>
       </button>
       <div className="st-sc-act">
         <button className="st-mini" disabled={i <= 0} onClick={() => move(-1)} aria-label="上一阶段">◀</button>
-        <button className="st-mini" disabled={!s.body.trim()} onClick={() => openInPrompter(s.body)} title="用提词器打开" aria-label="用提词器打开"><span className="st-mic">🎤</span><span className="st-lbl"> 提词</span></button>
+        <PromptBtns s={s} />
         <button className="st-mini" disabled={i >= STAGES.length - 1} onClick={() => move(1)} aria-label="下一阶段">▶</button>
       </div>
     </div>
@@ -378,7 +401,7 @@ function ScriptCard({ c, s }: { c: Ctx; s: Script }) {
 function Board({ c }: { c: Ctx }) {
   const [pf, setPf] = useState("");
   const [q, setQ] = useState("");
-  const list = c.scripts.filter((s) => (!pf || s.pillar === pf) && (!q || (s.title + s.ep + s.body).toLowerCase().includes(q.toLowerCase())));
+  const list = c.scripts.filter((s) => (!pf || s.pillar === pf) && (!q || (s.title + s.ep + s.body + " " + (s.bodyEn || "")).toLowerCase().includes(q.toLowerCase())));
   return (
     <div className="st-stack">
       <div className="st-toolbar">
@@ -428,6 +451,7 @@ function Field({ l, children, wide }: { l: string; children: React.ReactNode; wi
 const rsLen = (v?: string) => chars(v || "");
 
 function ScriptModal({ c, s, close }: { c: Ctx; s: Script; close: () => void }) {
+  const [ltab, setLtab] = useState<"zh" | "en">(!hasZh(s) && hasEn(s) ? "en" : "zh");
   const set = (p: Partial<Script>) => c.put("scripts", { ...s, ...p });
   const linked = c.pubs.filter((p) => p.scriptId === s.id);
   return (
@@ -435,7 +459,8 @@ function ScriptModal({ c, s, close }: { c: Ctx; s: Script; close: () => void }) 
       <button className="st-btn danger" onClick={() => { if (confirm("删除这份脚本？")) { c.del("scripts", s.id); close(); } }}>删除</button>
       <span className="st-sp" />
       {s.stage === "已发布" && <button className="st-btn" onClick={() => { close(); c.newPub({ title: s.title, scriptId: s.id }); }}>📊 记发布数据</button>}
-      <button className="st-btn pri" disabled={!s.body.trim()} onClick={() => openInPrompter(s.body)}>🎤 用提词器打开</button>
+      <button className="st-btn pri" disabled={!hasZh(s)} onClick={() => openInPrompter(s.body, "zh")}>🎤 中文提词</button>
+      <button className="st-btn pri en" disabled={!hasEn(s)} onClick={() => openInPrompter(s.bodyEn || "", "en")}>🎤 英文提词</button>
     </>}>
       <div className="st-form">
         <Field l="标题" wide><input className="st-in" value={s.title} placeholder="这期视频叫什么" onChange={(e) => set({ title: e.target.value })} /></Field>
@@ -447,9 +472,18 @@ function ScriptModal({ c, s, close }: { c: Ctx; s: Script; close: () => void }) 
         <Field l={"🔎 调研笔记 / 参考资料" + (rsLen(s.research) ? " · " + rsLen(s.research) + " 字" : "")} wide>
           <Auto min={4} className="st-rs-ta" value={s.research || ""} placeholder="家长痛点、热点链接、切入角度、参考资料…" onChange={(v) => set({ research: v })} />
         </Field>
-        <Field l={"脚本正文 · " + chars(s.body) + " 字" + (s.body ? " · 约 " + mins(s.body) + " 分钟" : "")} wide>
-          <Auto min={10} value={s.body} placeholder={"开头钩子…\n\n第一点…\n第二点…\n第三点…\n\n结尾 CTA…"} onChange={(v) => set({ body: v })} />
-        </Field>
+        <div className="st-f wide st-langs">
+          <div className="st-langtabs" role="tablist">
+            <button role="tab" aria-selected={ltab === "zh"} className={ltab === "zh" ? "on" : ""} onClick={() => setLtab("zh")}>中文脚本 <small>{hasZh(s) ? chars(s.body) + " 字 · 约 " + mins(s.body) + " 分钟" : "未写"}</small></button>
+            <button role="tab" aria-selected={ltab === "en"} className={ltab === "en" ? "on" : ""} onClick={() => setLtab("en")}>英文脚本 English <small>{hasEn(s) ? words(s.bodyEn || "") + " 词 · 约 " + minsEn(s.bodyEn || "") + " 分钟" : "未写"}</small></button>
+          </div>
+          {ltab === "zh" ? (
+            <Auto key="zh" min={10} value={s.body} placeholder={"中文脚本\n\n开头钩子…\n\n第一点…\n第二点…\n第三点…\n\n结尾 CTA…"} onChange={(v) => set({ body: v })} />
+          ) : (
+            <Auto key="en" min={10} className="st-en-ta" value={s.bodyEn || ""} placeholder={"English script for the same topic\n\nHook…\n\nPoint 1…\nPoint 2…\nPoint 3…\n\nCTA…"} onChange={(v) => set({ bodyEn: v })} />
+          )}
+          <small className="st-muted">同一话题的中文版和英文版分开写、分开提词：底部「🎤 中文提词」只放中文，「🎤 英文提词」只放英文。</small>
+        </div>
         {linked.length > 0 && <div className="st-f wide"><span>发布记录</span>{linked.map((p) => <button key={p.id} className="st-chiplink" onClick={() => { close(); c.setEditPub(p.id); }}>📊 {p.date} {p.title}</button>)}</div>}
       </div>
     </Modal>

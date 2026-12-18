@@ -30,7 +30,7 @@ export const ASSET_BLOCKS = [
 ] as const;
 
 type Base = { id: string; createdAt: number; updatedAt: number; deleted?: boolean };
-export type Script = Base & { title: string; pillar: string; ep: string; body: string; stage: Stage; noteId?: string; research?: string };
+export type Script = Base & { title: string; pillar: string; ep: string; body: string; stage: Stage; noteId?: string; research?: string; bodyEn?: string };
 export type PlatData = { on: boolean; url: string } & Record<MetricKey, number | null>;
 export type Pub = Base & { title: string; scriptId: string; productId: string; date: string; plats: Partial<Record<PlatKey, PlatData>>; good: string; next: string };
 export type Note = Base & { tag: string; text: string; scriptId?: string };
