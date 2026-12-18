@@ -1,0 +1,1128 @@
+{
+  "slug": "pete-the-cat",
+  "title": "Pete the Cat 1: I Love My Dirty Shoes",
+  "titleZh": "皮特猫① 我爱我的脏鞋子",
+  "kind": "Picture Book",
+  "level": "Beginner · Book 1",
+  "about": "Tap any Chinese character to hear Sasha's natural Mandarin pronunciation, see pinyin and English meaning, spot polyphones (多音字), and learn the core patterns behind Chinese sentences. Toggle Pinyin, English, or Slow mode (0.75×) anytime.",
+  "lines": [
+    {
+      "zh": "皮特猫穿着新买的白鞋子，走在大街上。",
+      "en": "Pete the Cat was walking down the street in his brand-new white shoes."
+    },
+    {
+      "zh": "皮特太喜欢他的白鞋子了，他唱起了这样一首歌：",
+      "en": "Pete loved his white shoes so much, he sang this song:"
+    },
+    {
+      "zh": "“我爱我的白鞋子，我爱我的白鞋子，我爱我的白鞋子。”",
+      "en": "“I love my white shoes, I love my white shoes, I love my white shoes.”"
+    },
+    {
+      "zh": "哎呀，糟糕！皮特踩到了一大堆……草莓！",
+      "en": "Oh no! Pete stepped in a big pile of… strawberries!"
+    },
+    {
+      "zh": "他的鞋子变成什么颜色了？",
+      "en": "What color did his shoes turn?"
+    },
+    {
+      "zh": "红色。皮特哭了吗？不，他才不哭哪！",
+      "en": "Red. Did Pete cry? No, he did not cry!"
+    },
+    {
+      "zh": "他继续一边往前走，一边唱他的歌。酷喔！",
+      "en": "He kept walking along and singing his song. Cool!"
+    },
+    {
+      "zh": "“我爱我的红鞋子，我爱我的红鞋子，我爱我的红鞋子。”",
+      "en": "“I love my red shoes, I love my red shoes, I love my red shoes.”"
+    },
+    {
+      "zh": "哎呀，糟糕！皮特踩到了一大堆……蓝莓！",
+      "en": "Oh no! Pete stepped in a big pile of… blueberries!"
+    },
+    {
+      "zh": "他的鞋子变成什么颜色了？",
+      "en": "What color did his shoes turn?"
+    },
+    {
+      "zh": "蓝色。皮特哭了吗？不，他才不哭哪！",
+      "en": "Blue. Did Pete cry? No, he did not cry!"
+    },
+    {
+      "zh": "他继续一边往前走，一边唱他的歌。帅喔！",
+      "en": "He kept walking along and singing his song. Looking good!"
+    },
+    {
+      "zh": "“我爱我的蓝鞋子，我爱我的蓝鞋子，我爱我的蓝鞋子。”",
+      "en": "“I love my blue shoes, I love my blue shoes, I love my blue shoes.”"
+    },
+    {
+      "zh": "哎呀，糟糕！皮特踩到了一大堆……烂泥！",
+      "en": "Oh no! Pete stepped in a big pile of… mud!"
+    },
+    {
+      "zh": "他的鞋子变成什么颜色了？",
+      "en": "What color did his shoes turn?"
+    },
+    {
+      "zh": "棕色。皮特哭了吗？不，他才不哭哪！",
+      "en": "Brown. Did Pete cry? No, he did not cry!"
+    },
+    {
+      "zh": "他继续一边往前走，一边唱他的歌。棒喔！",
+      "en": "He kept walking along and singing his song. Great!"
+    },
+    {
+      "zh": "“我爱我的棕鞋子，我爱我的棕鞋子，我爱我的棕鞋子。”",
+      "en": "“I love my brown shoes, I love my brown shoes, I love my brown shoes.”"
+    },
+    {
+      "zh": "哎呀，糟糕！皮特踩到了一盆水……",
+      "en": "Oh no! Pete stepped in a tub of water…"
+    },
+    {
+      "zh": "所有的棕色，所有的蓝色，所有的红色，都被洗掉了。",
+      "en": "All the brown, all the blue, and all the red washed away."
+    },
+    {
+      "zh": "他的鞋子又变成什么颜色了？",
+      "en": "What color are his shoes now?"
+    },
+    {
+      "zh": "白色，可现在它们湿漉漉的。",
+      "en": "White, but now they are all wet."
+    },
+    {
+      "zh": "皮特哭了吗？不，他才不哭哪！",
+      "en": "Did Pete cry? No, he did not cry!"
+    },
+    {
+      "zh": "他继续一边往前走，一边唱他的歌。噜啦啦！",
+      "en": "He kept walking along and singing his song. La la la!"
+    },
+    {
+      "zh": "“我爱我的湿鞋子，我爱我的湿鞋子，我爱我的湿鞋子。”",
+      "en": "“I love my wet shoes, I love my wet shoes, I love my wet shoes.”"
+    },
+    {
+      "zh": "呱唧，呱唧，呱唧。",
+      "en": "Squeak, squeak, squeak."
+    },
+    {
+      "zh": "皮特的故事告诉我们：不管你踩到了什么，继续往前走，继续唱你的歌……",
+      "en": "Pete's story tells us: No matter what you step in, keep walking along and keep singing your song…"
+    },
+    {
+      "zh": "因为不管怎样，高兴就好。",
+      "en": "Because no matter what, just be happy."
+    }
+  ],
+  "chars": {
+    "皮": {
+      "py": "pí",
+      "tone": 2,
+      "en": "skin / (here: 'Pe-' in Pete)",
+      "pos": "noun / transliteration",
+      "say": "Like 'pee' with a rising 2nd tone (as if asking 'huh?').",
+      "tip": "Used here to transliterate 'Pete' (皮特 Pítè). On its own, 皮 means skin or peel (like 苹果皮 apple peel)."
+    },
+    "特": {
+      "py": "tè",
+      "tone": 4,
+      "en": "special / (here: '-te' in Pete)",
+      "pos": "adjective / transliteration",
+      "say": "Like 'tuh' with a sharp falling 4th tone.",
+      "tip": "Pairs with 皮 for the name 皮特 (Pete). In everyday Chinese, 特别 (tèbié) means 'especially / very'."
+    },
+    "猫": {
+      "py": "māo",
+      "tone": 1,
+      "en": "cat",
+      "pos": "noun",
+      "say": "Literally sounds like 'meow' held high and flat (1st tone)!",
+      "tip": "Left side 犭 is the 'animal' radical (also in 狗 dog, 猴 monkey). Easy to remember because its sound mimics a cat's meow."
+    },
+    "穿": {
+      "py": "chuān",
+      "tone": 1,
+      "en": "to wear / put on",
+      "pos": "verb",
+      "say": "'chwan' with a high, steady 1st tone.",
+      "tip": "Used for clothes and shoes alike (穿鞋子 wear shoes, 穿衣服 wear clothes)."
+    },
+    "着": {
+      "py": "zhe",
+      "tone": 0,
+      "en": "(ongoing state marker: '-ing / wearing')",
+      "pos": "aspect particle",
+      "say": "Short, light 'juh' in the neutral tone.",
+      "tip": "Placed right after a verb to show a continuous state: 穿着 = wearing.",
+      "poly": "Multi-reading (多音字): Here read zhe (ongoing state: 穿着). Also zháo (catch/touch: 睡着 fall asleep), zhuó (wear/apply: 着装 attire), and zhāo (move/trick)."
+    },
+    "新": {
+      "py": "xīn",
+      "tone": 1,
+      "en": "new",
+      "pos": "adjective",
+      "say": "'sheen' with tongue tip behind lower teeth, high 1st tone.",
+      "tip": "Combines directly with verbs or nouns: 新买的 (newly bought), 新鞋子 (new shoes)."
+    },
+    "买": {
+      "py": "mǎi",
+      "tone": 3,
+      "en": "to buy",
+      "pos": "verb",
+      "say": "'my' dipping low in the 3rd tone.",
+      "tip": "Compare 买 (mǎi, buy) and 卖 (mài, sell) — 卖 has an extra 十 on top, like 'ten' extra coins when selling!"
+    },
+    "的": {
+      "py": "de",
+      "tone": 0,
+      "en": "'s / of (possessive & descriptive linker)",
+      "pos": "particle",
+      "say": "Very light, quick 'duh' (neutral tone).",
+      "tip": "The #1 most common character in Chinese! Links owner to thing (我的 my) or description to noun (新买的白鞋子 newly bought white shoes).",
+      "poly": "Multi-reading (多音字): Here read de (possessive/linker). Also dí (truly: 的确 indeed) and dì (target: 目的 purpose)."
+    },
+    "白": {
+      "py": "bái",
+      "tone": 2,
+      "en": "white",
+      "pos": "adjective / noun",
+      "say": "Like 'bye' with a rising 2nd tone.",
+      "tip": "Color words can attach directly to nouns without 的 when short (白鞋子 white shoes), or add 色 for the color name (白色 white)."
+    },
+    "鞋": {
+      "py": "xié",
+      "tone": 2,
+      "en": "shoe",
+      "pos": "noun",
+      "say": "'shyeh' with a rising 2nd tone.",
+      "tip": "Left side 革 is the 'leather' radical — shoes were historically made of leather!"
+    },
+    "子": {
+      "py": "zi",
+      "tone": 0,
+      "en": "(noun suffix in 鞋子 shoes)",
+      "pos": "noun suffix",
+      "say": "Light, quick 'dzuh' (neutral tone).",
+      "tip": "Chinese loves two-syllable nouns, so 子 is added as a neutral-tone suffix to many everyday objects: 鞋子 (shoes), 桌子 (table), 杯子 (cup).",
+      "poly": "Multi-reading (多音字 / tone change): Here neutral zi as a noun suffix (鞋子). Standalone it is zǐ (child/son, as in 儿子 son)."
+    },
+    "走": {
+      "py": "zǒu",
+      "tone": 3,
+      "en": "to walk / go",
+      "pos": "verb",
+      "say": "'dzoh' dipping low (3rd tone).",
+      "tip": "In modern Mandarin, 走 means 'walk' (whereas 跑 pǎo is 'run'). 往前走 = walk forward."
+    },
+    "在": {
+      "py": "zài",
+      "tone": 4,
+      "en": "at / on / in",
+      "pos": "preposition",
+      "say": "'dzai' with a crisp falling 4th tone.",
+      "tip": "Chinese often frames location as 在 + place + position word: 在大街上 = on the street."
+    },
+    "大": {
+      "py": "dà",
+      "tone": 4,
+      "en": "big / main",
+      "pos": "adjective",
+      "say": "'dah' with a firm falling 4th tone.",
+      "tip": "Pictograph of a person stretching arms and legs wide to show 'big'.",
+      "poly": "Multi-reading (多音字): Almost always dà (big). Rarely read dài in 大夫 (dàifu, doctor)."
+    },
+    "街": {
+      "py": "jiē",
+      "tone": 1,
+      "en": "street",
+      "pos": "noun",
+      "say": "'jyeh' with a high, flat 1st tone.",
+      "tip": "Built from 行 (walk/road) framing 土土 (earth). 大街 literally means 'big street / main street'."
+    },
+    "上": {
+      "py": "shàng",
+      "tone": 4,
+      "en": "on / upon / up",
+      "pos": "position word",
+      "say": "'shahng' with a falling 4th tone.",
+      "tip": "Chinese puts position words AFTER the noun: 大街上 = street-on ('on the street')."
+    },
+    "太": {
+      "py": "tài",
+      "tone": 4,
+      "en": "so / too / extremely",
+      "pos": "adverb",
+      "say": "'tie' with a falling 4th tone.",
+      "tip": "Pattern: 太 + adjective/verb + 了! = 'so ...!'. Here: 太喜欢他的白鞋子了 = loved his white shoes so much!"
+    },
+    "喜": {
+      "py": "xǐ",
+      "tone": 3,
+      "en": "to like / happy",
+      "pos": "verb / noun",
+      "say": "'shee' dipping low (3rd tone).",
+      "tip": "Combines with 欢 to form 喜欢 (xǐhuan, to like). Doubled 囍 is the famous 'double happiness' wedding symbol."
+    },
+    "欢": {
+      "py": "huan",
+      "tone": 0,
+      "en": "joyful (in 喜欢 to like)",
+      "pos": "verb / adjective",
+      "say": "Light 'hwan' (neutral tone in 喜欢; standalone huān, 1st tone).",
+      "tip": "In 喜欢 (xǐhuan), the second syllable softens to a neutral tone for smooth rhythm."
+    },
+    "他": {
+      "py": "tā",
+      "tone": 1,
+      "en": "he / him",
+      "pos": "pronoun",
+      "say": "'tah' with a high, steady 1st tone.",
+      "tip": "Left side 亻 is the 'person' radical. Good news: 他 (he), 她 (she), and 它 (it) are ALL pronounced tā!"
+    },
+    "了": {
+      "py": "le",
+      "tone": 0,
+      "en": "(completed action / change-of-state marker)",
+      "pos": "particle",
+      "say": "Short, light 'luh' (neutral tone).",
+      "tip": "One of the most useful particles in Chinese: shows something happened (踩到了 stepped in) or changed (变成什么颜色了 turned what color).",
+      "poly": "Multi-reading (多音字): Here neutral le (grammar particle). Also liǎo (finish/understand: 了解 understand, 受不了 can't stand)."
+    },
+    "唱": {
+      "py": "chàng",
+      "tone": 4,
+      "en": "to sing",
+      "pos": "verb",
+      "say": "'chahng' with a falling 4th tone.",
+      "tip": "Left side 口 is the 'mouth' radical — you sing with your mouth!"
+    },
+    "起": {
+      "py": "qǐ",
+      "tone": 3,
+      "en": "to start up / rise",
+      "pos": "verb complement",
+      "say": "'chee' with tongue tip behind lower teeth, 3rd tone.",
+      "tip": "After a verb, 起了 means 'started doing': 唱起了 = started singing."
+    },
+    "这": {
+      "py": "zhè",
+      "tone": 4,
+      "en": "this",
+      "pos": "demonstrative",
+      "say": "'juh' with tongue curled back, falling 4th tone.",
+      "tip": "这样 (zhèyàng) = 'like this / this kind of'. Compare 那 (nà, that)."
+    },
+    "样": {
+      "py": "yàng",
+      "tone": 4,
+      "en": "kind / way / appearance",
+      "pos": "noun",
+      "say": "'yahng' with a falling 4th tone.",
+      "tip": "Forms super-useful pairs: 这样 (this way), 那样 (that way), 怎样 (how/what way)."
+    },
+    "一": {
+      "py": "yī",
+      "tone": 1,
+      "en": "one / a",
+      "pos": "number",
+      "say": "'ee' high and flat on its own (changes tone in phrases!).",
+      "tip": "Single horizontal stroke = 1. Tone-change rule (变调): 一 becomes yí before a 4th tone (一样 yíyàng), and yì before 1st/2nd/3rd tones (一首 yìshǒu, 一边 yìbiān).",
+      "poly": "Tone-change rule (变调): Base tone is yī (1st), but shifts to yì before 1st/2nd/3rd tones and yí before 4th tones in natural speech."
+    },
+    "首": {
+      "py": "shǒu",
+      "tone": 3,
+      "en": "(measure word for songs & poems)",
+      "pos": "measure word",
+      "say": "'show' dipping low (3rd tone).",
+      "tip": "Chinese uses specific measure words between numbers and nouns: 一首歌 = one [song-mw] song."
+    },
+    "歌": {
+      "py": "gē",
+      "tone": 1,
+      "en": "song",
+      "pos": "noun",
+      "say": "'guh' with a high, steady 1st tone.",
+      "tip": "唱歌 (chànggē) = sing a song. 他的歌 = his song."
+    },
+    "我": {
+      "py": "wǒ",
+      "tone": 3,
+      "en": "I / me",
+      "pos": "pronoun",
+      "say": "'waw' dipping low (3rd tone).",
+      "tip": "Chinese pronouns never change for subject vs object: 我 is both 'I' and 'me', and 我们 (wǒmen) is both 'we' and 'us'!"
+    },
+    "爱": {
+      "py": "ài",
+      "tone": 4,
+      "en": "to love",
+      "pos": "verb",
+      "say": "Like 'eye' with a falling 4th tone.",
+      "tip": "我爱我的白鞋子 = I love my white shoes. Direct word-for-word order with English!"
+    },
+    "哎": {
+      "py": "āi",
+      "tone": 1,
+      "en": "oh! (part of 哎呀)",
+      "pos": "interjection",
+      "say": "'eye' held high and flat (1st tone).",
+      "tip": "Left side 口 is the 'mouth' radical — almost all Chinese exclamation and sound words have 口 on the left!"
+    },
+    "呀": {
+      "py": "ya",
+      "tone": 0,
+      "en": "ah! (part of 哎呀 oh no!)",
+      "pos": "interjection",
+      "say": "Light 'yah' (neutral tone in 哎呀).",
+      "tip": "哎呀 (āiya) is the go-to everyday Chinese expression for 'Oh no! / Oops / Uh-oh!'.",
+      "poly": "Multi-reading (多音字): Neutral ya in 哎呀 or at sentence ends; 1st tone yā as a surprised standalone 'Ah!'."
+    },
+    "糟": {
+      "py": "zāo",
+      "tone": 1,
+      "en": "rotten / terrible (in 糟糕)",
+      "pos": "adjective",
+      "say": "'dzow' high and steady (1st tone).",
+      "tip": "Pairs with 糕 to make 糟糕 (zāogāo) = 'Oh no! / Too bad! / What a mess!'."
+    },
+    "糕": {
+      "py": "gāo",
+      "tone": 1,
+      "en": "cake / (in 糟糕 terrible)",
+      "pos": "noun / adjective",
+      "say": "'gow' high and steady (1st tone).",
+      "tip": "By itself 糕 means cake (蛋糕 birthday cake), while 糟糕 is an idiom meaning 'uh-oh / terrible'."
+    },
+    "踩": {
+      "py": "cǎi",
+      "tone": 3,
+      "en": "to step on / tread",
+      "pos": "verb",
+      "say": "'tsai' dipping low (3rd tone).",
+      "tip": "Left side ⻊ is the 'foot' radical — actions done with feet (踩 step, 跑 run, 跳 jump) use this radical!"
+    },
+    "到": {
+      "py": "dào",
+      "tone": 4,
+      "en": "to arrive / (result: succeeded in touching/stepping)",
+      "pos": "verb / complement",
+      "say": "'dow' with a falling 4th tone.",
+      "tip": "After a verb, 到 shows the action made contact: 踩到了 = stepped right into."
+    },
+    "堆": {
+      "py": "duī",
+      "tone": 1,
+      "en": "pile / heap",
+      "pos": "measure word / noun",
+      "say": "'dway' with a high, flat 1st tone.",
+      "tip": "Left side 土 is the 'earth/dirt' radical — think of a pile of earth. 一大堆 = a big pile of."
+    },
+    "草": {
+      "py": "cǎo",
+      "tone": 3,
+      "en": "grass / (in 草莓 strawberry)",
+      "pos": "noun",
+      "say": "'tsow' dipping low (3rd tone).",
+      "tip": "Top 艹 is the 'grass/plant' radical — you'll see it on top of plants, fruits, and vegetables (草, 莓, 蓝)!"
+    },
+    "莓": {
+      "py": "méi",
+      "tone": 2,
+      "en": "berry",
+      "pos": "noun",
+      "say": "'may' with a rising 2nd tone.",
+      "tip": "Super logical pattern: 草莓 (grass-berry = strawberry), 蓝莓 (blue-berry = blueberry)!"
+    },
+    "变": {
+      "py": "biàn",
+      "tone": 4,
+      "en": "to change / become",
+      "pos": "verb",
+      "say": "'byen' with a falling 4th tone.",
+      "tip": "Pairs with 成 to form 变成 (biànchéng) = 'turn into / become'."
+    },
+    "成": {
+      "py": "chéng",
+      "tone": 2,
+      "en": "to become / turn into",
+      "pos": "verb complement",
+      "say": "'chung' with tongue curled back, rising 2nd tone.",
+      "tip": "变成 + result = 'turn into ...'. E.g., 变成红色 = turn red."
+    },
+    "什": {
+      "py": "shén",
+      "tone": 2,
+      "en": "what (in 什么)",
+      "pos": "pronoun",
+      "say": "'shun' with a rising 2nd tone.",
+      "tip": "Always paired with 么 to form 什么 (shénme, what). Note that in Chinese, question words stay right where the answer goes!",
+      "poly": "Multi-reading (多音字): Here shén in 什么 (what). Also shí in 什锦 (assorted)."
+    },
+    "么": {
+      "py": "me",
+      "tone": 0,
+      "en": "(suffix in 什么 what)",
+      "pos": "suffix",
+      "say": "Light, quick 'muh' (neutral tone).",
+      "tip": "Appears in key question words: 什么 (what), 怎么 (how), 这么 (so/this)."
+    },
+    "颜": {
+      "py": "yán",
+      "tone": 2,
+      "en": "color (in 颜色)",
+      "pos": "noun",
+      "say": "'yen' with a rising 2nd tone.",
+      "tip": "Combines with 色 to make 颜色 (yánsè, color)."
+    },
+    "色": {
+      "py": "sè",
+      "tone": 4,
+      "en": "color",
+      "pos": "noun",
+      "say": "'suh' with a falling 4th tone.",
+      "tip": "Add 色 after any basic color character to name the color: 红色 (red), 蓝色 (blue), 棕色 (brown), 白色 (white).",
+      "poly": "Multi-reading (多音字): Standard reading is sè (颜色 color). Colloquially read shǎi in 掉色 (fade color) or 色子 (dice)."
+    },
+    "红": {
+      "py": "hóng",
+      "tone": 2,
+      "en": "red",
+      "pos": "adjective / noun",
+      "say": "'hoong' with a rising 2nd tone.",
+      "tip": "Left side 纟 is the 'silk/thread' radical — dyed silk gave us many color characters (红 red, 绿 green, 紫 purple)!"
+    },
+    "哭": {
+      "py": "kū",
+      "tone": 1,
+      "en": "to cry",
+      "pos": "verb",
+      "say": "'koo' high and flat (1st tone).",
+      "tip": "Look at the top: two 口 (eyes/mouths) crying! Easy to recognize visually."
+    },
+    "吗": {
+      "py": "ma",
+      "tone": 0,
+      "en": "(yes/no question particle)",
+      "pos": "particle",
+      "say": "Light 'mah' (neutral tone).",
+      "tip": "Chinese superpower: take ANY statement and add 吗 at the end to make a yes/no question! 皮特哭了 (Pete cried) → 皮特哭了吗？(Did Pete cry?).",
+      "poly": "Multi-reading (多音字): Almost always neutral ma (question particle). Rarely má ('what?' colloquially) or mǎ (morphine)."
+    },
+    "不": {
+      "py": "bù",
+      "tone": 4,
+      "en": "no / not",
+      "pos": "adverb",
+      "say": "'boo' with a falling 4th tone (shifts to bú before another 4th tone).",
+      "tip": "The main negation word in Chinese. Put it directly before a verb or adjective: 不哭 (not cry), 不管 (no matter).",
+      "poly": "Tone-change rule (变调): Base tone is bù (4th), but becomes rising bú before another 4th-tone character (e.g., 不是 búshì)."
+    },
+    "才": {
+      "py": "cái",
+      "tone": 2,
+      "en": "definitely not / (emphatic in 才不…)",
+      "pos": "adverb",
+      "say": "'tsai' with a rising 2nd tone.",
+      "tip": "才不 + verb = 'certainly doesn't / no way!'. 他才不哭哪！= No, he did NOT cry!"
+    },
+    "哪": {
+      "py": "na",
+      "tone": 0,
+      "en": "(playful sentence-ending particle)",
+      "pos": "particle",
+      "say": "Light, friendly 'nah' (neutral tone here).",
+      "tip": "At the end of a sentence, 哪 (na) softens or livens up the tone, like 'No way!'",
+      "poly": "Multi-reading (多音字): Here neutral na (sentence-final particle). More commonly nǎ (which: 哪个 which one, 哪里 where)."
+    },
+    "继": {
+      "py": "jì",
+      "tone": 4,
+      "en": "to continue (in 继续)",
+      "pos": "verb",
+      "say": "'jee' with a falling 4th tone.",
+      "tip": "Pairs with 续 to form 继续 (jìxù, to continue / keep doing)."
+    },
+    "续": {
+      "py": "xù",
+      "tone": 4,
+      "en": "to continue (in 继续)",
+      "pos": "verb",
+      "say": "'shyü' (round lips as for 'oo' while saying 'ee'), falling 4th tone.",
+      "tip": "Both 继 and 续 have the 纟 'thread' radical — continuing like an unbroken thread!"
+    },
+    "边": {
+      "py": "biān",
+      "tone": 1,
+      "en": "side / (in 一边…一边… while)",
+      "pos": "noun / conjunction",
+      "say": "'byen' high and flat (1st tone).",
+      "tip": "Pattern: 一边 A，一边 B = doing A and B at the same time (一边往前走，一边唱他的歌 = walking along and singing his song)."
+    },
+    "往": {
+      "py": "wǎng",
+      "tone": 3,
+      "en": "toward",
+      "pos": "preposition",
+      "say": "'wahng' dipping low (3rd tone).",
+      "tip": "往 + direction + verb = do something in that direction: 往前走 = walk forward."
+    },
+    "前": {
+      "py": "qián",
+      "tone": 2,
+      "en": "forward / front",
+      "pos": "direction",
+      "say": "'chyen' with a rising 2nd tone.",
+      "tip": "往前走 = toward-front-walk ('walk forward'). Opposite is 后 (hòu, back)."
+    },
+    "酷": {
+      "py": "kù",
+      "tone": 4,
+      "en": "cool!",
+      "pos": "adjective",
+      "say": "'koo' with a crisp falling 4th tone.",
+      "tip": "Fun loanword: 酷 (kù) was borrowed directly from English 'cool'!"
+    },
+    "喔": {
+      "py": "o",
+      "tone": 0,
+      "en": "(friendly exclamation particle)",
+      "pos": "particle",
+      "say": "Light, warm 'oh' (neutral/1st tone).",
+      "tip": "Added after a short compliment to sound cheerful and upbeat: 酷喔！(Cool!), 帅喔！(Looking good!), 棒喔！(Great!).",
+      "poly": "Multi-reading (多音字): Here light o/ō (exclamation). Also wō in 喔喔 (rooster's crow)."
+    },
+    "蓝": {
+      "py": "lán",
+      "tone": 2,
+      "en": "blue",
+      "pos": "adjective / noun",
+      "say": "'lahn' with a rising 2nd tone.",
+      "tip": "Has the 艹 'plant' radical on top because blue indigo dye originally came from plants!"
+    },
+    "帅": {
+      "py": "shuài",
+      "tone": 4,
+      "en": "handsome / sharp / looking good",
+      "pos": "adjective",
+      "say": "'shwai' with a falling 4th tone.",
+      "tip": "Everyday compliment for looking sharp or stylish: 帅喔！= Looking good!"
+    },
+    "烂": {
+      "py": "làn",
+      "tone": 4,
+      "en": "mushy / soggy (in 烂泥 mud)",
+      "pos": "adjective",
+      "say": "'lahn' with a falling 4th tone.",
+      "tip": "烂泥 literally means 'mushy mud / squishy mud'."
+    },
+    "泥": {
+      "py": "ní",
+      "tone": 2,
+      "en": "mud / clay",
+      "pos": "noun",
+      "say": "'nee' with a rising 2nd tone.",
+      "tip": "Left side 氵 is the 'water' radical — mud is wet dirt! You'll see 氵 in 洗 (wash) and 湿 (wet) too."
+    },
+    "棕": {
+      "py": "zōng",
+      "tone": 1,
+      "en": "brown",
+      "pos": "adjective / noun",
+      "say": "'dzoong' high and flat (1st tone).",
+      "tip": "Left side 木 is the 'wood/tree' radical — brown like palm tree bark (棕树)."
+    },
+    "棒": {
+      "py": "bàng",
+      "tone": 4,
+      "en": "great / awesome",
+      "pos": "adjective",
+      "say": "'bahng' with a falling 4th tone.",
+      "tip": "One of the best praise words to know: 棒喔！(Great!) / 真棒！(Really awesome!)."
+    },
+    "盆": {
+      "py": "pén",
+      "tone": 2,
+      "en": "tub / basin (measure word)",
+      "pos": "noun / measure word",
+      "say": "'pun' with a rising 2nd tone.",
+      "tip": "Bottom 皿 is the 'dish/vessel' radical. 一盆水 = a tub of water."
+    },
+    "水": {
+      "py": "shuǐ",
+      "tone": 3,
+      "en": "water",
+      "pos": "noun",
+      "say": "'shway' dipping low (3rd tone).",
+      "tip": "Pictograph of flowing water. Its side-radical form 氵 appears in 泥 (mud), 洗 (wash), 湿 (wet), and 漉 (drenched)!"
+    },
+    "所": {
+      "py": "suǒ",
+      "tone": 3,
+      "en": "(in 所有 all)",
+      "pos": "pronoun / prefix",
+      "say": "'swaw' dipping low (3rd tone).",
+      "tip": "Combines with 有 to make 所有的 (suǒyǒu de) = 'all of the ...'."
+    },
+    "有": {
+      "py": "yǒu",
+      "tone": 3,
+      "en": "to have / (in 所有 all)",
+      "pos": "verb",
+      "say": "'yoh' dipping low (3rd tone).",
+      "tip": "On its own, 有 means 'to have' or 'there is'. Together with 所, 所有的 means 'all'."
+    },
+    "都": {
+      "py": "dōu",
+      "tone": 1,
+      "en": "all / both",
+      "pos": "adverb",
+      "say": "'doh' high and flat (1st tone).",
+      "tip": "Chinese loves pairing 所有的 (all) with 都 right before the verb: 所有的……都被洗掉了 (All the ... were washed away).",
+      "poly": "Multi-reading (多音字): Here dōu ('all/both'). Also dū ('capital city', as in 首都 shǒudū)."
+    },
+    "被": {
+      "py": "bèi",
+      "tone": 4,
+      "en": "(passive marker: 'by / got ...')",
+      "pos": "preposition",
+      "say": "'bay' with a falling 4th tone.",
+      "tip": "Turns a sentence passive: 被洗掉了 = got washed away. No need to change the verb form!"
+    },
+    "洗": {
+      "py": "xǐ",
+      "tone": 3,
+      "en": "to wash",
+      "pos": "verb",
+      "say": "'shee' dipping low (3rd tone).",
+      "tip": "Left side 氵 is the 'water' radical — washing uses water!"
+    },
+    "掉": {
+      "py": "diào",
+      "tone": 4,
+      "en": "away / off (result complement)",
+      "pos": "verb complement",
+      "say": "'dyow' with a falling 4th tone.",
+      "tip": "After a verb, 掉 means 'off / away / gone': 洗掉 = wash away, 吃掉 = eat up."
+    },
+    "又": {
+      "py": "yòu",
+      "tone": 4,
+      "en": "again",
+      "pos": "adverb",
+      "say": "'yoh' with a falling 4th tone.",
+      "tip": "Used for something that ALREADY happened again: 又变成什么颜色了？= What color did they turn again?"
+    },
+    "可": {
+      "py": "kě",
+      "tone": 3,
+      "en": "but / however (short for 可是)",
+      "pos": "conjunction",
+      "say": "'kuh' dipping low (3rd tone).",
+      "tip": "Short, conversational form of 可是 (kěshì, 'but'). Also appears in 可以 (kěyǐ, 'can / okay')."
+    },
+    "现": {
+      "py": "xiàn",
+      "tone": 4,
+      "en": "present / now (in 现在)",
+      "pos": "noun",
+      "say": "'shyen' with a falling 4th tone.",
+      "tip": "Pairs with 在 to make 现在 (xiànzài, 'now')."
+    },
+    "它": {
+      "py": "tā",
+      "tone": 1,
+      "en": "it (for objects/animals)",
+      "pos": "pronoun",
+      "say": "'tah' high and flat (1st tone — sounds identical to 他 he & 她 she!).",
+      "tip": "Used for non-human things like shoes: 它们 (tāmen) = 'they' (referring to the shoes)."
+    },
+    "们": {
+      "py": "men",
+      "tone": 0,
+      "en": "(plural suffix for pronouns)",
+      "pos": "suffix",
+      "say": "Light 'mun' (neutral tone).",
+      "tip": "Super clean plural rule for pronouns: 我 → 我们 (we), 你 → 你们 (you all), 它 → 它们 (they)."
+    },
+    "湿": {
+      "py": "shī",
+      "tone": 1,
+      "en": "wet",
+      "pos": "adjective",
+      "say": "'shrr' (tongue curled back), high 1st tone.",
+      "tip": "Left side 氵 'water' radical again! 湿鞋子 = wet shoes."
+    },
+    "漉": {
+      "py": "lù",
+      "tone": 4,
+      "en": "dripping wet (in 湿漉漉)",
+      "pos": "adjective",
+      "say": "'loo' with a falling 4th tone.",
+      "tip": "ABB reduplication pattern: 湿 (wet) → 湿漉漉的 (shīlùlù de, 'all soaking wet'). Repeating the second syllable paints a vivid picture!"
+    },
+    "噜": {
+      "py": "lū",
+      "tone": 1,
+      "en": "la (humming sound in 噜啦啦)",
+      "pos": "onomatopoeia",
+      "say": "'loo' high and light (1st tone).",
+      "tip": "Left side 口 'mouth' radical — 噜啦啦 (lūlālā) is a cheerful humming sound like 'La la la!'."
+    },
+    "啦": {
+      "py": "lā",
+      "tone": 1,
+      "en": "la (in 噜啦啦)",
+      "pos": "onomatopoeia / particle",
+      "say": "'lah' high and bright (1st tone here).",
+      "tip": "Left side 口 'mouth' radical. Here it's a musical 'la!'",
+      "poly": "Multi-reading (多音字): Here 1st-tone lā in humming (噜啦啦). At the end of sentences, neutral la (了+啊) adds a lively tone."
+    },
+    "呱": {
+      "py": "guā",
+      "tone": 1,
+      "en": "squeak / squish (in 呱唧)",
+      "pos": "onomatopoeia",
+      "say": "'gwah' high and flat (1st tone).",
+      "tip": "Left side 口 'mouth/sound' radical. 呱唧 (guājī) imitates the squishy squeak of wet shoes walking!"
+    },
+    "唧": {
+      "py": "jī",
+      "tone": 1,
+      "en": "squeak / squish (in 呱唧)",
+      "pos": "onomatopoeia",
+      "say": "'jee' high and flat (1st tone).",
+      "tip": "Pairs with 呱 for 呱唧呱唧 (squish-squish / squeak-squeak)."
+    },
+    "故": {
+      "py": "gù",
+      "tone": 4,
+      "en": "old / tale (in 故事 story)",
+      "pos": "noun",
+      "say": "'goo' with a falling 4th tone.",
+      "tip": "故事 (gùshi) literally means 'old matters' → 'story'."
+    },
+    "事": {
+      "py": "shi",
+      "tone": 0,
+      "en": "matter / thing (in 故事 story)",
+      "pos": "noun",
+      "say": "Light 'shrr' (neutral in 故事; standalone shì, 4th tone).",
+      "tip": "In 故事 (gùshi), 事 softens to a neutral tone. Standalone 事 (shì) means 'matter / business'."
+    },
+    "告": {
+      "py": "gào",
+      "tone": 4,
+      "en": "to tell (in 告诉)",
+      "pos": "verb",
+      "say": "'gow' with a falling 4th tone.",
+      "tip": "Pairs with 诉 to form 告诉 (gàosu, 'to tell')."
+    },
+    "诉": {
+      "py": "su",
+      "tone": 0,
+      "en": "to tell (in 告诉)",
+      "pos": "verb",
+      "say": "Light 'soo' (neutral in 告诉; standalone sù, 4th tone).",
+      "tip": "Left side 讠 is the 'speech' radical — words about speaking and telling often start with 讠!"
+    },
+    "管": {
+      "py": "guǎn",
+      "tone": 3,
+      "en": "to care / mind (in 不管 no matter)",
+      "pos": "verb / conjunction",
+      "say": "'gwan' dipping low (3rd tone).",
+      "tip": "Pattern: 不管 (bùguǎn) = 'no matter ...'. 不管你踩到了什么 = no matter what you step in."
+    },
+    "你": {
+      "py": "nǐ",
+      "tone": 3,
+      "en": "you",
+      "pos": "pronoun",
+      "say": "'nee' dipping low (3rd tone).",
+      "tip": "One of the first characters everyone learns: 你好 (nǐhǎo, hello), 你的歌 (your song)."
+    },
+    "因": {
+      "py": "yīn",
+      "tone": 1,
+      "en": "reason / because (in 因为)",
+      "pos": "conjunction",
+      "say": "'een' high and flat (1st tone).",
+      "tip": "Combines with 为 to make 因为 (yīnwèi, 'because')."
+    },
+    "为": {
+      "py": "wèi",
+      "tone": 4,
+      "en": "for / because (in 因为)",
+      "pos": "conjunction / preposition",
+      "say": "'way' with a falling 4th tone.",
+      "tip": "因为 (yīnwèi) = 'because'.",
+      "poly": "Multi-reading (多音字): Here wèi (4th tone, 'for/because' in 因为). Also wéi (2nd tone, 'to be/become', as in 成为 become)."
+    },
+    "怎": {
+      "py": "zěn",
+      "tone": 3,
+      "en": "how (in 怎样)",
+      "pos": "pronoun",
+      "say": "'dzun' dipping low (3rd tone).",
+      "tip": "怎样 (zěnyàng) = 'how / what way'. 不管怎样 = no matter what!"
+    },
+    "高": {
+      "py": "gāo",
+      "tone": 1,
+      "en": "high / tall (in 高兴 happy)",
+      "pos": "adjective",
+      "say": "'gow' high and flat (1st tone).",
+      "tip": "高兴 (gāoxìng) literally means 'high spirits' → 'happy'!"
+    },
+    "兴": {
+      "py": "xìng",
+      "tone": 4,
+      "en": "mood / spirit (in 高兴 happy)",
+      "pos": "noun / adjective",
+      "say": "'sheeng' with a falling 4th tone.",
+      "tip": "In 高兴 (happy), it is 4th tone xìng.",
+      "poly": "Multi-reading (多音字): Here xìng (4th tone, mood/interest: 高兴 happy, 兴趣 interest). Also xīng (1st tone, thrive/excite: 兴奋 excited)."
+    },
+    "就": {
+      "py": "jiù",
+      "tone": 4,
+      "en": "just / then",
+      "pos": "adverb",
+      "say": "'jyoh' with a falling 4th tone.",
+      "tip": "Pattern: …就好 = 'just ... and that's enough!'. 高兴就好 = just be happy!"
+    },
+    "好": {
+      "py": "hǎo",
+      "tone": 3,
+      "en": "good / fine",
+      "pos": "adjective",
+      "say": "'how' dipping low (3rd tone).",
+      "tip": "Made of 女 (woman) + 子 (child) = 'good'! 高兴就好 = being happy is good enough.",
+      "poly": "Multi-reading (多音字): Here hǎo (3rd tone, good/fine). Also hào (4th tone, 'to be fond of', as in 爱好 hobby)."
+    },
+    "脏": {
+      "py": "zāng",
+      "tone": 1,
+      "en": "dirty (from book title 脏鞋子)",
+      "pos": "adjective",
+      "say": "'dzahng' high and flat (1st tone).",
+      "tip": "Appears in the book title 我爱我的脏鞋子 (I Love My Dirty Shoes).",
+      "poly": "Multi-reading (多音字): Here zāng (1st tone, dirty). Also zàng (4th tone, internal organ: 心脏 heart)."
+    }
+  },
+  "vocab": [
+    {
+      "title": "Colors in the Story",
+      "note": "Add 色 (sè) for the color name, or put the color directly before 鞋子 (shoes)",
+      "items": [
+        {
+          "zh": "白鞋子",
+          "py": "bái xiézi",
+          "en": "white shoes",
+          "id": "v-b85baee009"
+        },
+        {
+          "zh": "红鞋子",
+          "py": "hóng xiézi",
+          "en": "red shoes",
+          "id": "v-53ebcc34d8"
+        },
+        {
+          "zh": "蓝鞋子",
+          "py": "lán xiézi",
+          "en": "blue shoes",
+          "id": "v-bfdce7fb55"
+        },
+        {
+          "zh": "棕鞋子",
+          "py": "zōng xiézi",
+          "en": "brown shoes",
+          "id": "v-4565480bcd"
+        },
+        {
+          "zh": "湿鞋子",
+          "py": "shī xiézi",
+          "en": "wet shoes",
+          "id": "v-aa80b63c88"
+        },
+        {
+          "zh": "脏鞋子",
+          "py": "zāng xiézi",
+          "en": "dirty shoes",
+          "id": "v-c29da9005c"
+        }
+      ]
+    },
+    {
+      "title": "What Pete Stepped In",
+      "note": "Notice the measure words: 一大堆 (a big pile of) & 一盆 (a tub of)",
+      "items": [
+        {
+          "zh": "草莓",
+          "py": "cǎoméi",
+          "en": "strawberries",
+          "id": "v-54658e4758"
+        },
+        {
+          "zh": "蓝莓",
+          "py": "lánméi",
+          "en": "blueberries",
+          "id": "v-2bde460afd"
+        },
+        {
+          "zh": "烂泥",
+          "py": "lànní",
+          "en": "mud",
+          "id": "v-419a7e7367"
+        },
+        {
+          "zh": "一盆水",
+          "py": "yì pén shuǐ",
+          "en": "a tub of water",
+          "id": "v-4d43a1537e"
+        },
+        {
+          "zh": "一大堆",
+          "py": "yí dà duī",
+          "en": "a big pile of",
+          "id": "v-5d132d3325"
+        }
+      ]
+    },
+    {
+      "title": "Key Action Phrases",
+      "note": "Chinese verbs don't conjugate — helper particles like 了 and 着 show tense/state",
+      "items": [
+        {
+          "zh": "穿着",
+          "py": "chuānzhe",
+          "en": "wearing",
+          "id": "v-50939c961f"
+        },
+        {
+          "zh": "踩到了",
+          "py": "cǎi dào le",
+          "en": "stepped in",
+          "id": "v-79f3db919a"
+        },
+        {
+          "zh": "往前走",
+          "py": "wǎng qián zǒu",
+          "en": "walk forward",
+          "id": "v-185093fea7"
+        },
+        {
+          "zh": "被洗掉了",
+          "py": "bèi xǐ diào le",
+          "en": "got washed away",
+          "id": "v-7ae718140a"
+        },
+        {
+          "zh": "湿漉漉的",
+          "py": "shīlùlù de",
+          "en": "all soaking wet",
+          "id": "v-ad03f5b13f"
+        }
+      ]
+    },
+    {
+      "title": "Pete's Attitude & Exclamations",
+      "note": "Cheerful everyday phrases you can use right away",
+      "items": [
+        {
+          "zh": "哎呀，糟糕！",
+          "py": "āiya, zāogāo!",
+          "en": "Oh no!",
+          "id": "v-4c8b7cc6b4"
+        },
+        {
+          "zh": "酷喔！",
+          "py": "kù o!",
+          "en": "Cool!",
+          "id": "v-b87bafb9f7"
+        },
+        {
+          "zh": "帅喔！",
+          "py": "shuài o!",
+          "en": "Looking good!",
+          "id": "v-10c680d407"
+        },
+        {
+          "zh": "棒喔！",
+          "py": "bàng o!",
+          "en": "Great!",
+          "id": "v-f62ccd0aad"
+        },
+        {
+          "zh": "高兴就好",
+          "py": "gāoxìng jiù hǎo",
+          "en": "just be happy",
+          "id": "v-795b58bd8f"
+        }
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "title": "Four Tones + Neutral Tone (and why 一 & 不 shift)",
+      "body": "Every Mandarin syllable carries a tone that changes meaning: 1st (high flat māo 猫), 2nd (rising bái 白), 3rd (low dipping mǎi 买), 4th (sharp falling ài 爱), plus a light neutral tone (de 的, le 了). Two high-frequency words — 一 (yī) and 不 (bù) — automatically shift tones in natural speech so they flow smoothly.",
+      "cmp": "English uses pitch for emotion or emphasis across a whole sentence; Chinese uses pitch on each individual syllable as part of the word's spelling.",
+      "ex": [
+        "白鞋子",
+        "红鞋子",
+        "高兴就好"
+      ]
+    },
+    {
+      "title": "Polyphones (多音字): One Character, More Than One Reading",
+      "body": "A small set of common Chinese characters have multiple pronunciations depending on context — marked with a dot in the story above! For example, 着 is zhe in 穿着 (wearing), but zháo in 睡着 (fall asleep); 为 is wèi in 因为 (because), but wéi in 成为 (become); 都 is dōu (all) here, but dū in 首都 (capital). Tap any dotted character to see its other readings.",
+      "cmp": "Just like English 'read' (reed vs. red) or 'bow' (bō vs. bau), context immediately tells you which reading to use.",
+      "ex": [
+        "穿着",
+        "脏鞋子"
+      ]
+    },
+    {
+      "title": "No Verb Conjugation — Particles Do the Heavy Lifting",
+      "body": "Chinese verbs never change form for tense or person (no walk/walked/walking!). Instead, tiny particles attach after the verb: 着 (zhe) = ongoing state (穿着 wearing), 了 (le) = completed action or change (踩到了 stepped in), and 吗 (ma) at the end turns any statement into a yes/no question (皮特哭了吗？).",
+      "cmp": "English needs 'Did Pete cry?' (adding 'Did' and inverting word order). Chinese simply adds 吗 at the end of 'Pete cried'!",
+      "ex": [
+        "踩到了",
+        "被洗掉了"
+      ]
+    },
+    {
+      "title": "Measure Words Between Numbers and Nouns",
+      "body": "In Chinese, you can't put a number directly before a noun — you insert a 'measure word' (classifier) that fits the object's shape or category: 一首歌 (one [song-mw] song), 一大堆草莓 (one big [pile] of strawberries), 一盆水 (one [tub] of water).",
+      "cmp": "English already does this for uncountable nouns ('a tub of water', 'a pile of mud'); Chinese simply does it for EVERY noun.",
+      "ex": [
+        "一大堆",
+        "一盆水"
+      ]
+    },
+    {
+      "title": "Reduplication & Mouth-Radical Sound Words",
+      "body": "Chinese creates vivid texture by repeating syllables: 湿 (wet) becomes 湿漉漉的 (soaking wet), and sound words like 噜啦啦 (La la la!) and 呱唧呱唧 (Squeak, squeak!) almost always carry the 口 ('mouth') radical on the left.",
+      "cmp": "Spot the little square 口 on the left of 哎, 呀, 唱, 吗, 哪, 喔, 噜, 啦, 呱, 唧 — it's a built-in visual clue that the character is about voices or sounds!",
+      "ex": [
+        "湿漉漉的",
+        "哎呀，糟糕！"
+      ]
+    },
+    {
+      "title": "Two High-Power Sentence Frames: 一边……一边…… & 被",
+      "body": "1) 一边 A，一边 B means 'doing A while doing B' (一边往前走，一边唱他的歌 = walking along while singing). 2) 被 (bèi) marks the passive voice without changing the verb: 都被洗掉了 = all got washed away.",
+      "cmp": "Once you memorize these two frames, you can swap in any verbs and immediately build natural, grown-up Chinese sentences!",
+      "ex": [
+        "往前走",
+        "被洗掉了"
+      ]
+    }
+  ]
+}

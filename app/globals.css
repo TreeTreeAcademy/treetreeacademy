@@ -1552,3 +1552,102 @@ body.yy-tp-open { overflow: hidden; }
 .yy-tp-modes { display: inline-flex; gap: 0.3rem; padding: 0.2rem; border-radius: 999px; background: #151515; }
 .yy-tp-b--main { background: #2f8f2f; border-color: #2f8f2f; min-width: 9rem; font-size: 1.2rem; font-weight: 800; }
 .yy-tp-spd { font-size: 1.05rem; font-weight: 700; color: #ffe066; min-width: 6rem; text-align: center; font-variant-numeric: tabular-nums; }
+
+
+/* ===== Tap & Read Chinese (/en/chinese) & English Tap & Read (/yingyu-read) ===== */
+.en-reader-wrap {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 1.75rem 1.25rem 3rem;
+  font-size: 1rem;
+}
+.zh-sent {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.35rem 0.14rem;
+  line-height: 1.2;
+}
+.zh-char {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  background: none;
+  border: none;
+  border-bottom: 1.5px dotted var(--color-accent);
+  border-radius: 6px 6px 2px 2px;
+  padding: 0.12rem 0.18rem 0.08rem;
+  margin: 0;
+  cursor: pointer;
+  color: var(--color-ink);
+  font-family: inherit;
+  min-width: 1.9rem;
+  transition: background 0.12s;
+}
+.zh-char:hover { background: var(--color-surface-soft); }
+.zh-char.is-sel { background: #fff3c4; border-bottom-color: var(--color-gold); }
+.zh-char.is-playing { background: var(--color-accent-soft); }
+.zh-py {
+  font-size: 0.72rem;
+  line-height: 1.15;
+  color: var(--color-accent);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  margin-bottom: 0.08rem;
+  white-space: nowrap;
+}
+.zh-hz {
+  position: relative;
+  font-size: 1.38rem;
+  line-height: 1.25;
+  font-weight: 500;
+}
+.zh-poly-dot {
+  position: absolute;
+  top: -0.05rem;
+  right: -0.22rem;
+  width: 0.36rem;
+  height: 0.36rem;
+  border-radius: 50%;
+  background: #d97706;
+}
+.zh-dot-sample {
+  display: inline-block;
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: #d97706;
+  vertical-align: middle;
+}
+.zh-punct {
+  font-size: 1.32rem;
+  line-height: 1.25;
+  padding: 0 0.02rem 0.12rem;
+  color: var(--color-text-muted);
+}
+.zh-item-py {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--color-accent);
+  font-family: system-ui, -apple-system, Roboto, sans-serif;
+  margin-top: 0.08rem;
+}
+.zh-tone-badge {
+  font-size: 0.76rem;
+  color: var(--color-forest);
+  background: var(--color-surface-soft);
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  font-weight: 600;
+}
+.zh-poly-box {
+  background: #fffbeb;
+  border-left: 3px solid #d97706;
+  color: #92400e;
+  padding: 0.45rem 0.65rem;
+  border-radius: 0 8px 8px 0;
+  font-size: 0.9rem !important;
+}

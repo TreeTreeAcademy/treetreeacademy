@@ -26,6 +26,7 @@ export default function EnLayout({ children }: { children: React.ReactNode }) {
             <nav className="site-nav" aria-label="Main">
               <a href="/en/start"><span className="nav-long">Free </span>Starter Kit</a>
               <a href="/en/workshop"><span className="nav-long">Live </span>Workshop</a>
+              <a href="/en/chinese">Tap &amp; Read Chinese</a>
               <a href="/en/members" title="Login required">Members<span className="nav-long"> only</span><span className="nav-lock" aria-label="Login required">🔒</span></a>
             </nav>
             <div className="site-header__actions">
@@ -51,6 +52,7 @@ export default function EnLayout({ children }: { children: React.ReactNode }) {
             <p><a href="/en/about">About Jing</a></p>
             <p><a href="/en/start">Free 7-Day Starter Kit</a></p>
             <p><a href="/en/workshop">Live workshop · Join the waitlist</a></p>
+            <p><a href="/en/chinese">Tap &amp; Read Chinese</a></p>
             <p><a href="/en/members">Members only 🔒</a></p>
           </div>
           <div>

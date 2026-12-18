@@ -1,0 +1,884 @@
+{
+  "slug": "pete-the-cat",
+  "title": "Pete the Cat: I Love My Dirty Shoes",
+  "titleZh": "皮特猫① 我爱我的脏鞋子",
+  "kind": "绘本点读",
+  "level": "入门 · 第 1 本",
+  "about": "经典英文绘本《皮特猫① 我爱我的脏鞋子》（Pete the Cat: I Love My Dirty Shoes）。句式反复押韵、颜色和动作词高频复现，非常适合英语零基础或亲子启蒙点读：点任意单词听标准美音、看音标和中文对比，点 ▶ 听整句，还能切换慢速跟读。",
+  "lines": [
+    {
+      "en": "Pete the Cat was walking down the street in his brand-new white shoes.",
+      "zh": "皮特猫穿着新买的白鞋子，走在大街上。"
+    },
+    {
+      "en": "Pete loved his white shoes so much, he sang this song:",
+      "zh": "皮特太喜欢他的白鞋子了，他唱起了这样一首歌："
+    },
+    {
+      "en": "“I love my white shoes, I love my white shoes, I love my white shoes.”",
+      "zh": "“我爱我的白鞋子，我爱我的白鞋子，我爱我的白鞋子。”"
+    },
+    {
+      "en": "Oh no! Pete stepped in a big pile of… strawberries!",
+      "zh": "哎呀，糟糕！皮特踩到了一大堆……草莓！"
+    },
+    {
+      "en": "What color did his shoes turn?",
+      "zh": "他的鞋子变成什么颜色了？"
+    },
+    {
+      "en": "Red. Did Pete cry? No, he did not cry!",
+      "zh": "红色。皮特哭了吗？不，他才不哭哪！"
+    },
+    {
+      "en": "He kept walking along and singing his song. Cool!",
+      "zh": "他继续一边往前走，一边唱他的歌。酷喔！"
+    },
+    {
+      "en": "“I love my red shoes, I love my red shoes, I love my red shoes.”",
+      "zh": "“我爱我的红鞋子，我爱我的红鞋子，我爱我的红鞋子。”"
+    },
+    {
+      "en": "Oh no! Pete stepped in a big pile of… blueberries!",
+      "zh": "哎呀，糟糕！皮特踩到了一大堆……蓝莓！"
+    },
+    {
+      "en": "What color did his shoes turn?",
+      "zh": "他的鞋子变成什么颜色了？"
+    },
+    {
+      "en": "Blue. Did Pete cry? No, he did not cry!",
+      "zh": "蓝色。皮特哭了吗？不，他才不哭哪！"
+    },
+    {
+      "en": "He kept walking along and singing his song. Looking good!",
+      "zh": "他继续一边往前走，一边唱他的歌。帅喔！"
+    },
+    {
+      "en": "“I love my blue shoes, I love my blue shoes, I love my blue shoes.”",
+      "zh": "“我爱我的蓝鞋子，我爱我的蓝鞋子，我爱我的蓝鞋子。”"
+    },
+    {
+      "en": "Oh no! Pete stepped in a big pile of… mud!",
+      "zh": "哎呀，糟糕！皮特踩到了一大堆……烂泥！"
+    },
+    {
+      "en": "What color did his shoes turn?",
+      "zh": "他的鞋子变成什么颜色了？"
+    },
+    {
+      "en": "Brown. Did Pete cry? No, he did not cry!",
+      "zh": "棕色。皮特哭了吗？不，他才不哭哪！"
+    },
+    {
+      "en": "He kept walking along and singing his song. Great!",
+      "zh": "他继续一边往前走，一边唱他的歌。棒喔！"
+    },
+    {
+      "en": "“I love my brown shoes, I love my brown shoes, I love my brown shoes.”",
+      "zh": "“我爱我的棕鞋子，我爱我的棕鞋子，我爱我的棕鞋子。”"
+    },
+    {
+      "en": "Oh no! Pete stepped in a tub of water…",
+      "zh": "哎呀，糟糕！皮特踩到了一盆水……"
+    },
+    {
+      "en": "All the brown, all the blue, and all the red washed away.",
+      "zh": "所有的棕色，所有的蓝色，所有的红色，都被洗掉了。"
+    },
+    {
+      "en": "What color are his shoes now?",
+      "zh": "他的鞋子又变成什么颜色了？"
+    },
+    {
+      "en": "White, but now they are all wet.",
+      "zh": "白色，可现在它们湿漉漉的。"
+    },
+    {
+      "en": "Did Pete cry? No, he did not cry!",
+      "zh": "皮特哭了吗？不，他才不哭哪！"
+    },
+    {
+      "en": "He kept walking along and singing his song. La la la!",
+      "zh": "他继续一边往前走，一边唱他的歌。噜啦啦！"
+    },
+    {
+      "en": "“I love my wet shoes, I love my wet shoes, I love my wet shoes.”",
+      "zh": "“我爱我的湿鞋子，我爱我的湿鞋子，我爱我的湿鞋子。”"
+    },
+    {
+      "en": "Squeak, squeak, squeak.",
+      "zh": "呱唧，呱唧，呱唧。"
+    },
+    {
+      "en": "Pete's story tells us: No matter what you step in, keep walking along and keep singing your song…",
+      "zh": "皮特的故事告诉我们：不管你踩到了什么，继续往前走，继续唱你的歌……"
+    },
+    {
+      "en": "Because no matter what, just be happy.",
+      "zh": "因为不管怎样，高兴就好。"
+    }
+  ],
+  "words": {
+    "a": {
+      "ipa": "ə / eɪ",
+      "say": "句子里轻轻读“呃”",
+      "zh": "一个、一堆",
+      "pos": "不定冠词",
+      "use": "放在单数可数名词前：a big pile 一大堆，a tub 一盆。",
+      "cmp": "中文说“一大堆”有“一”，英语单数名词前几乎总要加 a/an。"
+    },
+    "all": {
+      "ipa": "ɔːl",
+      "say": "奥尔（舌尖抵上齿龈收尾）",
+      "zh": "全部、所有；完全",
+      "pos": "限定词 / 副词",
+      "use": "all the brown 所有的棕色；all wet 全湿了。",
+      "cmp": "中文说“所有的”，英语直接把 all 放 the 前面。"
+    },
+    "along": {
+      "ipa": "əˈlɒŋ",
+      "say": "呃-朗（重音在第二音节）",
+      "zh": "向前、一直",
+      "pos": "副词",
+      "use": "walk along 顺着路往前走，keep walking along 继续往前走。",
+      "cmp": "中文靠“往前”表达方向，英语用 walk + along 组合出“一路往前走”的画面。"
+    },
+    "and": {
+      "ipa": "ænd / ən",
+      "say": "安德（快读常弱读成“恩”）",
+      "zh": "和、并且",
+      "pos": "连词",
+      "use": "连接两个词或动作：walking along and singing 边走边唱。",
+      "cmp": "中文里“一边……一边……”用两个词，英语直接用 and 把两个 -ing 动作连起来。"
+    },
+    "are": {
+      "ipa": "ɑːr",
+      "say": "阿尔（美音卷舌）",
+      "zh": "是（用于复数或 you）",
+      "pos": "be 动词 · 现在时",
+      "use": "they are all wet 它们全湿了；What color are his shoes? 他的鞋子是什么颜色？",
+      "cmp": "中文“是”不分单复数；英语单数用 is，复数（shoes、they）必须用 are。"
+    },
+    "away": {
+      "ipa": "əˈweɪ",
+      "say": "呃-位（重音在后）",
+      "zh": "离开、掉",
+      "pos": "副词",
+      "use": "wash away 洗掉、冲走。",
+      "cmp": "中文用“掉”（洗掉），英语用动词 + away 表示“脱离、消失”。"
+    },
+    "be": {
+      "ipa": "biː",
+      "say": "比（长音）",
+      "zh": "保持、成为",
+      "pos": "动词原形",
+      "use": "just be happy 高兴就好。祈使句里用原形 be + 形容词。",
+      "cmp": "中文“高兴就好”不需要“是”；英语形容词不能直接当动词，前面必须加 be。"
+    },
+    "because": {
+      "ipa": "bɪˈkɒz",
+      "say": "比-考兹",
+      "zh": "因为",
+      "pos": "连词",
+      "use": "Because no matter what, just be happy. 因为不管怎样，高兴就好。",
+      "cmp": "中文常说“因为……所以……”，英语里用了 because 就不能再加 so。"
+    },
+    "big": {
+      "ipa": "bɪɡ",
+      "say": "比格（短音 i，尾音 g 轻吐）",
+      "zh": "大的",
+      "pos": "形容词",
+      "use": "a big pile 一大堆。",
+      "cmp": "和中文一样，形容词放名词前面：big pile = 大堆。"
+    },
+    "blue": {
+      "ipa": "bluː",
+      "say": "布鲁（b 和 l 紧连，别加“呃”）",
+      "zh": "蓝色的、蓝色",
+      "pos": "形容词 / 名词",
+      "use": "blue shoes 蓝鞋子；all the blue 所有的蓝色。",
+      "cmp": "英语颜色词既能当形容词也能当名词，不用像中文那样加“色”或“的”。"
+    },
+    "blueberries": {
+      "ipa": "ˈbluːberiz",
+      "say": "布鲁-贝瑞兹",
+      "zh": "蓝莓（复数）",
+      "pos": "名词 · 复数",
+      "use": "a big pile of blueberries 一大堆蓝莓。单数是 blueberry。",
+      "cmp": "以辅音+y 结尾的名词变复数，要把 y 改 i 再加 es：blueberry → blueberries。"
+    },
+    "brand-new": {
+      "ipa": "ˌbrænd ˈnjuː",
+      "say": "布兰德-纽（美音 nuː）",
+      "zh": "全新的、新买的",
+      "pos": "复合形容词",
+      "use": "his brand-new white shoes 他新买的白鞋子。",
+      "cmp": "两个词用连字符连起来当一个形容词用，比单说 new 更有“崭新出厂”的感觉。"
+    },
+    "brown": {
+      "ipa": "braʊn",
+      "say": "布朗（ou 像“奥”，尾音 n 顶上颚）",
+      "zh": "棕色的、棕色",
+      "pos": "形容词 / 名词",
+      "use": "brown shoes 棕鞋子。",
+      "cmp": "注意 br 要紧连着滑过去，不要拆成“布-朗”。"
+    },
+    "but": {
+      "ipa": "bʌt",
+      "say": "巴特（短促，t 轻收）",
+      "zh": "但是、可是",
+      "pos": "连词",
+      "use": "White, but now they are all wet. 白色，可现在它们全湿了。",
+      "cmp": "和中文“但是”一样放在转折句开头，但英语里前面通常不用配“虽然”。"
+    },
+    "cat": {
+      "ipa": "kæt",
+      "say": "凯特（嘴巴张大发 æ）",
+      "zh": "猫",
+      "pos": "名词",
+      "use": "Pete the Cat 皮特猫。",
+      "cmp": "英文给动物起外号常用“名字 + the + 动物”：Pete the Cat。"
+    },
+    "color": {
+      "ipa": "ˈkʌlər",
+      "say": "卡-勒（重音在前，美音卷舌）",
+      "zh": "颜色",
+      "pos": "名词",
+      "use": "What color did his shoes turn? 他的鞋子变成什么颜色了？",
+      "cmp": "美式拼写是 color，英式拼写是 colour，读音几乎一样。"
+    },
+    "cool": {
+      "ipa": "kuːl",
+      "say": "库尔（长音 uː，尾音 l 舌尖顶住）",
+      "zh": "酷的、太酷了",
+      "pos": "形容词 / 感叹",
+      "use": "Cool! 酷喔！用来夸东西好看、很洒脱。",
+      "cmp": "中文里的“酷”就是直接音译自这个词。"
+    },
+    "cry": {
+      "ipa": "kraɪ",
+      "say": "克莱（k 和 r 紧连，ai 像“爱”）",
+      "zh": "哭",
+      "pos": "动词原形",
+      "use": "Did Pete cry? No, he did not cry! 皮特哭了吗？不，他才不哭！",
+      "cmp": "前面已经有了过去时助动词 did，所以 cry 保持原形，不再变 cried。"
+    },
+    "did": {
+      "ipa": "dɪd",
+      "say": "迪德（短音 i）",
+      "zh": "（过去时助动词）",
+      "pos": "助动词 · 过去时",
+      "use": "帮普通动词构成过去时的疑问和否定：Did Pete cry? / did not cry。",
+      "cmp": "中文没有这个词——中文靠“了吗/没”，英语必须请出 did 放在主语前面。"
+    },
+    "down": {
+      "ipa": "daʊn",
+      "say": "道恩（连成一音）",
+      "zh": "沿着、向下",
+      "pos": "介词 / 副词",
+      "use": "walking down the street 顺着大街走。",
+      "cmp": "英语说“沿着街道走”常说 walk down the street，并不是“往下坡走”。"
+    },
+    "good": {
+      "ipa": "ɡʊd",
+      "say": "古德（短音 ʊ，嘴唇微圆）",
+      "zh": "好的、帅气的",
+      "pos": "形容词",
+      "use": "Looking good! 看起来真帅！真不错！",
+      "cmp": "口语里常用 Looking good! 夸人或夸穿搭好看，比 You look good 更轻松。"
+    },
+    "great": {
+      "ipa": "ɡreɪt",
+      "say": "格瑞特（ei 像“诶”）",
+      "zh": "棒极了、太好了",
+      "pos": "形容词 / 感叹",
+      "use": "Great! 棒喔！",
+      "cmp": "虽然拼写有 ea，这里不读长音 iː，而读双元音 eɪ。"
+    },
+    "happy": {
+      "ipa": "ˈhæpi",
+      "say": "海-皮（重音在前）",
+      "zh": "高兴的、开心的",
+      "pos": "形容词",
+      "use": "just be happy 高兴就好。",
+      "cmp": "最常用的“开心”，前面配 be 动词：be happy / I am happy。"
+    },
+    "he": {
+      "ipa": "hiː",
+      "say": "希（长音）",
+      "zh": "他",
+      "pos": "人称代词 · 主格",
+      "use": "作主语：he sang 他唱了，he kept walking 他继续走。",
+      "cmp": "中文“他”做主语宾语都一样；英语做主语用 he，做宾语要变 him，“他的”用 his。"
+    },
+    "his": {
+      "ipa": "hɪz",
+      "say": "希兹（短音 i，尾音 z 震动声带）",
+      "zh": "他的",
+      "pos": "物主代词",
+      "use": "his white shoes 他的白鞋子，his song 他的歌。",
+      "cmp": "中文在“他”后加“的”；英语直接换一个词 his。"
+    },
+    "i": {
+      "ipa": "aɪ",
+      "say": "爱",
+      "zh": "我",
+      "pos": "人称代词 · 主格",
+      "use": "I love my white shoes. 我爱我的白鞋子。永远大写。",
+      "cmp": "英文里“我”无论在句子哪里都要大写成 I，做宾语时变 me。"
+    },
+    "in": {
+      "ipa": "ɪn",
+      "say": "因（短音）",
+      "zh": "在……里面；穿着",
+      "pos": "介词",
+      "use": "in his white shoes 穿着白鞋子；stepped in a pile of 踩进一大堆里。",
+      "cmp": "英语用 in 表示“穿着某件衣服/鞋”和“踩进某堆东西里”，非常高频。"
+    },
+    "just": {
+      "ipa": "dʒʌst",
+      "say": "加斯特（st 轻收）",
+      "zh": "就、只要",
+      "pos": "副词",
+      "use": "just be happy 高兴就好。",
+      "cmp": "放在动词前面表“干脆就……、只要……就好”，语气很洒脱。"
+    },
+    "keep": {
+      "ipa": "kiːp",
+      "say": "基普（长音 iː）",
+      "zh": "继续、保持",
+      "pos": "动词原形",
+      "use": "keep walking along 继续往前走。后面接动词 -ing。",
+      "cmp": "中文“继续走”直接接动词；英语 keep 后面必须接动词的 -ing 形式。"
+    },
+    "kept": {
+      "ipa": "kept",
+      "say": "开普特",
+      "zh": "继续了（keep 的过去式）",
+      "pos": "动词 · 过去式",
+      "use": "He kept walking along. 他继续往前走。",
+      "cmp": "keep 的不规则过去式，不是 keeped，而是 kept。"
+    },
+    "la": {
+      "ipa": "lɑː",
+      "say": "啦",
+      "zh": "啦（哼歌拟声词）",
+      "pos": "拟声词",
+      "use": "La la la! 噜啦啦！",
+      "cmp": "和中文唱歌哼的“啦啦啦”几乎一样。"
+    },
+    "looking": {
+      "ipa": "ˈlʊkɪŋ",
+      "say": "卢-金",
+      "zh": "看起来（look 的 -ing）",
+      "pos": "动词 · 现在分词",
+      "use": "Looking good! 看起来真帅！（省略了 You are / It is）。",
+      "cmp": "口语常省略主语和 be 动词，直接说 Looking good!"
+    },
+    "love": {
+      "ipa": "lʌv",
+      "say": "拉夫（上齿轻咬下唇发 v）",
+      "zh": "爱、非常喜欢",
+      "pos": "动词原形",
+      "use": "I love my white shoes. 我爱我的白鞋子。",
+      "cmp": "结尾的 e 不发音，注意尾音是浊辅音 v，不要读成“拉乌”。"
+    },
+    "loved": {
+      "ipa": "lʌvd",
+      "say": "拉夫德（尾音 d 轻浊）",
+      "zh": "爱、非常喜欢（过去式）",
+      "pos": "动词 · 过去式",
+      "use": "Pete loved his white shoes so much. 皮特太喜欢他的白鞋子了。",
+      "cmp": "love 已经以 e 结尾，变过去式直接加 d。"
+    },
+    "matter": {
+      "ipa": "ˈmætər",
+      "say": "麦-特（美音 t 常闪音近 d）",
+      "zh": "要紧、关系",
+      "pos": "动词 / 名词",
+      "use": "no matter what 不管怎样、无论什么。",
+      "cmp": "固定搭配 no matter what = 不管什么/不管怎样，整组背下来最省力。"
+    },
+    "much": {
+      "ipa": "mʌtʃ",
+      "say": "马奇（尾音 ch 像“吃”轻吐）",
+      "zh": "非常、很",
+      "pos": "副词",
+      "use": "so much 如此地、太……了。",
+      "cmp": "中文把“太”放动词前（太喜欢）；英语把 so much 放整句话后面（loved ... so much）。"
+    },
+    "mud": {
+      "ipa": "mʌd",
+      "say": "马德（短音 ʌ）",
+      "zh": "泥巴、烂泥",
+      "pos": "不可数名词",
+      "use": "a big pile of mud 一大堆烂泥。",
+      "cmp": "mud 是不可数名词，后面不加 s。"
+    },
+    "my": {
+      "ipa": "maɪ",
+      "say": "麦",
+      "zh": "我的",
+      "pos": "物主代词",
+      "use": "my white shoes 我的白鞋子。",
+      "cmp": "中文“我+的”，英语直接换成 my。"
+    },
+    "no": {
+      "ipa": "noʊ",
+      "say": "诺（嘴唇收圆）",
+      "zh": "不；没有",
+      "pos": "感叹词 / 限定词",
+      "use": "Oh no! 哎呀糟糕！No, he did not cry! 不，他才不哭！no matter what 不管怎样。",
+      "cmp": "单独回答“不”用 no；放在动词前否定用 not（did not cry）。"
+    },
+    "not": {
+      "ipa": "nɒt / nɑːt",
+      "say": "纳特",
+      "zh": "不、没有",
+      "pos": "副词",
+      "use": "he did not cry 他没有哭（口语常缩成 didn't）。",
+      "cmp": "中文“不”放动词前；英语普通动词否定必须借助 did + not。"
+    },
+    "now": {
+      "ipa": "naʊ",
+      "say": "闹",
+      "zh": "现在",
+      "pos": "副词",
+      "use": "What color are his shoes now? 他的鞋子现在是什么颜色？",
+      "cmp": "英文时间词 now 可以放句尾，也可以放句首（but now they are all wet）。"
+    },
+    "of": {
+      "ipa": "əv / ɒv",
+      "say": "呃夫（弱读近“呃”）",
+      "zh": "……的",
+      "pos": "介词",
+      "use": "a big pile of strawberries 一大堆草莓；a tub of water 一盆水。",
+      "cmp": "英语“数量/容器 + of + 东西”对应中文量词结构：a tub of water = 一盆水。"
+    },
+    "oh": {
+      "ipa": "oʊ",
+      "say": "哦（带收圆尾音）",
+      "zh": "哦、哎呀",
+      "pos": "感叹词",
+      "use": "Oh no! 哎呀，糟糕！",
+      "cmp": "英文最常见的惊讶/懊恼叹词，配 no 就是“糟了”。"
+    },
+    "pete": {
+      "ipa": "piːt",
+      "say": "皮特（长音 iː）",
+      "zh": "皮特（人名/猫名）",
+      "pos": "专有名词",
+      "use": "Pete the Cat 皮特猫。",
+      "cmp": "末尾的 e 不发音，它让前面的 e 读长音 iː。"
+    },
+    "pete's": {
+      "ipa": "piːts",
+      "say": "皮茨（t 和 s 连读成“茨”）",
+      "zh": "皮特的",
+      "pos": "名词所有格",
+      "use": "Pete's story 皮特的故事。",
+      "cmp": "英文在人名后加 's 就等于中文的“的”。"
+    },
+    "pile": {
+      "ipa": "paɪl",
+      "say": "派尔（ai + 舌尖抵上齿龈）",
+      "zh": "一堆",
+      "pos": "名词",
+      "use": "a big pile of strawberries 一大堆草莓。",
+      "cmp": "a pile of 相当于中文的“一堆……”。"
+    },
+    "red": {
+      "ipa": "red",
+      "say": "瑞德（r 卷舌，嘴不圆）",
+      "zh": "红色的、红色",
+      "pos": "形容词 / 名词",
+      "use": "red shoes 红鞋子。",
+      "cmp": "英语 r 卷舌但不撅嘴，和中文“日”不同。"
+    },
+    "sang": {
+      "ipa": "sæŋ",
+      "say": "桑（嘴张大发 æ + 后鼻音 ng）",
+      "zh": "唱了（sing 的过去式）",
+      "pos": "动词 · 过去式",
+      "use": "he sang this song 他唱了这首歌。",
+      "cmp": "不规则动词：sing（现在）→ sang（过去），元音从 i 变成 a。"
+    },
+    "shoes": {
+      "ipa": "ʃuːz",
+      "say": "舒兹（长音 uː，尾音 z 浊化）",
+      "zh": "鞋子（复数）",
+      "pos": "名词 · 复数",
+      "use": "white shoes 白鞋子。单数是 shoe。",
+      "cmp": "鞋总是成双穿，英文里几乎都用复数 shoes，连带后面的动词也用复数 are / they。"
+    },
+    "singing": {
+      "ipa": "ˈsɪŋɪŋ",
+      "say": "星-英（两个后鼻音 ng）",
+      "zh": "唱着（sing 的 -ing）",
+      "pos": "动词 · 现在分词",
+      "use": "kept walking along and singing his song 继续边走边唱。",
+      "cmp": "注意别在中间多读出 g 的爆破音，直接柔滑过渡到 -ing。"
+    },
+    "so": {
+      "ipa": "soʊ",
+      "say": "搜",
+      "zh": "如此、太",
+      "pos": "副词",
+      "use": "so much 太……了、非常。",
+      "cmp": "这里 so 表程度“这么/太”，不是“所以”。"
+    },
+    "song": {
+      "ipa": "sɒŋ / sɔːŋ",
+      "say": "松（后鼻音 ng）",
+      "zh": "歌",
+      "pos": "名词",
+      "use": "he sang this song 他唱了这首歌；singing his song 唱他的歌。",
+      "cmp": "英语常说 sing a song（唱一首歌），动词 sing 和名词 song 是同源词。"
+    },
+    "squeak": {
+      "ipa": "skwiːk",
+      "say": "斯奎克（长音 iː）",
+      "zh": "嘎吱声、湿鞋踩水的呱唧声",
+      "pos": "拟声词 / 动词",
+      "use": "Squeak, squeak, squeak. 呱唧，呱唧，呱唧。",
+      "cmp": "中文湿鞋走水路拟声用“呱唧”，英文里尖细摩擦或湿鞋挤水声常用 squeak。"
+    },
+    "step": {
+      "ipa": "step",
+      "say": "斯代普（st 后面的 t 听起来近 d）",
+      "zh": "踩、踏",
+      "pos": "动词原形",
+      "use": "No matter what you step in 不管你踩到了什么。",
+      "cmp": "s 后面的清辅音 t 在英语里会不送气，听起来很像“斯代普”。"
+    },
+    "stepped": {
+      "ipa": "stept",
+      "say": "斯代普特（ed 读轻 t）",
+      "zh": "踩到了（step 的过去式）",
+      "pos": "动词 · 过去式",
+      "use": "Pete stepped in a big pile of strawberries. 皮特踩到了一大堆草莓。",
+      "cmp": "重读闭音节单音节词变过去式要双写尾字母再加 ed：step → stepped；清辅音 p 后 ed 读 /t/。"
+    },
+    "story": {
+      "ipa": "ˈstɔːri",
+      "say": "斯多-瑞",
+      "zh": "故事",
+      "pos": "名词",
+      "use": "Pete's story tells us 皮特的故事告诉我们。",
+      "cmp": "同样，s 后面的 t 读成不送气的 /d/ 音。"
+    },
+    "strawberries": {
+      "ipa": "ˈstrɔːberiz",
+      "say": "斯戳-贝瑞兹",
+      "zh": "草莓（复数）",
+      "pos": "名词 · 复数",
+      "use": "a big pile of strawberries 一大堆草莓。单数是 strawberry。",
+      "cmp": "和 blueberries 一样，辅音+y 变复数要改 ies。"
+    },
+    "street": {
+      "ipa": "striːt",
+      "say": "斯追特（长音 iː）",
+      "zh": "大街、街道",
+      "pos": "名词",
+      "use": "walking down the street 走在大街上。",
+      "cmp": "注意 ee 字母组合通常读长音 /iː/，如 street、keep。"
+    },
+    "tells": {
+      "ipa": "telz",
+      "say": "泰尔兹",
+      "zh": "告诉（第三人称单数）",
+      "pos": "动词 · 三单现在时",
+      "use": "Pete's story tells us 皮特的故事告诉我们。",
+      "cmp": "中文动词不变形；英语现在时主语是单数（story）时，动词末尾要加 s：tell → tells。"
+    },
+    "the": {
+      "ipa": "ðə / ðiː",
+      "say": "泽（舌尖轻夹上下齿间发 ð）",
+      "zh": "这、那（特指）",
+      "pos": "定冠词",
+      "use": "the street 这条街，all the brown 所有的棕色，Pete the Cat 皮特猫。",
+      "cmp": "中文不需要定冠词；英语提到特定或双方都知道的东西时，前面常加 the。"
+    },
+    "they": {
+      "ipa": "ðeɪ",
+      "say": "贼（舌尖轻咬发 ð + ei）",
+      "zh": "它们 / 他们",
+      "pos": "人称代词 · 复数主格",
+      "use": "now they are all wet 现在它们全湿了（指代 shoes）。",
+      "cmp": "中文区分“他们/她们/它们”；英语统统用一个 they。"
+    },
+    "this": {
+      "ipa": "ðɪs",
+      "say": "迪斯（舌尖轻咬发 ð，短音 i）",
+      "zh": "这、这个",
+      "pos": "指示代词",
+      "use": "this song 这首歌。",
+      "cmp": "指近处单数用 this，复数用 these。"
+    },
+    "tub": {
+      "ipa": "tʌb",
+      "say": "塔布（短音 ʌ）",
+      "zh": "盆、桶、浴缸",
+      "pos": "名词",
+      "use": "a tub of water 一盆水。",
+      "cmp": "a tub of + 液体/东西 = 一盆……，像中文的量词“盆”。"
+    },
+    "turn": {
+      "ipa": "tɜːrn",
+      "say": "特恩（卷舌长音）",
+      "zh": "变成、转动",
+      "pos": "动词原形",
+      "use": "What color did his shoes turn? 他的鞋子变成什么颜色了？",
+      "cmp": "turn + 颜色 = 变成某种颜色，非常地道，比 become 更口语。"
+    },
+    "us": {
+      "ipa": "ʌs / əs",
+      "say": "阿斯",
+      "zh": "我们（宾格）",
+      "pos": "人称代词 · 宾格",
+      "use": "Pete's story tells us 皮特的故事告诉我们。",
+      "cmp": "中文“我们”放哪都一样；英语做主语用 we，放在动词后面当宾语要变 us。"
+    },
+    "walking": {
+      "ipa": "ˈwɔːkɪŋ",
+      "say": "沃-金（l 不发音）",
+      "zh": "走着（walk 的 -ing）",
+      "pos": "动词 · 现在分词",
+      "use": "was walking 正在走；kept walking 继续走。",
+      "cmp": "注意 walk 里的字母 l 是静音的，绝对不要读成“沃尔克”。"
+    },
+    "was": {
+      "ipa": "wɒz / wəz",
+      "say": "沃兹（弱读成“沃兹/乌兹”）",
+      "zh": "是、当时正在（am/is 过去式）",
+      "pos": "be 动词 · 过去时",
+      "use": "was walking down the street 当时正走在大街上。",
+      "cmp": "was + 动词-ing 表示“过去某个时刻正在做某事”，用来铺开故事画面。"
+    },
+    "washed": {
+      "ipa": "wɒʃt / wɑːʃt",
+      "say": "沃什特（ed 读轻 t）",
+      "zh": "洗了（wash 的过去式）",
+      "pos": "动词 · 过去式",
+      "use": "washed away 被洗掉了。",
+      "cmp": "清辅音 sh 后面的 ed 读 /t/；这里英文用主动形式 washed away 就能表达中文的“被洗掉了”。"
+    },
+    "water": {
+      "ipa": "ˈwɔːtər",
+      "say": "沃-特（美音 t 轻弹近 d）",
+      "zh": "水",
+      "pos": "不可数名词",
+      "use": "a tub of water 一盆水。",
+      "cmp": "不可数名词，不能说 a water，要说 a tub of water（一盆水）或 a cup of water。"
+    },
+    "wet": {
+      "ipa": "wet",
+      "say": "韦特",
+      "zh": "湿的",
+      "pos": "形容词",
+      "use": "all wet 全湿了，wet shoes 湿鞋子。",
+      "cmp": "中文用叠词“湿漉漉的”增加画面感，英语用 all wet 表达“全湿透了”。"
+    },
+    "what": {
+      "ipa": "wɒt / wɑːt",
+      "say": "沃特",
+      "zh": "什么",
+      "pos": "疑问词",
+      "use": "What color...? 什么颜色？no matter what 不管什么。",
+      "cmp": "中文把“什么颜色”放句尾（变成什么颜色了？）；英语必须把 What color 提到整句话最前面。"
+    },
+    "white": {
+      "ipa": "waɪt",
+      "say": "怀特（h 不发音）",
+      "zh": "白色的、白色",
+      "pos": "形容词 / 名词",
+      "use": "white shoes 白鞋子。",
+      "cmp": "wh 在这里读 /w/，末尾 e 不发音，让前面的 i 读本音 /aɪ/。"
+    },
+    "you": {
+      "ipa": "juː",
+      "say": "优",
+      "zh": "你 / 你们",
+      "pos": "人称代词",
+      "use": "No matter what you step in 不管你踩到了什么。",
+      "cmp": "英语“你”和“你们”都用 you，主格和宾格也长得一样。"
+    },
+    "your": {
+      "ipa": "jʊr / jɔːr",
+      "say": "约尔",
+      "zh": "你的 / 你们的",
+      "pos": "物主代词",
+      "use": "keep singing your song 继续唱你的歌。",
+      "cmp": "you → your，相当于中文的“你的”。"
+    }
+  },
+  "vocab": [
+    {
+      "title": "故事里的颜色",
+      "note": "颜色词放名词前面，不用加“的”",
+      "items": [
+        {
+          "en": "white shoes",
+          "zh": "白鞋子"
+        },
+        {
+          "en": "red shoes",
+          "zh": "红鞋子"
+        },
+        {
+          "en": "blue shoes",
+          "zh": "蓝鞋子"
+        },
+        {
+          "en": "brown shoes",
+          "zh": "棕鞋子"
+        },
+        {
+          "en": "wet shoes",
+          "zh": "湿鞋子"
+        }
+      ]
+    },
+    {
+      "title": "皮特踩到的东西",
+      "note": "a big pile of = 一大堆……；a tub of = 一盆……",
+      "items": [
+        {
+          "en": "strawberries",
+          "zh": "草莓（复数）"
+        },
+        {
+          "en": "blueberries",
+          "zh": "蓝莓（复数）"
+        },
+        {
+          "en": "mud",
+          "zh": "烂泥（不可数）"
+        },
+        {
+          "en": "a tub of water",
+          "zh": "一盆水"
+        },
+        {
+          "en": "a big pile of",
+          "zh": "一大堆……"
+        }
+      ]
+    },
+    {
+      "title": "高频动词短语",
+      "note": "整组记下来，听故事和开口都能直接用",
+      "items": [
+        {
+          "en": "brand-new",
+          "zh": "全新的、新买的"
+        },
+        {
+          "en": "walking down the street",
+          "zh": "走在大街上"
+        },
+        {
+          "en": "stepped in",
+          "zh": "踩到了、踩进"
+        },
+        {
+          "en": "kept walking along",
+          "zh": "继续往前走"
+        },
+        {
+          "en": "washed away",
+          "zh": "被洗掉了"
+        }
+      ]
+    },
+    {
+      "title": "好心态金句与感叹",
+      "note": "皮特猫最经典的情绪表达",
+      "items": [
+        {
+          "en": "Oh no!",
+          "zh": "哎呀，糟糕！"
+        },
+        {
+          "en": "Looking good!",
+          "zh": "帅喔！真不错！"
+        },
+        {
+          "en": "no matter what",
+          "zh": "不管怎样、无论什么"
+        },
+        {
+          "en": "just be happy",
+          "zh": "高兴就好"
+        }
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "title": "讲故事用“过去时”：规则加 -ed，不规则要换词",
+      "body": "英语讲已经发生的故事，动词几乎都要变成过去时。规则动词直接在末尾加 -ed（如 loved、stepped、washed），不规则动词则整词变形（如 is → was、sing → sang、keep → kept）。",
+      "cmp": "中文动词永远不变形，靠“了、过”表示发生过（“踩到了”“唱了”）；英语靠动词自己变形来交代时间。",
+      "ex": [
+        "loved",
+        "stepped",
+        "washed",
+        "sang",
+        "kept"
+      ]
+    },
+    {
+      "title": "疑问句靠“助动词 Did”打头阵，后面的动词变回原形",
+      "body": "问“皮特哭了吗？”不能直接说 Cried Pete?，而是请出过去时帮手 Did 放最前面：Did Pete cry?；问“变成什么颜色了？”也是 What color did his shoes turn?。一旦用了 did，后面的 cry、turn 就恢复原形，不再加 -ed。",
+      "cmp": "中文把疑问词留在原位、句尾加“吗”（“皮特哭了吗？”“变成什么颜色了？”）；英语把疑问词（What color）和助动词（did）统统提到前面。",
+      "ex": [
+        "did",
+        "cry",
+        "turn",
+        "what"
+      ]
+    },
+    {
+      "title": "清辅音后面的 -ed 读 /t/，不要多加一个音节",
+      "body": "初学者常把 stepped 读成“斯代-皮德”、把 washed 读成“沃-希德”。其实 p 和 sh 都是不震动声带的清辅音，后面的 -ed 直接紧贴着轻读一个 /t/：stepped /stept/、washed /wɒʃt/，都只有一个音节！",
+      "cmp": "中文每个字一个音节；英语词尾加了 -ed 往往不增加音节，只是在末尾多轻轻吐一口气。",
+      "ex": [
+        "stepped",
+        "washed",
+        "loved"
+      ]
+    },
+    {
+      "title": "复数变化：一般加 -s，辅音+y 要改 -ies",
+      "body": "两只以上的东西英语必须用复数：shoe → shoes。如果单词以“辅音字母 + y”结尾，要把 y 改成 i 再加 es：strawberry → strawberries，blueberry → blueberries。而泥巴 mud、水 water 不可数，永远不加 s。",
+      "cmp": "中文说“一双鞋、两双鞋、一大堆草莓”，名词本身不变；英语必须把单复数做进词尾，连带后面的动词也要跟着变（is → are）。",
+      "ex": [
+        "shoes",
+        "strawberries",
+        "blueberries",
+        "mud"
+      ]
+    },
+    {
+      "title": "keep + 动词-ing = “继续做某事”",
+      "body": "故事里反复出现 kept walking along and singing his song（继续边走边唱）和 keep walking along（继续往前走）。英语里 keep 后面不能直接接动词原形，必须把动作变成 -ing 形式。",
+      "cmp": "中文“继续走”“继续唱”直接连着说；英语在 keep 后要把动词加上 -ing 尾巴（walking、singing）。",
+      "ex": [
+        "keep",
+        "kept",
+        "walking",
+        "singing"
+      ]
+    },
+    {
+      "title": "固定容器结构 a ... of = 中文里的“量词”",
+      "body": "英语没有“堆、盆、杯”这样独立的量词词类，而是用“a + 容器/形状词 + of + 东西”来表达：a big pile of strawberries（一大堆草莓）、a tub of water（一盆水）。",
+      "cmp": "记住这个公式就能秒懂无数绘本表达：把 of 理解成中文量词后面的连接，整组连读成一块。",
+      "ex": [
+        "a big pile of",
+        "a tub of water"
+      ]
+    }
+  ]
+}

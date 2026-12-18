@@ -55,6 +55,7 @@ export default function RootLayout({
                 <a href="/start">免费启动包</a>
                 <a href="/workshop">工作坊</a>
                 <a href="/xiyu">西语实验</a>
+                <a href="/yingyu-read">英语点读</a>
                 <a href="/yingyu" title="会员独享，需要登录">口语助教<span className="nav-lock" aria-label="需要登录">🔒</span></a>
                 <a href="/members" title="需要登录">会员独享<span className="nav-lock" aria-label="需要登录">🔒</span></a>
               </nav>
@@ -83,6 +84,7 @@ export default function RootLayout({
               <p><a href="/en/start">Free 7-Day Starter Kit (EN)</a></p>
               <p><a href="/workshop">直播工作坊 · 等候名单</a></p>
               <p><a href="/xiyu">西语实验</a></p>
+              <p><a href="/yingyu-read">英语点读</a></p>
             </div>
             <div>
               <p className="site-footer__h"><a href="/members">会员独享</a>（需登录）</p>

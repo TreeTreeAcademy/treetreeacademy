@@ -9,6 +9,8 @@ const PAIRS: [string, string][] = [
   ["/workshop", "/en/workshop"],
   ["/contact", "/en/contact"],
   ["/members", "/en/members"],
+  ["/yingyu-read", "/en/chinese"],
+  ["/yingyu-read/pete-the-cat", "/en/chinese/pete-the-cat"],
 ];
 export const LANG_KEY = "tta-lang";
 const DISMISS_KEY = "tta-lang-banner-dismissed";
