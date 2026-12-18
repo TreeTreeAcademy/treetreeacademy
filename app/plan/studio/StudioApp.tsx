@@ -25,7 +25,7 @@ const NAV: { k: Tab; i: string; n: string; s: string; g: string }[] = [
 const PILLAR_COLOR: Record<string, string> = { 看懂地图: "#028a41", 设计环境: "#2b7bb9", 陪伴成长: "#e08a00", 走向传承: "#8a4fbf" };
 const TAG_COLOR: Record<string, string> = { 所思: "#2b7bb9", 所学: "#028a41", 所想: "#e08a00" };
 const STATUS_COLOR: Record<string, string> = { 构思: "#8a8a8a", 制作中: "#e08a00", 已上线: "#028a41", 暂停: "#b3412e" };
-const STAGE_ICON: Record<string, string> = { 灵感: "💡", 写稿: "✍️", 待拍: "🎬", 已拍: "📹", 剪辑: "✂️", 已发布: "🚀" };
+const STAGE_ICON: Record<string, string> = { 灵感: "💡", 调研话题: "🔎", 写稿: "✍️", 待拍: "🎬", 已拍: "📹", 剪辑: "✂️", 已发布: "🚀" };
 
 const today = () => { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
 const thisMonth = () => today().slice(0, 7);
@@ -349,19 +349,27 @@ function Today({ c }: { c: Ctx }) {
 
 // ---------- 脚本看板 ----------
 function ScriptCard({ c, s }: { c: Ctx; s: Script }) {
-  const i = STAGES.indexOf(s.stage);
-  const move = (d: number) => { const n = STAGES[i + d]; if (n) c.put("scripts", { ...s, stage: n }); };
+  const i = Math.max(0, STAGES.indexOf(s.stage));
+  const move = (d: number) => {
+    const n = STAGES[i + d];
+    if (!n) return;
+    c.put("scripts", { ...s, stage: n });
+    // 手机上一次只显示一个阶段：跟着卡片一起切过去，免得看起来像“卡片消失了”
+    c.setBoardStage(n);
+  };
+  const rs = (s.research || "").trim();
   return (
     <div className="st-sc">
       <button className="st-sc-main" onClick={() => c.setEditScript(s.id)}>
         <div className="st-sc-tags">{s.ep && <span className="st-ep">{s.ep}</span>}<Pill t={s.pillar} c={PILLAR_COLOR[s.pillar]} /></div>
         <b>{s.title || "（未命名）"}</b>
         {s.body && <p>{s.body.slice(0, 70)}</p>}
+        {rs ? <p className="st-sc-rs">🔎 {rs.split("\n").find((x) => x.trim()) || rs}</p> : s.stage === "调研话题" ? <p className="st-sc-rs empty">🔎 还没写调研笔记</p> : null}
         <small>{chars(s.body)} 字{s.body ? " · 约 " + mins(s.body) + " 分钟" : ""}</small>
       </button>
       <div className="st-sc-act">
         <button className="st-mini" disabled={i <= 0} onClick={() => move(-1)} aria-label="上一阶段">◀</button>
-        <button className="st-mini" disabled={!s.body.trim()} onClick={() => openInPrompter(s.body)}>🎤 提词</button>
+        <button className="st-mini" disabled={!s.body.trim()} onClick={() => openInPrompter(s.body)} title="用提词器打开" aria-label="用提词器打开"><span className="st-mic">🎤</span><span className="st-lbl"> 提词</span></button>
         <button className="st-mini" disabled={i >= STAGES.length - 1} onClick={() => move(1)} aria-label="下一阶段">▶</button>
       </div>
     </div>
@@ -417,6 +425,8 @@ function Field({ l, children, wide }: { l: string; children: React.ReactNode; wi
   return <label className={"st-f" + (wide ? " wide" : "")}><span>{l}</span>{children}</label>;
 }
 
+const rsLen = (v?: string) => chars(v || "");
+
 function ScriptModal({ c, s, close }: { c: Ctx; s: Script; close: () => void }) {
   const set = (p: Partial<Script>) => c.put("scripts", { ...s, ...p });
   const linked = c.pubs.filter((p) => p.scriptId === s.id);
@@ -433,6 +443,9 @@ function ScriptModal({ c, s, close }: { c: Ctx; s: Script; close: () => void }) 
         <Field l="集数"><input className="st-in" value={s.ep} placeholder="如 S2-12" onChange={(e) => set({ ep: e.target.value.toUpperCase() })} /></Field>
         <Field l="阶段" wide>
           <div className="st-seg">{STAGES.map((x) => <button key={x} className={s.stage === x ? "on" : ""} onClick={() => set({ stage: x })}>{x}</button>)}</div>
+        </Field>
+        <Field l={"🔎 调研笔记 / 参考资料" + (rsLen(s.research) ? " · " + rsLen(s.research) + " 字" : "")} wide>
+          <Auto min={4} className="st-rs-ta" value={s.research || ""} placeholder="家长痛点、热点链接、切入角度、参考资料…" onChange={(v) => set({ research: v })} />
         </Field>
         <Field l={"脚本正文 · " + chars(s.body) + " 字" + (s.body ? " · 约 " + mins(s.body) + " 分钟" : "")} wide>
           <Auto min={10} value={s.body} placeholder={"开头钩子…\n\n第一点…\n第二点…\n第三点…\n\n结尾 CTA…"} onChange={(v) => set({ body: v })} />

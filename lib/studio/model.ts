@@ -1,5 +1,5 @@
 // 自媒体工作台：数据模型 + 合并（多设备同步，按条目 updatedAt 取最新；删除用墓碑）
-export const STAGES = ["灵感", "写稿", "待拍", "已拍", "剪辑", "已发布"] as const;
+export const STAGES = ["灵感", "调研话题", "写稿", "待拍", "已拍", "剪辑", "已发布"] as const;
 export type Stage = (typeof STAGES)[number];
 export const PILLARS = ["看懂地图", "设计环境", "陪伴成长", "走向传承"] as const;
 export const PLATFORMS = [
@@ -30,7 +30,7 @@ export const ASSET_BLOCKS = [
 ] as const;
 
 type Base = { id: string; createdAt: number; updatedAt: number; deleted?: boolean };
-export type Script = Base & { title: string; pillar: string; ep: string; body: string; stage: Stage; noteId?: string };
+export type Script = Base & { title: string; pillar: string; ep: string; body: string; stage: Stage; noteId?: string; research?: string };
 export type PlatData = { on: boolean; url: string } & Record<MetricKey, number | null>;
 export type Pub = Base & { title: string; scriptId: string; productId: string; date: string; plats: Partial<Record<PlatKey, PlatData>>; good: string; next: string };
 export type Note = Base & { tag: string; text: string; scriptId?: string };
